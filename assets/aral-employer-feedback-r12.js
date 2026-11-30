@@ -343,6 +343,42 @@
    measure();document.fonts?.ready.then(measure);
   });
  }
+ // Keep decorative CTA arrows out of both static pages and catalog rerenders.
+ // Arrow-only navigation controls (for example map next/previous) retain direction.
+ function installPlainLinkLabels(){
+  const arrows=/[↗↘↖↙→➜]/gu;
+  function clean(root){
+   const links=[];
+   if(root.nodeType===Node.ELEMENT_NODE){
+    const owner=root.closest('a,button');if(owner)links.push(owner);
+   }
+   if(root.querySelectorAll)links.push(...root.querySelectorAll('a,button'));
+   for(const link of new Set(links)){
+    if(link.matches('.nav-arrow,[data-keep-direction]')||!/[\p{L}\p{N}]/u.test(link.textContent||''))continue;
+    const walker=document.createTreeWalker(link,NodeFilter.SHOW_TEXT);
+    while(walker.nextNode()){
+     const node=walker.currentNode;
+     if(node.parentElement.closest('svg,script,style'))continue;
+     const old=node.nodeValue,next=old.replace(/\s*[↗↘↖↙→➜]/gu,'');
+     if(next!==old)node.nodeValue=next;
+    }
+    for(const attr of ['aria-label','title']){
+     const old=link.getAttribute(attr);if(!old)continue;
+     const next=old.replace(arrows,'').trim();if(next!==old)link.setAttribute(attr,next);
+    }
+   }
+  }
+  clean(document);
+  const observer=new MutationObserver(records=>{
+   const roots=new Set();
+   for(const record of records){
+    if(record.type==='characterData'){if(record.target.parentElement)roots.add(record.target.parentElement)}
+    else for(const node of record.addedNodes)roots.add(node.nodeType===Node.TEXT_NODE?node.parentElement:node);
+   }
+   for(const root of roots)if(root?.isConnected)clean(root);
+  });
+  observer.observe(document.body,{subtree:true,childList:true,characterData:true});
+ }
  function install(){
   rewriteInternalLinks();
   installHeader();
@@ -352,6 +388,7 @@
   installContactAndMenu();
   hideCoolantPublicReferences();
   applyR9ContentReview();
+  installPlainLinkLabels();
   if(new URLSearchParams(location.search).get('review')==='links')makeRouteInspection();
   setTimeout(applyR9ContentReview,0);
   document.body.dataset.feedbackPreview='r12';
