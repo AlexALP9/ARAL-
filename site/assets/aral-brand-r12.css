@@ -1,0 +1,70 @@
+/* Approved booklet compromise, 2026-11-30. R12 only.
+   Header, yellow/green accents, photographs and motion retain their own styles. */
+@font-face{
+ font-family:Nunito;
+ src:url('../design/review/brand-compromise-20261123/nunito-review.woff2') format('woff2');
+ font-style:normal;font-weight:200 1000;font-display:swap;
+}
+body[data-feedback-preview="r12"]{font-family:Nunito,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+/* The header keeps its approved typography as well as its colors and effects. */
+body[data-feedback-preview="r12"] :is(header.home-nav,header.site-header,header.nav){font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+body[data-feedback-preview="r12"] .floating-compare,
+body[data-feedback-preview="r12"] .toast,
+body[data-feedback-preview="r12"] .home-toast,
+body[data-feedback-preview="r12"] main,
+body[data-feedback-preview="r12"] .hero,
+body[data-feedback-preview="r12"] .aral-global-footer{
+ --blue:#0055c3;--blue2:#0055c3;--navy:#0a3266;--deep:#0a3266;
+ --bright:#0055c3;--ink:#0a3266;--slate:#49637e;--muted:#49637e;
+ --ice:#e6eef9;--mist:#e6eef9;--paper:#fff;--line:#d6e3f1;
+ font-family:Nunito,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+body[data-feedback-preview="r12"] main :is(button,input,select,textarea),
+body[data-feedback-preview="r12"] .aral-global-footer :is(button,input,select,textarea){font-family:inherit}
+body[data-feedback-preview="r12"] :is(main,.hero) :is(h1,h2,h3){font-weight:750;letter-spacing:-.012em}
+body[data-feedback-preview="r12"] :is(main,.hero) :is(p,.description,.intro){font-weight:450}
+body[data-feedback-preview="r12"] main :is(.technical-table,.compare-table,.specchips,.pc-volumes,.sku-text){font-variant-numeric:lining-nums}
+body[data-feedback-preview="r12"] main :is(.specchips span,.pc-volumes span){font-size:max(12px,.75rem);letter-spacing:0}
+body[data-feedback-preview="r12"] main :is(.pc-body h3,.technical-table,.compare-table){overflow-wrap:anywhere}
+body[data-feedback-preview="r12"] main :is(.aral-copy .description,.hero-copy .intro){font-size:max(16px,1rem);line-height:1.65}
+/* Solid, spacious footer; existing links, CTA classes and hover animations stay. */
+body[data-feedback-preview="r12"] .aral-global-footer{
+ background:#0a3266;color:#fff;--af-muted:#c9dcf6;
+}
+body[data-feedback-preview="r12"] .aral-global-footer::before,
+body[data-feedback-preview="r12"] .aral-global-footer::after{content:none;display:none}
+body[data-feedback-preview="r12"] .aral-global-footer .af-inner{padding-top:46px}
+body[data-feedback-preview="r12"] .aral-global-footer .af-layout{
+ grid-template-columns:1.05fr .85fr 1.15fr 1.2fr;gap:clamp(24px,3vw,42px);
+}
+body[data-feedback-preview="r12"] .aral-global-footer .af-identity{margin-bottom:18px}
+body[data-feedback-preview="r12"] .aral-global-footer .af-wordmark{font-size:28px;font-weight:750;letter-spacing:-.012em}
+body[data-feedback-preview="r12"] .aral-global-footer .af-kicker{font-size:12px;letter-spacing:.06em;color:#c9dcf6}
+body[data-feedback-preview="r12"] .aral-global-footer .af-claim{font-size:21px;font-weight:750;letter-spacing:-.012em;line-height:1.4}
+body[data-feedback-preview="r12"] .aral-global-footer .af-title{font-size:16px;font-weight:750;letter-spacing:0;margin:3px 0 20px}
+body[data-feedback-preview="r12"] .aral-global-footer .af-lead{font-size:14px}
+body[data-feedback-preview="r12"] .aral-global-footer .af-links{gap:12px}
+body[data-feedback-preview="r12"] .aral-global-footer .af-links a,
+body[data-feedback-preview="r12"] .aral-global-footer .af-contact>a:not(.af-cta){font-size:15px;font-weight:650}
+body[data-feedback-preview="r12"] .aral-global-footer .af-news{gap:20px!important}
+body[data-feedback-preview="r12"] .aral-global-footer .af-news a.af-teaser{
+ padding:0!important;margin:0!important;border:0!important;border-radius:0!important;
+}
+body[data-feedback-preview="r12"] .aral-global-footer .af-news a.af-teaser small{
+ font-size:12px!important;font-weight:650!important;letter-spacing:.04em!important;color:#c9dcf6!important;
+}
+body[data-feedback-preview="r12"] .aral-global-footer .af-news a.af-teaser span{
+ font-size:15px!important;font-weight:650!important;line-height:1.5!important;
+}
+body[data-feedback-preview="r12"] .aral-global-footer .af-bottom{
+ margin-top:36px;border-color:#ffffff30;font-size:13px;color:#c9dcf6;padding-block:20px 24px;
+}
+@media(max-width:1030px){
+ body[data-feedback-preview="r12"] .aral-global-footer .af-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+ body[data-feedback-preview="r12"] .aral-global-footer .af-column{gap:32px}
+}
+@media(max-width:540px){
+ body[data-feedback-preview="r12"] .aral-global-footer .af-inner{padding-top:32px}
+ body[data-feedback-preview="r12"] .aral-global-footer .af-layout{grid-template-columns:1fr;gap:30px}
+ body[data-feedback-preview="r12"] .aral-global-footer .af-column{gap:30px}
+}
