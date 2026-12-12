@@ -365,10 +365,13 @@ body[data-aral-home-polish] #audiences .audience-tile .card-link-label::after {
   border: 0;
   border-radius: 999px;
   background: currentColor;
-  opacity: 1 !important;
+  opacity: 0 !important;
   transform: none !important;
   transition: none !important;
   pointer-events: none;
+}
+body[data-aral-home-polish] #audiences .audience-tile:hover .card-link-label::after {
+  opacity: 1 !important;
 }
 body[data-aral-home-polish] #audiences .audience-tile:focus-visible {
   outline-offset: -6px;
