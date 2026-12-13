@@ -42,7 +42,7 @@ body.aral-contour-preview #home-page #featured::after {
 body.aral-contour-preview #home-page #audiences::before {
   top:-64px;
   height:220px;
-  background-image:url("./aral-contour-stream-home.svg");
+  background-image:url("../media/02_home/hero/backgrounds/aral-contour-stream-home.svg");
   opacity:.39;
   animation:aral-contour-audience 52s ease-in-out infinite alternate;
 }
@@ -53,27 +53,27 @@ body.aral-contour-preview #home-page #featured {
 body.aral-contour-preview #home-page #featured::before {
   top:-84px;
   height:250px;
-  background-image:url("./aral-contour-stream-product.svg");
+  background-image:url("../media/01_products/content/aral-contour-stream-product.svg");
   opacity:.83;
   animation:aral-contour-featured 42s ease-in-out infinite alternate;
 }
 body.aral-contour-preview #home-page #featured::after {
   bottom:-95px;
   height:228px;
-  background-image:url("./aral-contour-stream-home.svg");
+  background-image:url("../media/02_home/hero/backgrounds/aral-contour-stream-home.svg");
   opacity:.52;
   animation:aral-contour-featured-low 56s ease-in-out infinite alternate;
 }
 body.aral-contour-preview #home-page #b2b::before {
   bottom:-105px;
   height:208px;
-  background-image:url("./aral-contour-stream-home.svg");
+  background-image:url("../media/02_home/hero/backgrounds/aral-contour-stream-home.svg");
   opacity:.36;
 }
 body.aral-contour-preview #home-page #where::before {
   top:-83px;
   height:200px;
-  background-image:url("./aral-contour-stream-product.svg");
+  background-image:url("../media/01_products/content/aral-contour-stream-product.svg");
   opacity:.47;
 }
 /* Make natural content layers sit above the decor; no changes to their styles. */
@@ -91,7 +91,7 @@ body.aral-contour-preview #main {
     linear-gradient(180deg,#fff 0%,#fbfdff 42%,#fff 100%);
 }
 body.aral-contour-preview #main > .hero {
-  background-image:url("./aral-contour-stream-home.svg"),linear-gradient(115deg,#fff 0%,#fff 47%,#f4f8fd 100%);
+  background-image:url("../media/02_home/hero/backgrounds/aral-contour-stream-home.svg"),linear-gradient(115deg,#fff 0%,#fff 47%,#f4f8fd 100%);
   background-size:cover,auto;
   background-position:center bottom,center;
   background-repeat:no-repeat;
@@ -110,7 +110,7 @@ body.aral-contour-preview #assortment::after {
   width:calc(100vw + 110px);
   max-width:none;
   height:240px;
-  background:url("./aral-contour-stream-product.svg") center/100% 100% no-repeat;
+  background:url("../media/01_products/content/aral-contour-stream-product.svg") center/100% 100% no-repeat;
   transform:translate3d(-50%,0,0);
 }
 body.aral-contour-preview #assortment::before {
@@ -121,7 +121,7 @@ body.aral-contour-preview #assortment::before {
 body.aral-contour-preview #assortment::after {
   top:720px;
   opacity:.45;
-  background-image:url("./aral-contour-stream-home.svg");
+  background-image:url("../media/02_home/hero/backgrounds/aral-contour-stream-home.svg");
 }
 body.aral-contour-preview #assortment > *{
   position:relative;

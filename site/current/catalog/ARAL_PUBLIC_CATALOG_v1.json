@@ -102,22 +102,22 @@
         {
           "sku": "15F073",
           "volume": "208 L",
-          "image": "/media/production/ARAL-001_15F073_208L.jpg"
+          "image": "/media/01_products/ARAL-001/ARAL-001_15F073_208L.jpg"
         },
         {
           "sku": "15F076",
           "volume": "1 L",
-          "image": "/media/production/ARAL-001_15F076_1L.jpg"
+          "image": "/media/01_products/ARAL-001/ARAL-001_15F076_1L.jpg"
         },
         {
           "sku": "15F078",
           "volume": "4 L",
-          "image": "/media/production/ARAL-001_15F078_4L.jpg"
+          "image": "/media/01_products/ARAL-001/ARAL-001_15F078_4L.jpg"
         },
         {
           "sku": "15F471",
           "volume": "5 L",
-          "image": "/media/production/ARAL-001_15F471_5L.jpg"
+          "image": "/media/01_products/ARAL-001/ARAL-001_15F471_5L.jpg"
         }
       ]
     },
@@ -231,7 +231,7 @@
         {
           "sku": "25094",
           "volume": "4 L",
-          "image": "/media/production/ARAL-002_25094_4L.jpg"
+          "image": "/media/01_products/ARAL-002/ARAL-002_25094_4L.jpg"
         }
       ]
     },
@@ -348,22 +348,22 @@
         {
           "sku": "20637",
           "volume": "1 L",
-          "image": "/media/production/ARAL-003_20637_1L.jpg"
+          "image": "/media/01_products/ARAL-003/ARAL-003_20637_1L.jpg"
         },
         {
           "sku": "20632",
           "volume": "208 L",
-          "image": "/media/production/ARAL-003_20632_208L.jpg"
+          "image": "/media/01_products/ARAL-003/ARAL-003_20632_208L.jpg"
         },
         {
           "sku": "20634",
           "volume": "4 L",
-          "image": "/media/production/ARAL-003_20634_4L.jpg"
+          "image": "/media/01_products/ARAL-003/ARAL-003_20634_4L.jpg"
         },
         {
           "sku": "20635",
           "volume": "5 L",
-          "image": "/media/production/ARAL-003_20635_5L.jpg"
+          "image": "/media/01_products/ARAL-003/ARAL-003_20635_5L.jpg"
         }
       ]
     },
@@ -479,17 +479,17 @@
         {
           "sku": "10332",
           "volume": "1 L",
-          "image": "/media/production/ARAL-004_10332_1L.jpg"
+          "image": "/media/01_products/ARAL-004/ARAL-004_10332_1L.jpg"
         },
         {
           "sku": "10333",
           "volume": "208 L",
-          "image": "/media/production/ARAL-004_10333_208L.jpg"
+          "image": "/media/01_products/ARAL-004/ARAL-004_10333_208L.jpg"
         },
         {
           "sku": "10334",
           "volume": "4 L",
-          "image": "/media/production/ARAL-004_10334_4L.jpg"
+          "image": "/media/01_products/ARAL-004/ARAL-004_10334_4L.jpg"
         }
       ]
     },
@@ -590,22 +590,22 @@
         {
           "sku": "20198",
           "volume": "1 L",
-          "image": "/media/production/ARAL-005_20198_1L.jpg"
+          "image": "/media/01_products/ARAL-005/ARAL-005_20198_1L.jpg"
         },
         {
           "sku": "20190",
           "volume": "208 L",
-          "image": "/media/production/ARAL-005_20190_208L.jpg"
+          "image": "/media/01_products/ARAL-005/ARAL-005_20190_208L.jpg"
         },
         {
           "sku": "20194",
           "volume": "4 L",
-          "image": "/media/production/ARAL-005_20194_4L.jpg"
+          "image": "/media/01_products/ARAL-005/ARAL-005_20194_4L.jpg"
         },
         {
           "sku": "20191",
           "volume": "60 L",
-          "image": "/media/production/ARAL-005_20191_60L.jpg"
+          "image": "/media/01_products/ARAL-005/ARAL-005_20191_60L.jpg"
         }
       ]
     },
@@ -723,17 +723,17 @@
         {
           "sku": "21407",
           "volume": "1 L",
-          "image": "/media/production/ARAL-006_21407_1L.jpg"
+          "image": "/media/01_products/ARAL-006/ARAL-006_21407_1L.jpg"
         },
         {
           "sku": "156EC2",
           "volume": "208 L",
-          "image": "/media/production/ARAL-006_156EC2_208L.jpg"
+          "image": "/media/01_products/ARAL-006/ARAL-006_156EC2_208L.jpg"
         },
         {
           "sku": "21404",
           "volume": "4 L",
-          "image": "/media/production/ARAL-006_21404_4L.jpg"
+          "image": "/media/01_products/ARAL-006/ARAL-006_21404_4L.jpg"
         }
       ]
     },
@@ -837,12 +837,12 @@
         {
           "sku": "16008",
           "volume": "1 L",
-          "image": "/media/production/ARAL-007_16008_1L.jpg"
+          "image": "/media/01_products/ARAL-007/ARAL-007_16008_1L.jpg"
         },
         {
           "sku": "16004",
           "volume": "4 L",
-          "image": "/media/production/ARAL-007_16004_4L.jpg"
+          "image": "/media/01_products/ARAL-007/ARAL-007_16004_4L.jpg"
         }
       ]
     },
@@ -861,17 +861,17 @@
         {
           "sku": "10508",
           "volume": "1 L",
-          "image": "/media/production/ARAL-008_10508_1L.jpg"
+          "image": "/media/01_products/ARAL-008/ARAL-008_10508_1L.jpg"
         },
         {
           "sku": "10502",
           "volume": "208 L",
-          "image": "/media/production/ARAL-008_10502_208L.jpg"
+          "image": "/media/01_products/ARAL-008/ARAL-008_10502_208L.jpg"
         },
         {
           "sku": "10504",
           "volume": "4 L",
-          "image": "/media/production/ARAL-008_10504_4L.jpg"
+          "image": "/media/01_products/ARAL-008/ARAL-008_10504_4L.jpg"
         }
       ]
     },
@@ -994,12 +994,12 @@
         {
           "sku": "15A8A",
           "volume": "1 L",
-          "image": "/media/production/ARAL-009_15A8A_1L.jpg"
+          "image": "/media/01_products/ARAL-009/ARAL-009_15A8A_1L.jpg"
         },
         {
           "sku": "15A8AD",
           "volume": "4 L",
-          "image": "/media/production/ARAL-009_15A8AD_4L.jpg"
+          "image": "/media/01_products/ARAL-009/ARAL-009_15A8AD_4L.jpg"
         }
       ]
     },
@@ -1126,22 +1126,22 @@
         {
           "sku": "15DBCC",
           "volume": "1 L",
-          "image": "/media/production/ARAL-010_15DBCC_1L.jpg"
+          "image": "/media/01_products/ARAL-010/ARAL-010_15DBCC_1L.jpg"
         },
         {
           "sku": "15DBC5",
           "volume": "20 L",
-          "image": "/media/production/ARAL-010_15DBC5_20L.jpg"
+          "image": "/media/01_products/ARAL-010/ARAL-010_15DBC5_20L.jpg"
         },
         {
           "sku": "15DBCE",
           "volume": "4 L",
-          "image": "/media/production/ARAL-010_15DBCE_4L.jpg"
+          "image": "/media/01_products/ARAL-010/ARAL-010_15DBCE_4L.jpg"
         },
         {
           "sku": "15F477",
           "volume": "5 L",
-          "image": "/media/production/ARAL-010_15F477_5L.jpg"
+          "image": "/media/01_products/ARAL-010/ARAL-010_15F477_5L.jpg"
         }
       ]
     },
@@ -1240,12 +1240,12 @@
         {
           "sku": "15F474",
           "volume": "1 L",
-          "image": "/media/production/ARAL-011_15F474_1L.jpg"
+          "image": "/media/01_products/ARAL-011/ARAL-011_15F474_1L-supplied.png"
         },
         {
           "sku": "160EC7",
           "volume": "5 L",
-          "image": "/media/production/ARAL-011_160EC7_5L.jpg"
+          "image": "/media/01_products/ARAL-011/ARAL-011_160EC7_5L.jpg"
         }
       ]
     },
@@ -1364,12 +1364,12 @@
         {
           "sku": "15F45F",
           "volume": "1 L",
-          "image": "/media/production/ARAL-012_15F45F_1L.webp"
+          "image": "/media/01_products/ARAL-012/ARAL-012_15F45F_1L.png"
         },
         {
           "sku": "15F460",
           "volume": "5 L",
-          "image": "/media/production/ARAL-012_15F460_5L.webp"
+          "image": "/media/01_products/ARAL-012/ARAL-012_15F460_5L.png"
         }
       ]
     },
@@ -1509,17 +1509,17 @@
         {
           "sku": "23937",
           "volume": "208 L",
-          "image": "/media/production/ARAL-013_23937_208L.jpg"
+          "image": "/media/01_products/ARAL-013/ARAL-013_23937_208L.jpg"
         },
         {
           "sku": "13932",
           "volume": "20 L",
-          "image": "/media/production/ARAL-013_13932_20L.jpg"
+          "image": "/media/01_products/ARAL-013/ARAL-013_13932_20L.jpg"
         },
         {
           "sku": "10625",
           "volume": "5 L",
-          "image": "/media/production/ARAL-013_10625_5L.webp"
+          "image": "/media/01_products/ARAL-013/ARAL-013_10625_5L.png"
         }
       ]
     },
@@ -1620,12 +1620,12 @@
         {
           "sku": "1620",
           "volume": "20 L",
-          "image": "/media/production/ARAL-014_1620_20L.jpg"
+          "image": "/media/01_products/ARAL-014/ARAL-014_1620_20L.jpg"
         },
         {
           "sku": "11289",
           "volume": "208 L",
-          "image": "/media/production/ARAL-014_11289_208L.jpg"
+          "image": "/media/01_products/ARAL-014/ARAL-014_11289_208L.jpg"
         }
       ]
     },
@@ -1764,22 +1764,22 @@
         {
           "sku": "11190",
           "volume": "208 L",
-          "image": "/media/production/ARAL-015_11190_208L.jpg"
+          "image": "/media/01_products/ARAL-015/ARAL-015_11190_208L.jpg"
         },
         {
           "sku": "22003",
           "volume": "20 L",
-          "image": "/media/production/ARAL-015_22003_20L.webp"
+          "image": "/media/01_products/ARAL-015/ARAL-015_22003_20L.png"
         },
         {
           "sku": "22004",
           "volume": "5 L",
-          "image": "/media/production/ARAL-015_22004_5L.jpg"
+          "image": "/media/01_products/ARAL-015/ARAL-015_22004_5L-approved.webp"
         },
         {
           "sku": "2682",
           "volume": "60 L",
-          "image": "/media/production/ARAL-015_2682_60L.jpg"
+          "image": "/media/01_products/ARAL-015/ARAL-015_2682_60L.jpg"
         }
       ]
     },
@@ -1924,17 +1924,17 @@
         {
           "sku": "22119",
           "volume": "208 L",
-          "image": "/media/production/ARAL-016_22119_208L.jpg"
+          "image": "/media/01_products/ARAL-016/ARAL-016_22119_208L.jpg"
         },
         {
           "sku": "11281",
           "volume": "20 L",
-          "image": "/media/production/ARAL-016_11281_20L.webp"
+          "image": "/media/01_products/ARAL-016/ARAL-016_11281_20L-approved.webp"
         },
         {
           "sku": "14047",
           "volume": "60 L",
-          "image": "/media/production/ARAL-016_14047_60L.jpg"
+          "image": "/media/01_products/ARAL-016/ARAL-016_14047_60L.jpg"
         }
       ]
     },
@@ -1953,7 +1953,7 @@
         {
           "sku": "90837",
           "volume": "1 L",
-          "image": "/media/production/ARAL-017_90837_1L.jpg"
+          "image": "/media/01_products/ARAL-017/ARAL-017_90837_1L.jpg"
         }
       ]
     }

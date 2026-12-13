@@ -56,5 +56,5 @@ async function resolveSvgPhoto(img){
  img.src=await loadedPhotos.get(svgUrl.href);await img.decode();
 }
 window.addEventListener('pagehide',()=>{stop();objectUrls.forEach(url=>URL.revokeObjectURL(url))});
-draw(fixed!==null&&Number.isFinite(fixed)?fixed:reduce.matches?DURATION:0);Promise.all([...scene.querySelectorAll('img')].map(resolveSvgPhoto).concat((async()=>{const side=new Image();side.src='assets/k-views/K_side.png';await side.decode();})())).then(()=>{scene.classList.add('ready');if(fixed!==null&&Number.isFinite(fixed))draw(fixed);else if(!document.hidden&&!autoStarted){autoStarted=true;play();}else draw(DURATION)}).catch(()=>{phase.textContent='РќРµ СѓРґР°Р»РѕСЃСЊ Р·Р°РіСЂСѓР·РёС‚СЊ С„РѕС‚РѕРіСЂР°С„РёРё вЂ” РїСЂРѕСЃРјРѕС‚СЂ РѕСЃС‚Р°РЅРѕРІР»РµРЅ';});
+draw(fixed!==null&&Number.isFinite(fixed)?fixed:reduce.matches?DURATION:0);Promise.all([...scene.querySelectorAll('img')].map(resolveSvgPhoto).concat((async()=>{const side=new Image();side.src='../../../../media/02_home/hero/animation/k-views/K_side.png';await side.decode();})())).then(()=>{scene.classList.add('ready');if(fixed!==null&&Number.isFinite(fixed))draw(fixed);else if(!document.hidden&&!autoStarted){autoStarted=true;play();}else draw(DURATION)}).catch(()=>{phase.textContent='РќРµ СѓРґР°Р»РѕСЃСЊ Р·Р°РіСЂСѓР·РёС‚СЊ С„РѕС‚РѕРіСЂР°С„РёРё вЂ” РїСЂРѕСЃРјРѕС‚СЂ РѕСЃС‚Р°РЅРѕРІР»РµРЅ';});
 })();
