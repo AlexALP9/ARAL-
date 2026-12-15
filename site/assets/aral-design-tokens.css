@@ -1,0 +1,88 @@
+/* ARAL Design System v1.0 — review candidate, not a production stylesheet.
+   Opt-in scope. No global selectors; no effect until .aral-ds is applied.
+   Source: HOME EXP-04 A+B · T1, T1 EXP-07, catalogue P2.1.
+   Nunito is loaded by the host site from the approved local resource. */
+.aral-ds {
+  --aral-white: #FFFFFF;
+  --aral-ice: #E6EEF9;
+  --aral-navy: #0A3266;
+  --aral-blue: #0055C3;
+  --aral-text: #334E68;
+  --aral-line: #D6E3F1;
+  --aral-font: Nunito, system-ui, sans-serif;
+  --aral-size-h1: 38px;
+  --aral-size-h2: 28px;
+  --aral-size-h3: 21px;
+  --aral-size-body: 16px;
+  --aral-size-small: 14px;
+  --aral-weight-regular: 400;
+  --aral-weight-emphasis: 650;
+  --aral-weight-action: 700;
+  --aral-weight-title: 750;
+  --aral-leading-h1: 1.18;
+  --aral-leading-h2: 1.2;
+  --aral-leading-h3: 1.3;
+  --aral-leading-body: 1.65;
+  --aral-leading-small: 1.6;
+  --aral-leading-action: 1.5;
+  --aral-leading-chip: 1.35;
+  --aral-space-1: 8px;
+  --aral-space-2: 16px;
+  --aral-space-3: 24px;
+  --aral-space-4: 32px;
+  --aral-space-5: 40px;
+  --aral-space-6: 48px;
+  --aral-space-7: 56px;
+  --aral-space-8: 64px;
+  --aral-content-max: 1320px;
+  --aral-gutter: 34px;
+  --aral-section-space: 64px;
+  --aral-column-gap: 48px;
+  --aral-radius-block: 0px;
+  --aral-radius-button: 2px;
+  --aral-rule: 1px solid var(--aral-line);
+  --aral-action-height: 48px;
+  --aral-motion-duration: 160ms;
+  --aral-motion-offset: 2px;
+  font-family: var(--aral-font);
+  font-size: var(--aral-size-body);
+  font-weight: var(--aral-weight-regular);
+  line-height: var(--aral-leading-body);
+  color: var(--aral-text);
+}
+.aral-ds .ds-h1 {font-size:var(--aral-size-h1);font-weight:750;line-height:var(--aral-leading-h1);color:var(--aral-navy)}
+.aral-ds .ds-h2 {font-size:var(--aral-size-h2);font-weight:750;line-height:var(--aral-leading-h2);letter-spacing:-.012em;color:var(--aral-navy)}
+.aral-ds .ds-h3 {font-size:var(--aral-size-h3);font-weight:650;line-height:var(--aral-leading-h3);letter-spacing:-.01em;color:var(--aral-navy)}
+.aral-ds .ds-body {font-size:var(--aral-size-body);font-weight:400;line-height:var(--aral-leading-body);color:var(--aral-text)}
+.aral-ds .ds-small {font-size:var(--aral-size-small);font-weight:400;line-height:var(--aral-leading-small);color:var(--aral-text)}
+.aral-ds .ds-emphasis {font-weight:650}
+.aral-ds .ds-link {color:var(--aral-blue);font-size:16px;font-weight:700;line-height:var(--aral-leading-action);text-underline-offset:4px}
+.aral-ds .ds-button {display:inline-flex;box-sizing:border-box;align-items:center;justify-content:center;max-width:100%;min-height:var(--aral-action-height);padding:12px 24px;border:1px solid var(--aral-navy);border-radius:var(--aral-radius-button);font:700 16px/1.5 var(--aral-font);text-align:center;white-space:normal;text-decoration:none;background:var(--aral-navy);color:var(--aral-white);box-shadow:none;cursor:pointer;transition:background-color var(--aral-motion-duration),color var(--aral-motion-duration),transform var(--aral-motion-duration)}
+.aral-ds .ds-button--outline {background:var(--aral-white);color:var(--aral-navy)}
+.aral-ds .ds-button--inverse {background:var(--aral-white);color:var(--aral-blue);border-color:var(--aral-white)}
+.aral-ds .ds-button--compare {padding:12px 18px;min-height:44px}
+.aral-ds .ds-button--outline[aria-pressed="true"] {background:var(--aral-navy);color:var(--aral-white)}
+@media(hover:hover) {
+  .aral-ds .ds-button:hover {background:var(--aral-blue);border-color:var(--aral-blue);color:var(--aral-white);transform:translateY(calc(-1 * var(--aral-motion-offset)))}
+  .aral-ds .ds-button--compare:hover {background:var(--aral-navy);border-color:var(--aral-navy);transform:none}
+}
+.aral-ds .ds-button:focus-visible,.aral-ds .ds-link:focus-visible {outline:2px solid var(--aral-blue);outline-offset:3px}
+.aral-ds .ds-band--dark :is(.ds-h2,.ds-h3,.ds-body,.ds-small,.ds-link) {color:var(--aral-white)}
+.aral-ds .ds-band--dark :is(.ds-button,.ds-link):focus-visible {outline-color:var(--aral-white)}
+.aral-ds .ds-band {padding:var(--aral-section-space) max(var(--aral-gutter),calc((100% - var(--aral-content-max))/2));border-top:var(--aral-rule);background:var(--aral-white)}
+.aral-ds .ds-band--ice {background:var(--aral-ice)}
+.aral-ds .ds-band--dark {background:var(--aral-navy);color:var(--aral-white)}
+.aral-ds .ds-grid {display:grid;gap:var(--aral-column-gap);align-items:center;grid-template-columns:minmax(0,38.2fr) minmax(0,61.8fr)}
+.aral-ds .ds-grid--reverse {grid-template-columns:minmax(0,61.8fr) minmax(0,38.2fr)}
+.aral-ds .ds-grid--equal {grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+/* Preserve stable semantic text roles; scope only to cooperation copy. */
+.aral-ds .ds-coop-copy > [data-aral-text-role="b2b-eyebrow"] {display:block;font-family:var(--aral-font);font-size:16px;font-weight:750;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:var(--aral-blue);margin:0 0 8px}
+.aral-ds .ds-coop-copy > [data-aral-text-role="b2b-title"] {font-family:var(--aral-font);font-size:28px;font-weight:750;line-height:1.2;letter-spacing:-.012em;text-transform:none;color:var(--aral-navy);margin:0 0 24px}
+.aral-ds .ds-coop-copy > [data-aral-text-role="b2b-description"] {font-family:var(--aral-font);font-size:16px;font-weight:400;line-height:1.65;letter-spacing:normal;text-transform:none;color:var(--aral-text);margin:16px 0}
+@media(max-width:1080px){.aral-ds {--aral-gutter:24px;--aral-section-space:48px}}
+@media(max-width:700px){.aral-ds {--aral-gutter:20px;--aral-section-space:40px;--aral-column-gap:24px}.aral-ds .ds-grid {grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.aral-ds .ds-button {transition:none;transform:none!important}}
+
+/* Card heading is a stable role above the photo. */
+.aral-ds .ds-product-title {box-sizing:border-box;padding:16px 16px 0;margin:0;font-size:var(--aral-size-h3);font-weight:var(--aral-weight-emphasis);line-height:var(--aral-leading-h3);letter-spacing:-.01em;color:var(--aral-navy);min-height:calc(2.6em + 16px);overflow-wrap:anywhere}
+@media(max-width:700px){.aral-ds .ds-product-title{min-height:0}}
