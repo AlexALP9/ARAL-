@@ -4,67 +4,67 @@
  const ROOT=new URL(script?.dataset.feedbackRoot||'./',document.baseURI);
  const to=p=>new URL(p,ROOT).href;
  const routes={
-  home:to('design/hero/prototypes/hero-4s-k-views/ARAL_home_links_preview.html'),
-  company:to('index-employer-feedback-r12-preview.html#company'),
-  products:to('pages/products-employer-feedback-r12-preview.html#/catalog'),
-  drivers:to('pages/drivers-employer-feedback-r12-preview.html'),
-  partners:to('pages/partners-employer-feedback-r12-preview.html'),
-  advantages:to('pages/advantages-employer-feedback-r12-preview.html'),
-  interesting:to('index-employer-feedback-r12-preview.html#interesting'),
-  contacts:to('pages/contacts-employer-feedback-r12-preview.html#contacts-stores')
+  home:to('/'),
+  company:to('/about/'),
+  products:to('/catalog/'),
+  drivers:to('/drivers/'),
+  partners:to('/partners/'),
+  advantages:to('/advantages/'),
+  interesting:to('/about/#interesting'),
+  contacts:to('/where-to-buy/#contacts-stores')
  };
  const linkMapping=[
- ['index-employer-feedback-r11-preview.html',to('index-employer-feedback-r12-preview.html')],
+ ['index-employer-feedback-r11-preview.html',to('/about/')],
  ['pages/products-employer-feedback-r11-preview.html',to('pages/products-employer-feedback-r12-preview.html')],
- ['pages/partners-employer-feedback-r11-preview.html',to('pages/partners-employer-feedback-r12-preview.html')],
- ['pages/contacts-employer-feedback-r11-preview.html',to('pages/contacts-employer-feedback-r12-preview.html')],
- ['pages/drivers-employer-feedback-r11-preview.html',to('pages/drivers-employer-feedback-r12-preview.html')],
- ['pages/advantages-employer-feedback-r11-preview.html',to('pages/advantages-employer-feedback-r12-preview.html')],
+ ['pages/partners-employer-feedback-r11-preview.html',to('/partners/')],
+ ['pages/contacts-employer-feedback-r11-preview.html',to('/where-to-buy/')],
+ ['pages/drivers-employer-feedback-r11-preview.html',to('/drivers/')],
+ ['pages/advantages-employer-feedback-r11-preview.html',to('/advantages/')],
 
- ['index-employer-feedback-r10-preview.html',to('index-employer-feedback-r12-preview.html')],
+ ['index-employer-feedback-r10-preview.html',to('/about/')],
  ['pages/products-employer-feedback-r10-preview.html',to('pages/products-employer-feedback-r12-preview.html')],
- ['pages/partners-employer-feedback-r10-preview.html',to('pages/partners-employer-feedback-r12-preview.html')],
- ['pages/contacts-employer-feedback-r10-preview.html',to('pages/contacts-employer-feedback-r12-preview.html')],
- ['pages/drivers-employer-feedback-r10-preview.html',to('pages/drivers-employer-feedback-r12-preview.html')],
- ['pages/advantages-employer-feedback-r10-preview.html',to('pages/advantages-employer-feedback-r12-preview.html')],
+ ['pages/partners-employer-feedback-r10-preview.html',to('/partners/')],
+ ['pages/contacts-employer-feedback-r10-preview.html',to('/where-to-buy/')],
+ ['pages/drivers-employer-feedback-r10-preview.html',to('/drivers/')],
+ ['pages/advantages-employer-feedback-r10-preview.html',to('/advantages/')],
 
- ['index-employer-feedback-r9-preview.html',to('index-employer-feedback-r12-preview.html')],
+ ['index-employer-feedback-r9-preview.html',to('/about/')],
  ['pages/products-employer-feedback-r9-preview.html',to('pages/products-employer-feedback-r12-preview.html')],
- ['pages/partners-employer-feedback-r9-preview.html',to('pages/partners-employer-feedback-r12-preview.html')],
- ['pages/contacts-employer-feedback-r9-preview.html',to('pages/contacts-employer-feedback-r12-preview.html')],
- ['pages/drivers-employer-feedback-r9-preview.html',to('pages/drivers-employer-feedback-r12-preview.html')],
- ['pages/advantages-employer-feedback-r9-preview.html',to('pages/advantages-employer-feedback-r12-preview.html')],
+ ['pages/partners-employer-feedback-r9-preview.html',to('/partners/')],
+ ['pages/contacts-employer-feedback-r9-preview.html',to('/where-to-buy/')],
+ ['pages/drivers-employer-feedback-r9-preview.html',to('/drivers/')],
+ ['pages/advantages-employer-feedback-r9-preview.html',to('/advantages/')],
 
- ['index-employer-feedback-r8-preview.html',to('index-employer-feedback-r12-preview.html')],
+ ['index-employer-feedback-r8-preview.html',to('/about/')],
  ['pages/products-employer-feedback-r8-preview.html',to('pages/products-employer-feedback-r12-preview.html')],
- ['pages/contacts-employer-feedback-r8-preview.html',to('pages/contacts-employer-feedback-r12-preview.html')],
- ['pages/partners-employer-feedback-r8-preview.html',to('pages/partners-employer-feedback-r12-preview.html')],
- ['pages/drivers-employer-feedback-r8-preview.html',to('pages/drivers-employer-feedback-r12-preview.html')],
- ['pages/advantages-employer-feedback-r8-preview.html',to('pages/advantages-employer-feedback-r12-preview.html')],
- ['index-employer-feedback-r5-preview.html',to('index-employer-feedback-r12-preview.html')],
+ ['pages/contacts-employer-feedback-r8-preview.html',to('/where-to-buy/')],
+ ['pages/partners-employer-feedback-r8-preview.html',to('/partners/')],
+ ['pages/drivers-employer-feedback-r8-preview.html',to('/drivers/')],
+ ['pages/advantages-employer-feedback-r8-preview.html',to('/advantages/')],
+ ['index-employer-feedback-r5-preview.html',to('/about/')],
  ['pages/products-employer-feedback-r5-preview.html',to('pages/products-employer-feedback-r12-preview.html')],
- ['pages/contacts-employer-feedback-r5-preview.html',to('pages/contacts-employer-feedback-r12-preview.html')],
- ['pages/drivers-employer-feedback-r5-preview.html',to('pages/drivers-employer-feedback-r12-preview.html')],
- ['pages/partners-employer-feedback-r5-preview.html',to('pages/partners-employer-feedback-r12-preview.html')],
- ['pages/advantages-employer-feedback-r5-preview.html',to('pages/advantages-employer-feedback-r12-preview.html')],
- ['index-employer-feedback-r4-preview.html',to('index-employer-feedback-r12-preview.html')],
+ ['pages/contacts-employer-feedback-r5-preview.html',to('/where-to-buy/')],
+ ['pages/drivers-employer-feedback-r5-preview.html',to('/drivers/')],
+ ['pages/partners-employer-feedback-r5-preview.html',to('/partners/')],
+ ['pages/advantages-employer-feedback-r5-preview.html',to('/advantages/')],
+ ['index-employer-feedback-r4-preview.html',to('/about/')],
  ['pages/products-employer-feedback-r4-preview.html',to('pages/products-employer-feedback-r12-preview.html')],
- ['pages/contacts-employer-feedback-r4-preview.html',to('pages/contacts-employer-feedback-r12-preview.html')],
- ['pages/drivers-employer-feedback-r4-preview.html',to('pages/drivers-employer-feedback-r12-preview.html')],
- ['pages/partners-employer-feedback-r4-preview.html',to('pages/partners-employer-feedback-r12-preview.html')],
- ['pages/advantages-employer-feedback-r4-preview.html',to('pages/advantages-employer-feedback-r12-preview.html')],
- ['index-employer-feedback-r3-preview.html',to('index-employer-feedback-r12-preview.html')],
+ ['pages/contacts-employer-feedback-r4-preview.html',to('/where-to-buy/')],
+ ['pages/drivers-employer-feedback-r4-preview.html',to('/drivers/')],
+ ['pages/partners-employer-feedback-r4-preview.html',to('/partners/')],
+ ['pages/advantages-employer-feedback-r4-preview.html',to('/advantages/')],
+ ['index-employer-feedback-r3-preview.html',to('/about/')],
  ['pages/products-employer-feedback-r3-preview.html',to('pages/products-employer-feedback-r12-preview.html')],
- ['pages/contacts-employer-feedback-r3-preview.html',to('pages/contacts-employer-feedback-r12-preview.html')],
- ['pages/drivers-employer-feedback-r3-preview.html',to('pages/drivers-employer-feedback-r12-preview.html')],
- ['pages/partners-employer-feedback-r3-preview.html',to('pages/partners-employer-feedback-r12-preview.html')],
- ['pages/advantages-employer-feedback-r3-preview.html',to('pages/advantages-employer-feedback-r12-preview.html')],
- ['index-employer-feedback-r1-preview.html',to('index-employer-feedback-r12-preview.html')],
+ ['pages/contacts-employer-feedback-r3-preview.html',to('/where-to-buy/')],
+ ['pages/drivers-employer-feedback-r3-preview.html',to('/drivers/')],
+ ['pages/partners-employer-feedback-r3-preview.html',to('/partners/')],
+ ['pages/advantages-employer-feedback-r3-preview.html',to('/advantages/')],
+ ['index-employer-feedback-r1-preview.html',to('/about/')],
  ['pages/products-employer-feedback-r1-preview.html',to('pages/products-employer-feedback-r12-preview.html')],
- ['pages/drivers-employer-feedback-r1-preview.html',to('pages/drivers-employer-feedback-r12-preview.html')],
- ['pages/partners-employer-feedback-r1-preview.html',to('pages/partners-employer-feedback-r12-preview.html')],
- ['pages/advantages-employer-feedback-r1-preview.html',to('pages/advantages-employer-feedback-r12-preview.html')],
- ['pages/contacts-employer-feedback-r1-preview.html',to('pages/contacts-employer-feedback-r12-preview.html')],
+ ['pages/drivers-employer-feedback-r1-preview.html',to('/drivers/')],
+ ['pages/partners-employer-feedback-r1-preview.html',to('/partners/')],
+ ['pages/advantages-employer-feedback-r1-preview.html',to('/advantages/')],
+ ['pages/contacts-employer-feedback-r1-preview.html',to('/where-to-buy/')],
  ['design/hero/prototypes/hero-4s-k-views/ARAL_home_contour_2A_footer_preview.html',routes.home],
  ['design/hero/prototypes/hero-4s-k-views/ARAL_home_markup_preview.html',routes.home],
  ['index-footer-preview.html',routes.company],
@@ -97,7 +97,8 @@
    for(const [from,target] of linkMapping){
     if(old.pathname.endsWith('/'+from)){
      const u=new URL(target);
-     if(old.hash)u.hash=old.hash;
+     u.search=old.search;
+     if(old.hash && old.hash!=='#/catalog')u.hash=old.hash;
      a.href=u.href;return;
     }
    }
@@ -150,7 +151,7 @@
    document.querySelectorAll('main a[href],.aral-global-footer a[href]').forEach(a=>{
     if(a.classList.contains('aral-review-toggle'))return;
     let u;try{u=new URL(a.href)}catch{return}
-    let category=u.pathname.includes('drivers-employer-feedback-')?'ДЛЯ ВОДИТЕЛЕЙ':u.hash==='#interesting'?'ИНТЕРЕСНОЕ':null;
+    let category=(u.pathname==='/drivers/'||u.pathname.includes('drivers-employer-feedback-'))?'ДЛЯ ВОДИТЕЛЕЙ':u.hash==='#interesting'?'ИНТЕРЕСНОЕ':null;
     if(!category)return;
     n++;a.classList.add('aral-review-route');a.dataset.aralReviewTip=category+' · '+n;
    });

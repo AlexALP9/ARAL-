@@ -20,7 +20,10 @@
 | Путь | Назначение |
 | --- | --- |
 | `site/` | Публичная часть сайта, document root |
-| `site/pages/` | Внутренние страницы |
+| `site/pages/` | Внутренние страницы и прежний вход в каталог |
+| `site/catalog/`, `site/products/` | Каталог, сравнение, 8 категорий SAE и 16 карточек |
+| `site/index.php`, `site/{about,advantages,partners,where-to-buy,drivers}/index.php` | Главная и пять основных разделов |
+| `tools/build-catalog.cjs`, `tools/site-pages.cjs` | Генератор SEO/GEO BASE 1.0 и подготовка шаблонов R12 |
 | `site/media/` | Изображения продукции, главной и остальных страниц |
 | `site/assets/` | Общие стили, скрипты и графика интерфейса |
 | `site/current/catalog/` | Публичные товарные данные |
@@ -31,14 +34,41 @@
 
 ## Локальный запуск
 
-Главная — `site/design/hero/prototypes/hero-4s-k-views/ARAL_home_links_preview.html`.
+Главная открывается по адресу `/` через `site/index.php`. Для просмотра из корня репозитория запустите PHP 8.3, если порт 8014 свободен. Публичный корень — только `site/`.
 
-Из корня репозитория запустите PHP 8.3 в терминале (при необходимости используйте полный путь к php.exe):
+    php -S 127.0.0.1:8014 -t site
 
-    php -S 127.0.0.1:8012 -t site
+[Главная](http://127.0.0.1:8014/) · [О бренде](http://127.0.0.1:8014/about/) · [Интересное](http://127.0.0.1:8014/about/#interesting) · [Преимущества](http://127.0.0.1:8014/advantages/) · [Сотрудничество](http://127.0.0.1:8014/partners/) · [Где купить](http://127.0.0.1:8014/where-to-buy/) · [Для водителей](http://127.0.0.1:8014/drivers/)
 
-[Открыть главную](http://127.0.0.1:8012/design/hero/prototypes/hero-4s-k-views/ARAL_home_links_preview.html) · [Каталог](http://127.0.0.1:8012/pages/products-employer-feedback-r12-preview.html#/catalog) · [B11](http://127.0.0.1:8012/pages/ARAL-business-preview-B11.html)
+[Каталог](http://127.0.0.1:8014/catalog/) · [Сравнение](http://127.0.0.1:8014/catalog/compare/) · [B11](http://127.0.0.1:8014/pages/ARAL-business-preview-B11.html)
 
 Без рабочей внешней конфигурации форма B11 работает в режиме предпросмотра по умолчанию. Пример настроек — `aral-b2b-private/config.example.php`. Храните рабочие настройки вне `site/` и Git. Реальную отправку не запускать без отдельного согласования. Публичный хостинг — отдельное направление работ.
+
+### SEO/GEO BASE 1.0
+
+| Категория | Карточки с постоянными адресами |
+| --- | --- |
+| [5W-30](http://127.0.0.1:8014/catalog/5w-30/) | [HighTronic F](http://127.0.0.1:8014/products/hightronic-f-5w-30/) · [HighTronic J](http://127.0.0.1:8014/products/hightronic-j-5w-30/) · [HighTronic R](http://127.0.0.1:8014/products/hightronic-r-5w-30/) · [SuperTronic K](http://127.0.0.1:8014/products/supertronic-k-5w-30/) |
+| [5W-40](http://127.0.0.1:8014/catalog/5w-40/) | [HighTronic](http://127.0.0.1:8014/products/hightronic-5w-40/) · [HighTronic M](http://127.0.0.1:8014/products/hightronic-m-5w-40/) |
+| [0W-20](http://127.0.0.1:8014/catalog/0w-20/) | [SuperTronic Longlife IV FE](http://127.0.0.1:8014/products/supertronic-longlife-iv-fe-0w-20/) |
+| [0W-30](http://127.0.0.1:8014/catalog/0w-30/) | [SuperTronic E](http://127.0.0.1:8014/products/supertronic-e-0w-30/) · [SuperTronic Longlife III](http://127.0.0.1:8014/products/supertronic-longlife-iii-0w-30/) |
+| [0W-40](http://127.0.0.1:8014/catalog/0w-40/) | [SuperTronic G](http://127.0.0.1:8014/products/supertronic-g-0w-40/) |
+| [5W-20](http://127.0.0.1:8014/catalog/5w-20/) | [EcoTronic F](http://127.0.0.1:8014/products/ecotronic-f-5w-20/) |
+| [10W-40](http://127.0.0.1:8014/catalog/10w-40/) | [BlueTronic II](http://127.0.0.1:8014/products/bluetronic-ii-10w-40/) · [MegaTurboral](http://127.0.0.1:8014/products/megaturboral-10w-40/) · [MegaTurboral LA](http://127.0.0.1:8014/products/megaturboral-la-10w-40/) · [ExtraTurboral SAE](http://127.0.0.1:8014/products/extraturboral-10w-40/) |
+| [15W-40](http://127.0.0.1:8014/catalog/15w-40/) | [Turboral (Plus)](http://127.0.0.1:8014/products/turboral-plus-15w-40/) |
+
+Всего 32 постоянных маршрута. У 28 нет запрета индексации, включая 0W-20 с памяткой по выбору и артикулами ARAL-012. У 0W-40, 5W-20, 15W-40 и сравнения остаётся `noindex`. «Интересное» — раздел страницы бренда. B11 сохраняет прежний адрес и учитывается отдельно.
+
+Старые HTML-адреса, включая ссылки вида `/pages/products-employer-feedback-r12-preview.html#/product/ARAL-001`, переходят на новые через JavaScript. Для прямых ссылок используйте постоянные адреса из таблицы. Перенаправление со старых форм постоянного пути без завершающего слеша или с `index.php` сохраняет строку запроса.
+
+### Сборка и проверка
+
+Готовые страницы можно смотреть без Node.js. Чтобы проверить их воспроизводимость без записи, из корня репозитория выполните
+
+    node tools/build-catalog.cjs --check
+
+Ожидаемый вывод — `Routes: 32 Differences: 0`. При согласованных правках редактируйте исходные шаблоны R12 и общие компоненты, включая [каталог](site/assets/aral-catalog.js), [шаблон главной](site/design/hero/prototypes/hero-4s-k-views/ARAL_home_links_preview.html) и [обработку основных разделов](tools/site-pages.cjs). Сгенерированные `index.php` обновляет `node tools/build-catalog.cjs`. После генерации повторите проверку и просмотрите diff.
+
+[Статус и отложенные задачи](PROJECT_STATUS.md#base-10).
 
 [Отчёт о миграции изображений](site/docs/ARAL_IMAGE_MIGRATION_BROWSER_TEST_REPORT.md).
