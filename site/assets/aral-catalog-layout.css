@@ -1,0 +1,241 @@
+/* ARAL Design System v1.0 — approved catalogue EXP-05; only listing routes. */
+
+/* EXP-01: local visual proposal, listing cards only. */
+body[data-aral-brand-page="products"] #assortment .cards{align-items:stretch;gap:20px!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal{display:flex!important;flex-direction:column!important;min-width:0!important;overflow:hidden!important;border:1px solid #D6E3F1!important;border-radius:0!important;background:#fff!important;box-shadow:none!important;transform:none!important;isolation:isolate;transition:border-color 160ms!important;perspective:none!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal:is(:hover,:focus-within){border-color:#0055C3!important;box-shadow:none!important;transform:none!important;background:#fff!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal::before,body[data-aral-brand-page="products"] #assortment .product-card--minimal::after,body[data-aral-brand-page="products"] #assortment .product-card--minimal .product-photo::after,body[data-aral-brand-page="products"] #assortment .product-card--minimal .pin-perspective{content:none!important;display:none!important;animation:none!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal > .pc-title{box-sizing:border-box;padding:16px 16px 0!important;margin:0!important;min-height:calc(2.6em + 16px);font:650 21px/1.3 Nunito,system-ui,sans-serif!important;letter-spacing:-.01em!important;color:#0A3266!important;overflow-wrap:anywhere;text-align:left;transform:none!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal .product-photo{border-radius:0!important;background:#fff!important;box-shadow:none!important;transform:none!important;overflow:hidden!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal .product-photo img{transform:none!important;filter:none!important;transition:none!important;object-fit:contain!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal .pc-body{display:flex!important;flex:1!important;flex-direction:column!important;min-height:0!important;padding:16px!important;gap:12px!important;transform:none!important;background:#fff!important;box-shadow:none!important;border-radius:0!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal :is(.specchips,.pc-volumes){margin:0!important;gap:5px!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal :is(.specchips span,.pc-volumes span){border-radius:0!important;background:#E6EEF9!important;color:#334E68!important;border:0!important;font:400 14px/1.35 Nunito,system-ui,sans-serif!important;letter-spacing:0!important;overflow-wrap:anywhere;white-space:normal!important;box-shadow:none!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal .pc-foot{margin-top:auto!important;padding-top:8px!important;border:0!important;display:flex!important;align-items:stretch!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal .compare-add{box-sizing:border-box;width:100%!important;min-height:44px!important;padding:12px 18px!important;font:700 16px/1.35 Nunito,system-ui,sans-serif!important;letter-spacing:0!important;text-align:center!important;background:#0055C3!important;color:#fff!important;border:1px solid #0055C3!important;border-radius:2px!important;box-shadow:none!important;transform:none!important;white-space:normal!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal .compare-add:is(:hover,:focus-visible,.selected){background:#0A3266!important;border-color:#0A3266!important;color:#fff!important}
+body[data-aral-brand-page="products"] #assortment .product-card--minimal:focus-visible,body[data-aral-brand-page="products"] #assortment .product-card--minimal .compare-add:focus-visible{outline:2px solid #0055C3!important;outline-offset:3px!important}
+@media(max-width:700px){body[data-aral-brand-page="products"] #assortment .cards{grid-template-columns:1fr!important;gap:16px!important}body[data-aral-brand-page="products"] #assortment .product-card--minimal > .pc-title{min-height:0!important}body[data-aral-brand-page="products"] #assortment .product-card--minimal .product-photo{height:220px!important}body[data-aral-brand-page="products"] #assortment .product-card--minimal .product-photo img{max-height:200px!important}}
+
+
+
+/* EXP-02: requested global corrections, before typography/geometry review. */
+body[data-aral-brand-page="products"] #assortment .aral-vehicle-chooser{background:#E6EEF9!important;border-color:#D6E3F1!important}
+body[data-aral-brand-page="products"] #assortment .aral-vehicle-chooser button[data-vehicle]{background:#FFFFFF!important;color:#0055C3!important;border-color:#D6E3F1!important;justify-content:center!important;box-shadow:none!important}
+body[data-aral-brand-page="products"] #assortment .aral-vehicle-chooser .vehicle-label{text-align:center!important}
+body[data-aral-brand-page="products"] #assortment .aral-vehicle-chooser button[data-vehicle]:hover{border-color:#0055C3!important}
+body[data-aral-brand-page="products"] #assortment .aral-vehicle-chooser button[data-vehicle][aria-pressed="true"]{background:#0055C3!important;color:#FFFFFF!important;border-color:#0055C3!important}
+body[data-aral-brand-page="products"] #assortment .aral-vehicle-chooser button[data-vehicle][aria-pressed="true"]:hover{background:#0A3266!important;border-color:#0A3266!important}
+body[data-aral-brand-page="products"] #assortment .aral-vehicle-chooser button[data-vehicle]:focus-visible{outline:2px solid #0055C3!important;outline-offset:3px!important}
+body[data-aral-brand-page="products"] .direction .direction-card a:is([data-magnetic="route-retail"],[data-magnetic="route-importer"]){background:#FFFFFF!important;color:#0055C3!important;border-color:#FFFFFF!important;box-shadow:none!important}
+body[data-aral-brand-page="products"] .direction .direction-card a:is([data-magnetic="route-retail"],[data-magnetic="route-importer"]):hover{background:#E6EEF9!important;color:#0A3266!important;border-color:#E6EEF9!important}
+body[data-aral-brand-page="products"] .direction .direction-card a:is([data-magnetic="route-retail"],[data-magnetic="route-importer"]):focus-visible{outline:2px solid #FFFFFF!important;outline-offset:4px!important}
+
+
+
+/* EXP-03 · ARAL Design System v1.0 · catalog only.
+   Scope ends at the catalogue route; shared header/footer, P2.1 and comparison table untouched. */
+body[data-aral-brand-page="products"] #main:has(> #assortment) {
+  --aral-white:#FFFFFF; --aral-ice:#E6EEF9; --aral-navy:#0A3266; --aral-blue:#0055C3;
+  --aral-text:#334E68; --aral-line:#D6E3F1; --aral-font:Nunito,system-ui,sans-serif;
+  --aral-gutter:34px; --aral-content-max:1320px; --aral-section-space:64px; --aral-column-gap:48px;
+  --aral-radius-block:0px; --aral-radius-button:2px;
+  --aral-rule:1px solid var(--aral-line); --aral-action-height:48px;
+  --aral-motion-duration:160ms;
+  font:400 16px/1.65 var(--aral-font)!important;
+  color:var(--aral-text)!important; background:var(--aral-white)!important;
+}
+/* Full width editorial bands with the same inner edge as the home page. */
+#main:has(> #assortment) > :is(.hero,.info-section,.direction) > .wrap,
+#main:has(> #assortment) > #assortment.wrap {
+  width:100%;max-width:none!important;margin:0 auto!important;
+  padding-inline:max(var(--aral-gutter),calc((100% - var(--aral-content-max))/2))!important;
+}
+#main:has(> #assortment) > :is(.hero,.info-section,.direction) {
+  padding-block:var(--aral-section-space)!important;
+  border-top:var(--aral-rule)!important;border-bottom:0!important;
+  background-image:none!important;
+}
+#main:has(> #assortment) > .hero {background:var(--aral-white)!important;border-top:0!important;}
+#main:has(> #assortment) > :is(.hero,.direction)::before,
+#main:has(> #assortment) > :is(.hero,.direction)::after {content:none!important;display:none!important;}
+#main:has(> #assortment) > .hero .hero-grid {
+  grid-template-columns:minmax(0,38.2fr) minmax(0,61.8fr)!important;
+  min-height:0!important;gap:var(--aral-column-gap)!important;align-items:center!important;
+}
+#main:has(> #assortment) .hero .hero-copy {padding:0!important;max-width:none!important;min-width:0;}
+#main:has(> #assortment) .hero-copy h1 {
+  font:750 38px/1.18 var(--aral-font)!important;letter-spacing:-.012em!important;
+  margin:0 0 24px!important;color:var(--aral-navy)!important;
+}
+#main:has(> #assortment) .hero-copy h1 span {color:var(--aral-blue)!important;}
+#main:has(> #assortment) .hero .intro {font:400 16px/1.65 var(--aral-font)!important;color:var(--aral-text)!important;max-width:none!important;}
+#main:has(> #assortment) .hero .intro p {margin:0 0 16px!important;}
+#main:has(> #assortment) .hero .intro p:last-child {margin-bottom:0!important;}
+#main:has(> #assortment) .hero-links {margin:24px 0 0!important;gap:16px!important;}
+#main:has(> #assortment) .hero-art--supplied {height:auto!important;min-height:0!important;max-height:none!important;overflow:hidden!important;}
+#main:has(> #assortment) .hero-art--supplied img {
+  position:relative!important;inset:auto!important;display:block!important;width:100%!important;height:auto!important;
+  max-width:100%!important;max-height:none!important;object-fit:contain!important;border-radius:0!important;filter:none!important;transform:none!important;
+}
+#main:has(> #assortment) :is(.section-intro,.info-section,.direction-intro) h2 {
+  font:750 28px/1.2 var(--aral-font)!important;letter-spacing:-.012em!important;color:var(--aral-navy)!important;
+  margin:0 0 24px!important;
+}
+#main:has(> #assortment) :is(.hero-links,.direction-card,.catalog-toolbar,.filters) .btn {
+  font:700 16px/1.5 var(--aral-font)!important;letter-spacing:0!important;min-height:48px!important;height:auto!important;
+  padding:12px 24px!important;border:1px solid var(--aral-navy)!important;border-radius:2px!important;
+  max-width:100%;white-space:normal!important;text-align:center!important;box-shadow:none!important;transform:none!important;
+  transition:background-color 160ms,color 160ms,border-color 160ms!important;
+}
+#main:has(> #assortment) :is(.hero-links,.filters) .btn-primary {background:var(--aral-navy)!important;color:var(--aral-white)!important;}
+#main:has(> #assortment) :is(.hero-links,.catalog-toolbar) .btn-outline {background:var(--aral-white)!important;color:var(--aral-navy)!important;}
+#main:has(> #assortment) :is(.hero-links,.catalog-toolbar,.filters) .btn:hover {background:var(--aral-blue)!important;border-color:var(--aral-blue)!important;color:var(--aral-white)!important;}
+#main:has(> #assortment) :is(a,button,input,select):focus-visible {outline:2px solid var(--aral-blue)!important;outline-offset:3px!important;}
+/* Listing section — ice band, flat white filters/cards. */
+body[data-aral-brand-page="products"] #main > #assortment {
+  background:var(--aral-ice)!important;padding-block:var(--aral-section-space)!important;border-top:var(--aral-rule)!important;
+}
+#main > #assortment .section-intro {padding:0!important;margin:0 0 24px!important;display:block!important;}
+#main > #assortment .section-intro h2 {margin:0!important;}
+body[data-aral-brand-page="products"] #main #assortment .aral-vehicle-chooser {
+  border-radius:0!important;padding:16px!important;gap:16px!important;margin:0 0 32px!important;
+  background:var(--aral-ice)!important;border:1px solid var(--aral-line)!important;box-shadow:none!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+}
+body[data-aral-brand-page="products"] #main #assortment .aral-vehicle-chooser button[data-vehicle] {
+  font:700 16px/1.5 var(--aral-font)!important;letter-spacing:0!important;border-radius:2px!important;
+  min-height:48px!important;height:auto!important;padding:12px 24px!important;transform:none!important;white-space:normal!important;
+  transition:background-color 160ms,border-color 160ms,color 160ms!important;
+}
+body[data-aral-brand-page="products"] #main #assortment .aral-vehicle-chooser .vehicle-label {font:inherit!important;}
+#main > #assortment .catalog-layout {gap:24px!important;padding-bottom:0!important;grid-template-columns:272px minmax(0,1fr)!important;}
+#main > #assortment .catalog-layout > div {min-width:0;}
+#main > #assortment .filters {border:var(--aral-rule)!important;border-radius:0!important;background:var(--aral-white)!important;padding:24px!important;box-shadow:none!important;}
+#main > #assortment .filter-head {font:650 21px/1.3 var(--aral-font)!important;color:var(--aral-navy)!important;margin:0 0 24px!important;gap:8px;align-items:center;flex-wrap:wrap;}
+#main > #assortment .filters-buttons {gap:8px!important;}
+#main > #assortment .clear-btn {font:700 14px/1.5 var(--aral-font)!important;color:var(--aral-blue)!important;}
+#main > #assortment .clear-btn:hover {text-decoration:underline;text-underline-offset:3px;}
+#main > #assortment .filters .filter-group {padding:16px 0 0!important;margin:0 0 16px!important;border-top:var(--aral-rule)!important;}
+#main > #assortment .filter-group label {font:650 14px/1.4 var(--aral-font)!important;letter-spacing:0!important;color:var(--aral-navy)!important;margin:0 0 8px!important;}
+#main > #assortment :is(.filter-group select,.searchbox input,.select-sort) {
+  font:400 16px/1.5 var(--aral-font)!important;color:var(--aral-text)!important;
+  border:1px solid var(--aral-line)!important;border-radius:0!important;min-height:48px!important;height:48px!important;
+  background:var(--aral-white)!important;box-shadow:none!important;max-width:100%;min-width:0;
+}
+#main > #assortment .filter-group select {padding:0 8px!important;}
+#main > #assortment .filter-group select:not(:has(option:checked[value=""])) {border-color:var(--aral-blue)!important;}
+#main > #assortment :is(.filter-foot,.catalog-disclaimer,.result-note) {font:400 14px/1.6 var(--aral-font)!important;color:var(--aral-text)!important;}
+#main > #assortment .catalog-disclaimer {margin:24px 0 0!important;}
+#main > #assortment .catalog-toolbar {gap:16px!important;margin:0 0 16px!important;}
+#main > #assortment .catalog-toolbar .searchbox {min-width:0!important;}
+#main > #assortment .searchbox input {padding:8px 12px 8px 40px!important;}
+#main > #assortment .searchbox:before {color:var(--aral-blue)!important;left:12px!important;top:12px!important;}
+#main > #assortment .searchbox input::placeholder {color:var(--aral-text)!important;opacity:1;}
+#main > #assortment .select-sort {padding:0 12px!important;max-width:240px;}
+#main > #assortment .result-note {margin:0 0 16px!important;}
+#main > #assortment .result-note strong {font-weight:650!important;color:var(--aral-navy)!important;}
+body[data-aral-brand-page="products"] #main #assortment .cards {gap:24px!important;}
+#main > #assortment .filters-close {border-radius:2px!important;color:var(--aral-navy)!important;background:var(--aral-ice)!important;}
+/* Technical guidance — equal rules, no rounding. */
+#main:has(> #assortment) > .info-section {background:var(--aral-white)!important;}
+#main:has(> #assortment) .info-grid {grid-template-columns:minmax(0,38.2fr) minmax(0,61.8fr)!important;gap:var(--aral-column-gap)!important;align-items:start!important;}
+#main:has(> #assortment) .info-section .lead {font:400 16px/1.65 var(--aral-font)!important;color:var(--aral-text)!important;margin:0!important;}
+#main:has(> #assortment) > .info-section .steps {gap:16px!important;}
+#main:has(> #assortment) .step {border:var(--aral-rule)!important;background:var(--aral-ice)!important;border-radius:0!important;box-shadow:none!important;padding:24px!important;grid-template-columns:32px minmax(0,1fr)!important;gap:16px!important;}
+#main:has(> #assortment) .step-index {font:750 16px/1.5 var(--aral-font)!important;color:var(--aral-blue)!important;}
+#main:has(> #assortment) :is(.step,.direction-card) h3 {font:650 21px/1.3 var(--aral-font)!important;letter-spacing:-.01em!important;margin:0 0 16px!important;color:var(--aral-navy)!important;}
+#main:has(> #assortment) :is(.step,.direction-card) p {font:400 16px/1.65 var(--aral-font)!important;margin:0!important;color:var(--aral-text)!important;max-width:none!important;}
+/* Approved two routes, equal cards, original content and white/blue actions. */
+#main:has(> #assortment) > .direction {background:var(--aral-navy)!important;color:var(--aral-white)!important;}
+#main:has(> #assortment) .direction-content {grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px!important;}
+#main:has(> #assortment) .direction-intro {margin:0!important;}
+#main:has(> #assortment) .direction-intro h2 {margin:0!important;color:var(--aral-white)!important;}
+#main:has(> #assortment) .direction-card {border:1px solid var(--aral-line)!important;background:var(--aral-navy)!important;border-radius:0!important;backdrop-filter:none!important;box-shadow:none!important;padding:24px!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:16px!important;}
+#main:has(> #assortment) .direction-card :is(h3,p) {color:var(--aral-white)!important;margin:0!important;}
+#main:has(> #assortment) .direction-card p {flex:1;}
+#main:has(> #assortment) .direction-card .btn {margin:8px 0 0!important;}
+#main:has(> #assortment) .direction-card .btn:focus-visible {outline-color:var(--aral-white)!important;}
+/* Floating comparison is visible only after a selection; keep existing mechanics. */
+body[data-aral-brand-page="products"]:has(#main > #assortment) #floatingCompare {background:#0A3266!important;border-radius:0!important;box-shadow:none!important;font:400 14px/1.5 Nunito,system-ui,sans-serif!important;}
+body[data-aral-brand-page="products"]:has(#main > #assortment) #floatingCompare b {background:#FFFFFF!important;color:#0A3266!important;border-radius:0!important;}
+body[data-aral-brand-page="products"]:has(#main > #assortment) #floatingCompare a {font:700 16px/1.5 Nunito,system-ui,sans-serif!important;}
+@media(max-width:1080px) {
+  body[data-aral-brand-page="products"] #main:has(> #assortment) {--aral-gutter:24px;--aral-section-space:48px;--aral-column-gap:24px;}
+  #main > #assortment .catalog-layout {grid-template-columns:240px minmax(0,1fr)!important;}
+  #main > #assortment .filters {padding:16px!important;}
+}
+@media(max-width:940px) {
+  #main:has(> #assortment) > .hero .hero-grid,#main:has(> #assortment) .info-grid {grid-template-columns:1fr!important;}
+}
+@media(max-width:800px) {
+  #main > #assortment .catalog-layout {grid-template-columns:1fr!important;}
+  #main > #assortment .filters {padding:24px 16px 100px!important;}
+}
+@media(max-width:700px) {
+  body[data-aral-brand-page="products"] #main:has(> #assortment) {--aral-gutter:20px;--aral-section-space:40px;}
+  #main:has(> #assortment) .hero-links {flex-direction:column!important;align-items:stretch!important;}
+  body[data-aral-brand-page="products"] #main #assortment .aral-vehicle-chooser {gap:8px!important;padding:8px!important;}
+  body[data-aral-brand-page="products"] #main #assortment .aral-vehicle-chooser button[data-vehicle] {padding:8px!important;min-height:64px!important;}
+  #main > #assortment .catalog-toolbar {gap:8px!important;}
+  #main > #assortment .select-sort {max-width:none!important;}
+  body[data-aral-brand-page="products"] #main #assortment .cards {gap:16px!important;}
+  #main:has(> #assortment) .direction-content {grid-template-columns:1fr!important;gap:16px!important;}
+  #main:has(> #assortment) .direction-card {padding:24px 16px!important;}
+  #main:has(> #assortment) .step {grid-template-columns:24px minmax(0,1fr)!important;padding:16px!important;gap:8px!important;}
+}
+@media(prefers-reduced-motion:reduce){#main:has(> #assortment) :is(button,a,input,select){transition:none!important;}}
+
+/* Keep the catalog surface plain, as on the approved home product band. */
+#main:has(> #assortment)::before,#main:has(> #assortment)::after,#main > #assortment::before,#main > #assortment::after {content:none!important;display:none!important;}
+
+
+
+
+/* EXP-04: page-specific B section bands from Advantages EXP-07; preserve T1 and EXP-03 interactions. */
+body[data-aral-brand-page="products"] #main:has(> #assortment) {
+  --aral-section-b:#EEF4FB;
+  --aral-route-surface:color-mix(in srgb,var(--aral-navy) 90%,var(--aral-white) 10%);
+  --aral-section-space:56px;
+}
+/* Full-width bands separated by a single 1px rule, aligned to existing content edges. */
+body[data-aral-brand-page="products"] #main:has(> #assortment) > :is(#assortment,.info-section,.direction) {
+  border-top:1px solid var(--aral-line)!important;
+  border-bottom:0!important;
+}
+body[data-aral-brand-page="products"] #main:has(> #assortment) > #assortment {
+  background:var(--aral-section-b)!important;
+}
+/* Dark commercial section stays navy; lighten only the two inset cards. */
+body[data-aral-brand-page="products"] #main:has(> #assortment) .direction-card {
+  background:var(--aral-route-surface)!important;
+  border:1px solid var(--aral-line)!important;
+}
+@media(max-width:1080px){body[data-aral-brand-page="products"] #main:has(> #assortment){--aral-section-space:48px;}}
+@media(max-width:700px){body[data-aral-brand-page="products"] #main:has(> #assortment){--aral-section-space:32px;}}
+
+
+
+/* EXP-05: separate the commercial band from the protected footer.
+   Derive the new surfaces from the approved navy, blue and white tokens. */
+body[data-aral-brand-page="products"] #main:has(> #assortment) {
+  --aral-route-band:color-mix(in srgb,color-mix(in srgb,var(--aral-navy) 72.2222%,var(--aral-blue) 27.7778%) 90%,var(--aral-white) 10%);
+  --aral-route-surface:color-mix(in srgb,var(--aral-route-band) 93%,var(--aral-white) 7%);
+  --aral-route-card-line:color-mix(in srgb,var(--aral-route-surface) 88%,var(--aral-white) 12%);
+}
+body[data-aral-brand-page="products"] #main:has(> #assortment) > .direction {
+  background:var(--aral-route-band)!important;
+  border-bottom:1px solid var(--aral-route-card-line)!important;
+}
+body[data-aral-brand-page="products"] #main:has(> #assortment) .direction-card {
+  background:var(--aral-route-surface)!important;
+  border-color:var(--aral-route-card-line)!important;
+}
+
+/* BASE 1.0 integration: preserve crawlable product and viscosity links. */
+#main > #assortment .pc-title .product-link {color:inherit;font:inherit;letter-spacing:inherit;text-decoration:none;}
+#main > #assortment .pc-title .product-link:hover {color:#0055C3;text-decoration:underline;text-underline-offset:3px;}
+#main > #assortment .pc-title .product-link:focus-visible {outline:2px solid #0055C3;outline-offset:3px;}
+#main > #assortment .sae-heading {gap:8px;}
+#main > #assortment .sae-heading label {flex-basis:100%;}
+#main > #assortment .sae-heading a {font:650 14px/1.5 var(--aral-font);color:var(--aral-blue);text-underline-offset:2px;}

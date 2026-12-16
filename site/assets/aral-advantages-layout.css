@@ -1,0 +1,256 @@
+/* ARAL Design System v1.0 — Advantages, selected B / T1. Page-local styles. */
+/* Advantages only: R12 editorial rhythm, without changing content or routes. */
+#view-advantages[data-route="advantages"] {
+  --adv-navy: #0a3266;
+  --adv-blue: #0055c3;
+  --adv-ink: #334e68;
+  --adv-line: #d6e3f1;
+  --adv-wash: #eef4fb;
+}
+#view-advantages main, #view-advantages .adv-race-hero { font-family: Nunito, system-ui, sans-serif; }
+#view-advantages main .container { width: min(1322px, calc(100% - 68px)); }
+#view-advantages[data-route="advantages"] .adv-race-hero { background: var(--adv-wash); }
+#view-advantages[data-route="advantages"] .adv-race-media::after { content: none; }
+#view-advantages[data-route="advantages"] .adv-race-inner { padding-block: clamp(30px, 4vw, 52px); }
+#view-advantages[data-route="advantages"] .adv-race-copy { grid-template-columns: minmax(0,1.25fr) minmax(0,1fr) auto; gap: clamp(22px,3vw,48px); }
+#view-advantages[data-route="advantages"] .adv-race-copy h1 { font-size: clamp(32px,3.5vw,48px); line-height: 1.08; }
+#view-advantages[data-route="advantages"] .adv-race-copy p { color: var(--adv-ink); }
+#view-advantages[data-route="advantages"] .adv-race-action,
+#view-advantages main .adv-action { border-radius: 2px; box-shadow: none; background: var(--adv-blue); color: white; }
+#view-advantages main .adv-action-secondary { background: white; color: var(--adv-blue); border-color: var(--adv-blue); }
+#view-advantages[data-route="advantages"] :is(.adv-race-action,.adv-action):hover { background: var(--adv-navy); color: white; border-color: var(--adv-navy); }
+#view-advantages[data-route="advantages"] :is(.adv-race-action,.adv-action,.mini):focus-visible { outline: 2px solid var(--adv-blue); outline-offset: 4px; }
+#view-advantages main .adv-overview { padding-block: clamp(34px,5vw,70px) 0; background: white; }
+#view-advantages main .adv-intro-box { background: transparent; border: 0; border-radius: 0; box-shadow: none; padding: 0; max-width: 880px; }
+#view-advantages main .adv-intro-box h2,
+#view-advantages main .adv-choice-panel h2 { font-size: clamp(28px,3vw,44px); line-height: 1.15; letter-spacing: -.035em; }
+#view-advantages main .adv-intro-box p { color: var(--adv-ink); }
+#view-advantages main .adv-summary { gap: 0; margin-top: clamp(24px,3vw,42px); border-block: 1px solid var(--adv-line); }
+#view-advantages main .adv-summary .mini {
+  padding: 18px 16px; border: 0; border-radius: 0; background: white; box-shadow: none;
+  text-decoration: none; transform: none;
+}
+#view-advantages main .adv-summary .mini:hover { background: var(--adv-wash); transform: none; }
+#view-advantages main .adv-summary .mini strong { color: var(--adv-blue); margin-bottom: 6px; }
+#view-advantages main .adv-summary .mini + .mini { border-inline-start: 1px solid var(--adv-line); }
+#view-advantages main .section.gray { padding-block: clamp(36px,5vw,72px); background: #fff; }
+#view-advantages main .adv-stack { gap: 0; }
+#view-advantages main .adv-topic {
+  gap: clamp(24px, 4vw, 58px); align-items: start; background: transparent;
+  border: 0; border-radius: 0; box-shadow: none; overflow: visible;
+  padding-block: clamp(28px,4vw,56px); border-bottom: 1px solid var(--adv-line);
+}
+#view-advantages main .adv-topic:first-child { padding-top: 0; }
+#view-advantages main .topic-media,
+#view-advantages main .topic-media img { border-radius: 0; }
+#view-advantages main .topic-copy { padding: 0; }
+#view-advantages main .topic-copy h3 { color: var(--adv-navy); font-size: clamp(25px, 2.7vw, 38px); line-height: 1.16; letter-spacing: -.03em; }
+#view-advantages main .topic-copy :is(p,li) { line-height: 1.67; color: var(--adv-ink); }
+#view-advantages main .adv-choice { padding-block: 0 clamp(46px,6vw,84px); }
+#view-advantages main .adv-choice-panel { border: 0; border-radius: 0; box-shadow: none; background: var(--adv-wash); }
+@media (min-width:681px) and (max-width:1000px) {
+  #view-advantages[data-route="advantages"] .adv-race-copy { grid-template-columns: 1fr 1fr; }
+}
+@media(max-width:960px) {
+  #view-advantages main .adv-summary .mini + .mini { border-inline-start: 0; }
+  #view-advantages main .adv-summary .mini:nth-child(even) { border-inline-start: 1px solid var(--adv-line); }
+  #view-advantages main .adv-summary .mini:nth-child(n+3) { border-top: 1px solid var(--adv-line); }
+}
+@media(max-width:700px) {
+  #view-advantages main .container { width: calc(100% - 36px); }
+  #view-advantages main .adv-summary .mini:nth-child(even) { border-inline-start: 0; }
+  #view-advantages main .adv-summary .mini + .mini { border-top: 1px solid var(--adv-line); }
+}
+@media(max-width:680px) {
+  #view-advantages[data-route="advantages"] .adv-race-copy { grid-template-columns: 1fr; gap: 14px; }
+  #view-advantages[data-route="advantages"] .adv-race-copy p { border: 0; padding: 0; }
+  #view-advantages[data-route="advantages"] .adv-race-inner { padding-block: 26px 30px; }
+}
+
+/* EXP-01 — experimental, Advantages only. Base: dc3b3350 + R12 Pilot.
+   60/30/10 is a visual target (excluding photos), not a measured pixel ratio. */
+#view-advantages[data-route="advantages"] {
+  --exp-white:#fff; --exp-sky:#e6eef9; --exp-blue:#0055c3; --exp-navy:#0a3266;
+  --exp-ink:#334e68; --exp-line:#d6e3f1;
+  --exp-s8:8px; --exp-s16:16px; --exp-s24:24px; --exp-s32:32px; --exp-s48:48px; --exp-s64:64px;
+}
+/* Match the header/content grid without altering the shared 11B header. */
+#view-advantages[data-route="advantages"] :is(main,.adv-race-hero) .container {
+  width:min(1322px,calc(100% - 68px));
+}
+#view-advantages[data-route="advantages"] :is(main,.adv-race-hero) {font-family:Nunito,system-ui,sans-serif;}
+#view-advantages[data-route="advantages"] .adv-race-hero {background:var(--exp-sky); border-bottom:1px solid var(--exp-line);}
+#view-advantages[data-route="advantages"] .adv-race-inner {padding-block:32px;}
+#view-advantages[data-route="advantages"] .adv-race-copy {gap:32px;}
+#view-advantages[data-route="advantages"] .adv-race-copy h1 {font-size:38px;line-height:1.18;font-weight:750;letter-spacing:-.025em;color:var(--exp-navy);}
+#view-advantages[data-route="advantages"] .adv-race-copy p {font-size:16px;line-height:1.6;font-weight:400;color:var(--exp-navy);padding-left:24px;border-left:1px solid var(--exp-line);}
+body[data-feedback-preview="r12"][data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] .adv-race-copy > p {color:var(--exp-navy);}
+/* Restore light blue at the previously accented intro; keep content proportions. */
+#view-advantages[data-route="advantages"] main .adv-overview {background:#fff;padding:48px 0 0;}
+#view-advantages[data-route="advantages"] main .adv-intro-box {
+  max-width:none;background:var(--exp-sky);border:0;border-radius:0;box-shadow:none;padding:32px;
+}
+#view-advantages[data-route="advantages"] main .adv-intro-box h2,
+#view-advantages[data-route="advantages"] main .adv-choice-panel h2 {font-size:28px;line-height:1.25;font-weight:750;letter-spacing:-.02em;color:var(--exp-navy);margin:0 0 16px;}
+#view-advantages[data-route="advantages"] main .adv-intro-box p {max-width:80ch;font-size:16px;line-height:1.65;color:var(--exp-ink);font-weight:400;margin:0 0 16px;}
+#view-advantages[data-route="advantages"] main .adv-intro-box p:last-child {margin-bottom:0;}
+#view-advantages[data-route="advantages"] main .adv-summary {margin-top:32px;gap:0;}
+#view-advantages[data-route="advantages"] main .adv-summary .mini {padding:16px 24px;min-height:104px;transition:background-color .16s ease;}
+#view-advantages[data-route="advantages"] main .adv-summary .mini strong {font-size:14px;font-weight:650;letter-spacing:0;color:var(--exp-blue);margin-bottom:8px;}
+#view-advantages[data-route="advantages"] main .adv-summary .mini span {font-size:14px;line-height:1.55;font-weight:400;color:var(--exp-ink);}
+#view-advantages[data-route="advantages"] main .adv-summary .mini:hover {background:var(--exp-sky);}
+/* Golden ratio, calculated on the available column space AFTER the 48px gap. */
+#view-advantages[data-route="advantages"] main .section.gray {padding:64px 0;background:#fff;}
+#view-advantages[data-route="advantages"] main .adv-stack {gap:0;}
+#view-advantages[data-route="advantages"] main .adv-topic {
+  display:grid;grid-template-columns:minmax(0,1.618fr) minmax(0,1fr);gap:48px;align-items:start;
+  background:transparent;border:0;border-bottom:1px solid var(--exp-line);border-radius:0;box-shadow:none;padding:32px 0;overflow:visible;
+}
+#view-advantages[data-route="advantages"] main .adv-topic:first-child {padding-top:0;}
+#view-advantages[data-route="advantages"] main .adv-topic:last-child {padding-bottom:0;border-bottom:0;}
+#view-advantages[data-route="advantages"] main .adv-topic.reverse {grid-template-columns:minmax(0,1fr) minmax(0,1.618fr);}
+#view-advantages[data-route="advantages"] main .topic-media {min-width:0;min-height:0;background:var(--exp-sky);border:0;border-radius:0;box-shadow:none;overflow:hidden;}
+#view-advantages[data-route="advantages"] main .topic-media > img {display:block;width:100%;height:auto;max-height:480px;object-fit:contain;border-radius:0;}
+#view-advantages[data-route="advantages"] main .xmf-comparison {padding:24px;gap:16px;}
+#view-advantages[data-route="advantages"] main .xmf-comparison figure {width:min(100%,340px);}
+#view-advantages[data-route="advantages"] main .xmf-comparison img {border-radius:0;object-fit:contain;}
+#view-advantages[data-route="advantages"] main .topic-copy {min-width:0;padding:0;}
+#view-advantages[data-route="advantages"] main :is(.topic-copy,.adv-choice-grid) h3 {font-size:21px;line-height:1.3;font-weight:650;letter-spacing:-.015em;color:var(--exp-navy);margin:0 0 16px;}
+#view-advantages[data-route="advantages"] main .topic-copy :is(p,li),
+#view-advantages[data-route="advantages"] main .adv-choice-grid p {font-size:16px;line-height:1.65;color:var(--exp-ink);font-weight:400;margin:0 0 16px;}
+#view-advantages[data-route="advantages"] main .topic-copy .adv-benefit {font-weight:650;color:var(--exp-ink);}
+#view-advantages[data-route="advantages"] main .topic-copy strong {font-weight:650;}
+#view-advantages[data-route="advantages"] main .topic-copy .adv-source {font-size:12px!important;line-height:1.6!important;margin:24px 0 0!important;overflow-wrap:anywhere;}
+#view-advantages[data-route="advantages"] main .adv-source a {color:var(--exp-blue);}
+/* Retain the colored closing section. Dark navy reserved for action emphasis. */
+#view-advantages[data-route="advantages"] main .adv-choice {padding:0 0 64px;}
+#view-advantages[data-route="advantages"] main .adv-choice-panel {background:var(--exp-sky);padding:32px;border:0;border-radius:0;box-shadow:none;}
+#view-advantages[data-route="advantages"] main .adv-choice-grid {gap:32px;}
+#view-advantages[data-route="advantages"] main .adv-choice-grid p {margin:0;}
+#view-advantages[data-route="advantages"] main .adv-choice-actions {gap:16px;margin-top:32px;}
+#view-advantages[data-route="advantages"] main .adv-document-note {margin-top:24px;padding-top:16px;border-color:var(--exp-line);}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] :is(.adv-race-action,.adv-action) {
+  box-sizing:border-box;font-family:Nunito,system-ui,sans-serif;font-size:14px;font-weight:700;line-height:1.5;
+  background:var(--exp-navy);color:#fff;border:1px solid var(--exp-navy);border-radius:2px;box-shadow:none;
+  min-height:48px;padding:12px 24px;text-decoration:none;transform:none;transition:background-color .16s ease,border-color .16s ease,transform .16s ease;
+}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] .adv-action-secondary {background:#fff;color:var(--exp-navy);border-color:var(--exp-navy);}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] :is(.adv-race-action,.adv-action):hover {background:#123e78;color:#fff;border-color:#123e78;}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] :is(.adv-race-action,.adv-action):hover {transform:translateY(-2px);}
+}
+#view-advantages[data-route="advantages"] :is(.adv-race-action,.adv-action,.mini):focus-visible {outline:2px solid var(--exp-blue);outline-offset:4px;}
+@media(min-width:681px) and (max-width:1000px) {
+  #view-advantages[data-route="advantages"] .adv-race-copy {grid-template-columns:1fr 1fr;gap:24px;}
+}
+@media(max-width:960px) {
+  #view-advantages[data-route="advantages"] main .adv-topic,
+  #view-advantages[data-route="advantages"] main .adv-topic.reverse {grid-template-columns:minmax(0,1fr);gap:24px;}
+  #view-advantages[data-route="advantages"] main .adv-topic.reverse :is(.topic-media,.topic-copy) {order:initial;}
+  #view-advantages[data-route="advantages"] main .topic-media > img {max-height:400px;}
+}
+@media(max-width:700px) {
+  #view-advantages[data-route="advantages"] :is(main,.adv-race-hero) .container {width:calc(100% - 36px);}
+  #view-advantages[data-route="advantages"] main .adv-overview {padding-top:32px;}
+  #view-advantages[data-route="advantages"] main :is(.adv-intro-box,.adv-choice-panel) {padding:24px;}
+  #view-advantages[data-route="advantages"] main .adv-summary {margin-top:24px;}
+  #view-advantages[data-route="advantages"] main .adv-summary .mini {padding:16px 8px;min-height:0;}
+  #view-advantages[data-route="advantages"] main .section.gray {padding:48px 0;}
+  #view-advantages[data-route="advantages"] main .adv-choice {padding-bottom:48px;}
+  #view-advantages[data-route="advantages"] main .adv-choice-grid {grid-template-columns:1fr;gap:24px;}
+  #view-advantages[data-route="advantages"] main .adv-choice-actions {margin-top:24px;}
+  #view-advantages[data-route="advantages"] main .adv-choice-actions .adv-action {width:100%;}
+  #view-advantages[data-route="advantages"] main .xmf-comparison {padding:16px;}
+}
+@media(max-width:680px) {
+  #view-advantages[data-route="advantages"] .adv-race-copy {grid-template-columns:1fr;gap:16px;}
+  #view-advantages[data-route="advantages"] .adv-race-copy h1 {font-size:32px;}
+  #view-advantages[data-route="advantages"] .adv-race-copy p {padding:0;border:0;}
+  #view-advantages[data-route="advantages"] .adv-race-inner {padding-block:24px 32px;}
+}
+@media(prefers-reduced-motion:reduce) {
+  #view-advantages[data-route="advantages"] :is(.adv-race-action,.adv-action,.mini) {transition:none!important;transform:none!important;}
+}
+
+/* Four requested visual corrections, this page only. */
+body[data-aral-brand-page="advantages"] #view-advantages #adv-choice-title {
+  text-align:center; margin-inline:auto; margin-bottom:32px;
+}
+#view-advantages[data-route="advantages"] .adv-choice-grid {
+  grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start;
+}
+body[data-aral-brand-page="advantages"] .aral-global-footer .af-identity .af-diamond {
+  display:block; width:64px; height:64px; flex:0 0 64px;
+  transform:none; border:0; border-radius:0; box-shadow:none;
+  background:transparent url("aral-logo-header-r9.svg") center/contain no-repeat;
+}
+body[data-aral-brand-page="advantages"] .aral-global-footer .af-identity .af-diamond span {visibility:hidden;}
+body[data-aral-brand-page="advantages"] .aral-global-footer .af-lead > a.aral-r3-dot-link::before {
+  content:none !important; display:none !important;
+}
+body[data-aral-brand-page="advantages"] .aral-global-footer .af-lead > a.aral-r3-dot-link {
+  padding-left:0 !important;
+}
+body[data-aral-brand-page="advantages"] .aral-global-footer .af-lead > a.aral-r3-dot-link .aral-line-content {
+  transform:none !important;
+}
+@media(max-width:700px){
+  #view-advantages[data-route="advantages"] .adv-choice-grid {grid-template-columns:minmax(0,1fr);}
+  body[data-aral-brand-page="advantages"] #view-advantages #adv-choice-title {margin-bottom:24px;}
+}
+
+/* Scoped presentation adjustments for Advantages only. */
+body[data-aral-brand-page="advantages"] #aral-header-11b .h11-brand::before,
+body[data-aral-brand-page="advantages"] #aral-header-11b .h11-brand::after,
+body[data-aral-brand-page="advantages"] .aral-global-footer .af-identity .af-diamond::before,
+body[data-aral-brand-page="advantages"] .aral-global-footer .af-identity .af-diamond::after {content:none!important;display:none!important;background:none!important;filter:none!important;box-shadow:none!important;}
+body[data-aral-brand-page="advantages"] #aral-header-11b .h11-brand,
+body[data-aral-brand-page="advantages"] #aral-header-11b .h11-brand img,
+body[data-aral-brand-page="advantages"] .aral-global-footer .af-identity .af-diamond {filter:none!important;box-shadow:none!important;text-shadow:none!important;}
+body[data-aral-brand-page="advantages"] .aral-global-footer .af-identity .af-diamond {width:42px;height:42px;flex:0 0 42px;}
+body[data-aral-brand-page="advantages"] .aral-global-footer .af-identity .af-wordmark {text-shadow:none!important;}
+#view-advantages[data-route="advantages"] .topic-media > .aral-exp04-photo-logo {display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;pointer-events:none;overflow:hidden;z-index:1;}
+
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-overview {padding-bottom:48px;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .section.gray {padding:0;background:#fff;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .section.gray > .container {width:100%;max-width:none;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic:first-child,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic:last-child {padding:56px max(34px,calc((100% - 1322px)/2));border:0;border-block-start:1px solid #d6e3f1;box-sizing:border-box;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic:nth-child(odd) {background:#eef4fb;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic:nth-child(even) {background:#fff;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-choice {padding-top:48px;}
+@media(max-width:700px){
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-overview {padding-bottom:32px;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic:first-child,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic:last-child {padding:32px 18px;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-choice {padding-top:32px;}
+}
+
+body[data-aral-brand-page="advantages"] #view-advantages {--type-h1:38px;--type-h2:28px;--type-h3:21px;--type-body:16px;--type-small:14px;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] :is(main,.adv-race-hero) {font-family:Nunito,system-ui,sans-serif;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] .adv-race-copy h1 {font-size:var(--type-h1)!important;font-weight:750!important;line-height:1.18!important;color:#0a3266!important;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-intro-box h2,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .topic-copy h3,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-choice-panel h2 {font-size:var(--type-h2)!important;font-weight:750!important;line-height:1.25!important;letter-spacing:-.02em;color:#0a3266!important;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-choice-grid h3 {font-size:var(--type-h3)!important;font-weight:650!important;line-height:1.3!important;color:#0a3266!important;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-intro-box p,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .topic-copy p,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .topic-copy li,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-choice-grid p,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-summary .mini span,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] .adv-race-copy p {font-size:var(--type-body)!important;font-weight:400!important;line-height:1.65!important;color:#334e68!important;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] .adv-race-copy p {color:#0a3266!important;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .topic-copy .adv-benefit,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .topic-copy p strong,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-intro-box p strong,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-choice-grid p strong {font-weight:650!important;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-summary .mini strong {font-size:var(--type-body)!important;font-weight:650!important;line-height:1.35!important;color:#0055c3!important;text-transform:none!important;letter-spacing:0!important;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .topic-copy .adv-source,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-source a,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-document-note {font-size:var(--type-small)!important;font-weight:400!important;line-height:1.6!important;color:#334e68!important;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-source a {color:#0055c3!important;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .xmf-comparison figcaption {font-size:var(--type-small)!important;font-weight:650!important;line-height:1.4!important;color:#0a3266!important;letter-spacing:0!important;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] .adv-race-action,
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-action {font-size:var(--type-body)!important;font-weight:700!important;line-height:1.5!important;}
