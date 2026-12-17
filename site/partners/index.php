@@ -426,11 +426,11 @@ if ($path !== '/partners/') {
 #part-geography{padding-bottom:0}
 #part-contacts{padding-top:26px}
 @media(max-width:680px){#part-geography{padding-bottom:0}#part-contacts{padding-top:20px}}
-</style><link rel="stylesheet" href="../assets/aral-magnetic.css"><link rel="stylesheet" href="../assets/aral-footer-preview.css" data-aral-footer-preview><link rel="stylesheet" href="../assets/aral-line-sidebar-preview.css" data-preview="react-bits-line-sidebar"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/aral-employer-feedback-r12.css" data-preview="employer-feedback-r1"><link rel="stylesheet" href="../assets/aral-brand-colors-r12.css"><link rel="stylesheet" href="../assets/aral-brand-r12.css"><link rel="stylesheet" href="/assets/aral-header-11b.css"></head>
-<body data-aral-brand-page="partners">
+</style><link rel="stylesheet" href="../assets/aral-magnetic.css"><link rel="stylesheet" href="../assets/aral-footer-preview.css" data-aral-footer-preview><link rel="stylesheet" href="../assets/aral-line-sidebar-preview.css" data-preview="react-bits-line-sidebar"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/aral-employer-feedback-r12.css" data-preview="employer-feedback-r1"><link rel="stylesheet" href="../assets/aral-brand-colors-r12.css"><link rel="stylesheet" href="../assets/aral-brand-r12.css"><link rel="stylesheet" href="/assets/aral-header-11b.css"><link rel="stylesheet" href="/assets/aral-partners-layout.css"></head>
+<body data-aral-brand-page="partners" data-partners-variant="b">
 <div class="aral-page is-active" id="view-partners" data-route="partners">
 <header id="aral-header-11b" aria-label="Шапка сайта ARAL"><div class="h11-audience-bar"><nav class="h11-audience-inner" aria-label="Быстрые переходы"><a href="/where-to-buy/">Водителям</a><a href="/pages/ARAL-business-preview-B11.html">Бизнесу</a></nav></div><div class="h11-header-row"><a class="h11-brand" href="/" aria-label="ARAL — на главную с HERO-анимацией"><img src="/assets/aral-logo-header-r9.svg" alt="Логотип ARAL" width="64" height="64"></a><nav class="h11-main-nav" aria-label="Основные разделы ARAL"><a href="/catalog/">Продукция</a><a href="/about/">О бренде</a><a href="/where-to-buy/#contacts-stores">Где купить</a><a href="/partners/">Сотрудничество</a><a href="/advantages/">Преимущества ARAL</a></nav><div class="h11-header-tools"><a class="h11-header-control" id="compareShortcut" href="/catalog/compare/">Сравнение <span class="h11-count" id="h11CompareCount" hidden>0</span></a></div></div></header>
-<main id="main-content">
+<main class="aral-ds" id="main-content">
   <section class="section part-hero" id="part-top">
     <div class="container">
       <div class="part-hero-layout aral-r12-intro">
@@ -439,7 +439,7 @@ if ($path !== '/partners/') {
           <p class="part-copy">Работаем с магазинами автозапчастей, СТО, оптовыми компаниями и автопарками. Подберите подходящие позиции ARAL и фасовки, выберите удобный способ получения заказа и обсудите детали сотрудничества с нашим отделом продаж.</p>
           <div class="button-row"><a class="ghost-btn " data-magnetic="partner-contact" href="#part-contacts">Обсудить сотрудничество </a></div>
         </div>
-
+        <figure class="part-hero-image"><img src="../media/03_pages/partners/hero/v8-05.jpg" alt="Заливка моторного масла ARAL из канистры в двигатель автомобиля" width="1265" height="619" loading="eager" fetchpriority="high" decoding="async"></figure>
       </div>
       <nav class="part-hero-nav" aria-label="Разделы страницы">
         <a class="mini" href="#part-audience"><strong>Кому подходит</strong><span>Четыре профессиональные задачи бизнеса.</span></a>

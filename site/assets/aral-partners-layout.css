@@ -1,0 +1,344 @@
+/* ARAL Partners EXP-02 B — approved page-local adapter.
+   Based on the approved EXP-01 B layout and the integrated EXP-02 B browser preview.
+   Scope is limited to #view-partners; no shared header, footer, product or B11 rules. */
+.aral-ds {
+  --aral-white: #FFFFFF;
+  --aral-ice: #E6EEF9;
+  --aral-navy: #0A3266;
+  --aral-blue: #0055C3;
+  --aral-text: #334E68;
+  --aral-line: #D6E3F1;
+  --aral-font: Nunito, system-ui, sans-serif;
+  --aral-size-h1: 38px;
+  --aral-size-h2: 28px;
+  --aral-size-h3: 21px;
+  --aral-size-body: 16px;
+  --aral-size-small: 14px;
+  --aral-weight-regular: 400;
+  --aral-weight-emphasis: 650;
+  --aral-weight-action: 700;
+  --aral-weight-title: 750;
+  --aral-leading-h1: 1.18;
+  --aral-leading-h2: 1.2;
+  --aral-leading-h3: 1.3;
+  --aral-leading-body: 1.65;
+  --aral-leading-small: 1.6;
+  --aral-leading-action: 1.5;
+  --aral-leading-chip: 1.35;
+  --aral-space-1: 8px;
+  --aral-space-2: 16px;
+  --aral-space-3: 24px;
+  --aral-space-4: 32px;
+  --aral-space-5: 40px;
+  --aral-space-6: 48px;
+  --aral-space-7: 56px;
+  --aral-space-8: 64px;
+  --aral-content-max: 1320px;
+  --aral-gutter: 34px;
+  --aral-section-space: 64px;
+  --aral-column-gap: 48px;
+  --aral-radius-block: 0px;
+  --aral-radius-button: 2px;
+  --aral-rule: 1px solid var(--aral-line);
+  --aral-action-height: 48px;
+  --aral-motion-duration: 160ms;
+  --aral-motion-offset: 2px;
+  font-family: var(--aral-font);
+  font-size: var(--aral-size-body);
+  font-weight: var(--aral-weight-regular);
+  line-height: var(--aral-leading-body);
+  color: var(--aral-text);
+}
+
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top){padding:56px 0!important;border-top:1px solid #d6e3f1!important;border-bottom:0!important;background:#fff!important;background-image:none!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) .container{width:min(calc(100% - 80px),1180px)!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) h2{font-size:28px!important;line-height:1.25!important;font-weight:750!important;letter-spacing:-.012em!important;color:#0a3266!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) h3{font-size:21px!important;line-height:1.35!important;font-weight:650!important;letter-spacing:0!important;color:#0a3266!important;margin:0 0 12px!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) p{font-size:16px!important;line-height:1.65!important;font-weight:400!important;color:#334e68!important;letter-spacing:0!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) .part-section-head{margin:0 0 24px!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) .part-section-head h2{margin:0 0 12px!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main :is(.part-benefit,.part-audience,.part-process article,.aral-r12-coop-panel,.aral-contact-card){border-radius:0!important;box-shadow:none!important;background-image:none!important;border:1px solid #d6e3f1!important;min-height:0!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main :is(.part-benefit,.part-audience,.part-process article){padding:24px!important;background:#fff!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main :is(.part-benefits-grid,.part-audience-grid,.part-process){gap:16px!important;align-items:stretch!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .part-benefits-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .part-audience-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .part-process{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .part-process-number{color:#0055c3!important;font-size:38px!important;font-weight:750!important;letter-spacing:0!important;margin:0 0 20px!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-r12-coop-panel{grid-template-columns:minmax(0,61.8fr) minmax(0,38.2fr)!important;align-items:stretch!important;gap:24px!important;padding:24px!important;background:#eef4fb!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-r12-coop-story{grid-template-columns:minmax(0,38.2fr) minmax(0,61.8fr)!important;gap:24px!important;align-items:center!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-r12-coop-story figure{height:auto!important;aspect-ratio:1!important;border-radius:0!important;overflow:hidden!important;margin:0!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-r12-coop-story img{width:100%!important;height:100%!important;object-fit:cover!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-r12-coop-story h2{margin:8px 0 12px!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-r12-coop-story .aral-section-kicker{font-size:16px!important;color:#0055c3!important;font-weight:750!important;letter-spacing:0!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-contact-card{padding:24px!important;background:#fff!important;justify-content:center!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-contact-card .aral-primary-phone{font-size:clamp(20px,2vw,28px)!important;font-weight:750!important;letter-spacing:0!important;white-space:normal!important;color:#0055c3!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-contact-card :is(.aral-importer-label,.aral-contact-caption){font-size:14px!important;color:#334e68!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-contact-card .aral-max-note{font-size:14px!important;line-height:1.45!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-contact-card .aral-contact-channels{gap:8px!important;flex-wrap:wrap!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .aral-contact-card .aral-contact-channels :is(a,button){border-radius:2px!important;box-shadow:none!important;transform:none!important;font-size:14px!important}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners main :is(#part-geography,#part-benefits,#part-request){background:#eef4fb!important}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners main .aral-r12-coop-panel{grid-template-columns:1fr 1fr!important}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners main .aral-r12-coop-story{grid-template-columns:1fr!important;gap:20px!important}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners main .aral-r12-coop-story figure{aspect-ratio:399/269!important}
+
+@media(max-width:1080px){
+ body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top){padding-block:48px!important}
+ body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners main .part-benefits-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners main .aral-r12-coop-story{grid-template-columns:1fr!important}
+}
+@media(max-width:700px){
+ body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) .container{width:calc(100% - 32px)!important}
+ body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top){padding-block:32px!important}
+ body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main :is(.part-audience-grid,.part-process){grid-template-columns:1fr!important;gap:12px!important}
+ body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main :is(.part-benefit,.part-audience,.part-process article,.aral-contact-card){padding:20px!important}
+ body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .part-process-number{margin-bottom:12px!important}
+ body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners main :is(.part-benefits-grid,.aral-r12-coop-panel,.aral-r12-coop-story){grid-template-columns:1fr!important;gap:16px!important}
+ body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners main .aral-r12-coop-panel{padding:16px!important}
+ body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners main .aral-r12-coop-story figure{aspect-ratio:399/269!important;max-width:none!important}
+}
+
+/* EXP-02 B — scoped visual iteration based on the accepted EXP-01 B. */
+#view-partners #main-content {font-family:var(--aral-font);}
+#view-partners #part-top {
+  padding:56px 0 48px!important;
+  background:var(--aral-white)!important;
+  border-top:0!important;
+}
+#view-partners #part-top .container {width:min(calc(100% - 80px),1180px)!important;}
+#view-partners #part-top .part-hero-copy {max-width:900px;}
+#view-partners #part-top .part-hero-copy h1 {
+  max-width:820px;margin:0 0 18px!important;
+  font-family:var(--aral-font);font-size:clamp(36px,3.15vw,42px)!important;
+  font-weight:750!important;line-height:1.18!important;letter-spacing:-.025em!important;
+  color:var(--aral-navy)!important;
+}
+#view-partners #part-top .part-copy {
+  max-width:860px;margin:0 0 24px!important;font-family:var(--aral-font);
+  font-size:16px!important;line-height:1.65!important;color:var(--aral-text)!important;
+}
+#view-partners #part-top .button-row {margin-top:22px;}
+#view-partners #part-top .ghost-btn {
+  display:inline-flex;align-items:center;justify-content:center;min-height:48px;
+  padding:12px 24px!important;border:1px solid var(--aral-blue)!important;border-radius:2px!important;
+  background:var(--aral-blue)!important;color:#fff!important;
+  font:700 16px/1.5 var(--aral-font)!important;box-shadow:none!important;
+}
+#view-partners #part-top .part-hero-nav {
+  margin-top:34px!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:12px!important;
+}
+#view-partners #part-top .part-hero-nav .mini {
+  min-height:108px!important;padding:20px 18px!important;
+  background:var(--aral-ice)!important;border:1px solid var(--aral-line)!important;
+  border-radius:0!important;box-shadow:none!important;transform:none!important;
+}
+#view-partners #part-top .part-hero-nav .mini strong {
+  margin-bottom:9px!important;color:var(--aral-navy)!important;
+  font:750 17px/1.3 var(--aral-font)!important;letter-spacing:-.01em!important;
+}
+#view-partners #part-top .part-hero-nav .mini span {
+  color:var(--aral-text)!important;font:400 14px/1.5 var(--aral-font)!important;
+}
+#view-partners #part-top .part-hero-nav .mini:hover {border-color:var(--aral-blue)!important;background:#fff!important;}
+#view-partners #part-top .part-hero-nav .mini:focus-visible {outline:2px solid var(--aral-blue);outline-offset:3px;}
+
+/* Four business benefits: one desktop row, typography and quiet dividers. */
+#view-partners #part-benefits {background:var(--aral-ice)!important;}
+#view-partners #part-benefits .part-benefits-grid {
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:0!important;
+  border-top:1px solid var(--aral-line);border-bottom:1px solid var(--aral-line);
+}
+#view-partners #part-benefits .part-benefit {
+  min-width:0;min-height:0!important;padding:22px 20px!important;
+  background:transparent!important;border:0!important;border-left:1px solid var(--aral-line)!important;
+  border-radius:0!important;box-shadow:none!important;
+}
+#view-partners #part-benefits .part-benefit:first-child {border-left:0!important;}
+#view-partners #part-benefits .part-benefit h3 {
+  margin:0 0 12px!important;font:750 19px/1.3 var(--aral-font)!important;
+  letter-spacing:-.015em!important;color:var(--aral-navy)!important;
+}
+#view-partners #part-benefits .part-benefit p {
+  margin:0!important;font:400 15px/1.6 var(--aral-font)!important;color:var(--aral-text)!important;
+}
+
+/* Give the map more room while keeping the existing 314px partner list intact. */
+#view-partners #part-geography {background:var(--aral-ice)!important;}
+#view-partners #part-geography .container {width:min(calc(100% - 64px),1360px)!important;}
+#view-partners #part-geography .part-section-head {max-width:1360px;}
+
+/* B2B contacts: dark-blue field and a white, high-contrast contact card. */
+#view-partners #part-contacts {
+  padding:64px 0!important;background:#204F8D!important;border-top:0!important;
+}
+#view-partners #part-contacts .container {width:min(calc(100% - 80px),1180px)!important;}
+#view-partners #part-contacts .aral-r12-coop-panel {
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,1fr)!important;
+  align-items:stretch!important;gap:28px!important;padding:0!important;
+  background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+#view-partners #part-contacts .aral-r12-coop-story {
+  min-width:0;display:grid;grid-template-columns:1fr!important;gap:18px!important;
+  align-content:start;align-items:start!important;
+}
+#view-partners #part-contacts .aral-r12-coop-story figure {
+  width:100%;max-width:none!important;height:auto!important;aspect-ratio:399/269!important;
+  margin:0!important;border-radius:0!important;overflow:hidden;
+}
+#view-partners #part-contacts .aral-r12-coop-story img {
+  display:block;width:100%;height:100%;object-fit:cover!important;
+}
+#view-partners #part-contacts .aral-r12-coop-story :is(h2,h3,p,.aral-section-kicker) {color:#fff!important;}
+#view-partners #part-contacts .aral-r12-coop-story h2 {
+  margin:0 0 12px!important;font:750 28px/1.2 var(--aral-font)!important;letter-spacing:-.012em!important;
+}
+#view-partners #part-contacts .aral-r12-coop-story p {
+  margin:0 0 14px!important;font:400 16px/1.65 var(--aral-font)!important;color:#E6EEF9!important;
+}
+#view-partners #part-contacts .aral-r12-coop-story .aral-section-kicker {
+  color:#D6E3F1!important;font:750 14px/1.5 var(--aral-font)!important;letter-spacing:.05em!important;
+}
+#view-partners #part-contacts .aral-contact-card {
+  min-width:0;display:flex;flex-direction:column;justify-content:center;gap:18px;
+  padding:32px!important;background:#fff!important;border:1px solid #D6E3F1!important;
+  border-radius:0!important;box-shadow:none!important;
+}
+#view-partners #part-contacts .aral-contact-card :is(.aral-importer-label,.aral-contact-caption) {
+  color:var(--aral-text)!important;font:600 14px/1.5 var(--aral-font)!important;
+}
+#view-partners #part-contacts .aral-contact-card .aral-primary-phone {
+  color:var(--aral-blue)!important;font:750 clamp(22px,2.1vw,30px)/1.25 var(--aral-font)!important;
+  letter-spacing:-.02em!important;white-space:normal!important;
+}
+#view-partners #part-contacts .aral-contact-card .aral-max-note {
+  color:var(--aral-text)!important;font:400 14px/1.55 var(--aral-font)!important;
+}
+#view-partners #part-contacts .aral-contact-card .aral-contact-channels {gap:8px!important;flex-wrap:wrap!important;}
+#view-partners #part-contacts .aral-contact-card .aral-contact-channels :is(a,button) {
+  border-radius:2px!important;box-shadow:none!important;transform:none!important;
+  font:700 14px/1.4 var(--aral-font)!important;
+}
+
+@media(max-width:1050px) and (min-width:701px) {
+  #view-partners #part-top .part-hero-nav {grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+  #view-partners #part-benefits .part-benefits-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+  #view-partners #part-benefits .part-benefit:nth-child(odd) {border-left:0!important;}
+  #view-partners #part-benefits .part-benefit:nth-child(n+3) {border-top:1px solid var(--aral-line)!important;}
+  #view-partners #part-contacts .aral-r12-coop-panel {grid-template-columns:minmax(0,1fr) minmax(280px,.9fr)!important;gap:20px!important;}
+}
+@media(max-width:700px) {
+  #view-partners #part-top {padding:38px 0 32px!important;}
+  #view-partners #part-top .container,
+  #view-partners #part-contacts .container {width:calc(100% - 32px)!important;}
+  #view-partners #part-top .part-hero-copy h1 {font-size:clamp(32px,8.4vw,38px)!important;line-height:1.18!important;}
+  #view-partners #part-top .part-copy {font-size:16px!important;line-height:1.6!important;}
+  #view-partners #part-top .part-hero-nav {grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;margin-top:25px!important;}
+  #view-partners #part-top .part-hero-nav .mini {min-height:104px!important;padding:16px 14px!important;}
+  #view-partners #part-top .part-hero-nav .mini strong {font-size:15px!important;}
+  #view-partners #part-top .part-hero-nav .mini span {font-size:13px!important;}
+  #view-partners #part-benefits .part-benefits-grid {grid-template-columns:1fr!important;}
+  #view-partners #part-benefits .part-benefit {padding:18px 4px!important;border-left:0!important;border-top:1px solid var(--aral-line)!important;}
+  #view-partners #part-benefits .part-benefit:first-child {border-top:0!important;}
+  #view-partners #part-benefits .part-benefit h3 {font-size:18px!important;margin-bottom:7px!important;}
+  #view-partners #part-benefits .part-benefit p {font-size:15px!important;}
+  #view-partners #part-geography .container {width:calc(100% - 32px)!important;}
+  #view-partners #part-contacts {padding:40px 0!important;}
+  #view-partners #part-contacts .aral-r12-coop-panel {grid-template-columns:1fr!important;gap:18px!important;}
+  #view-partners #part-contacts .aral-r12-coop-story {grid-template-columns:1fr!important;gap:16px!important;}
+  #view-partners #part-contacts .aral-r12-coop-story figure {aspect-ratio:16/9!important;}
+  #view-partners #part-contacts .aral-contact-card {padding:22px!important;gap:14px!important;}
+}
+@media(prefers-reduced-motion:reduce) {
+  #view-partners #part-top .part-hero-nav .mini {transition:none!important;}
+}
+/* Higher-specificity page scope wins over the EXP-01 B preview baseline. */
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-geography .container {
+  width:min(calc(100% - 64px),1360px)!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-geography {
+  background:var(--aral-ice)!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-benefits {
+  background:var(--aral-ice)!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-contacts {
+  padding:64px 0!important;background:#204F8D!important;border-top:0!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-contacts .aral-r12-coop-panel {
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  grid-template-columns:minmax(0,1fr) minmax(320px,1fr)!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-contacts .aral-r12-coop-story :is(h2,h3,p,.aral-section-kicker) {
+  color:#fff!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-contacts .aral-r12-coop-story p {
+  color:#E6EEF9!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-contacts .aral-contact-card {
+  background:#fff!important;border:1px solid #D6E3F1!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-contacts .aral-contact-card .aral-primary-phone {
+  color:var(--aral-blue)!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-benefits .part-benefit {
+  background:transparent!important;border:0!important;border-left:1px solid var(--aral-line)!important;
+  border-radius:0!important;box-shadow:none!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-benefits .part-benefit:first-child {
+  border-left:0!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-benefits .part-benefit h3 {
+  color:var(--aral-navy)!important;font:750 19px/1.3 var(--aral-font)!important;
+}
+body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-benefits .part-benefit p {
+  color:var(--aral-text)!important;font:400 15px/1.6 var(--aral-font)!important;
+}
+@media(max-width:700px) {
+  body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-geography .container {width:calc(100% - 32px)!important;}
+  body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-contacts {padding:40px 0!important;}
+  body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-contacts .aral-r12-coop-panel {grid-template-columns:1fr!important;}
+  body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-benefits .part-benefit {border-left:0!important;border-top:1px solid var(--aral-line)!important;}
+  body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners #main-content #part-benefits .part-benefit:first-child {border-top:0!important;}
+}
+
+
+/* HERO restoration — use the existing approved repository photo, not a replacement. */
+/* The shared R12 adapter collapses .aral-r12-intro to one column; restore the approved two-column HERO. */
+#view-partners #part-top .part-hero-layout.aral-r12-intro {
+  display:grid!important;
+  width:100%!important;
+  max-width:none!important;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)!important;
+  gap:clamp(26px,4vw,60px)!important;
+  align-items:center!important;
+}
+#view-partners #part-top .part-hero-copy {min-width:0!important;max-width:none!important;}
+#view-partners #part-top .part-hero-image {
+  min-height:0!important;
+  aspect-ratio:1.9/1!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  background:var(--aral-ice)!important;
+  overflow:hidden!important;
+}
+#view-partners #part-top .part-hero-image img {
+  display:block!important;
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  object-position:center center!important;
+}
+#view-partners #part-top .part-hero-image::after,
+#view-partners #part-top .part-hero-image figcaption {display:none!important;}
+@media(max-width:760px) {
+  #view-partners #part-top .part-hero-layout.aral-r12-intro {
+    grid-template-columns:1fr!important;
+    gap:22px!important;
+  }
+  #view-partners #part-top .part-hero-image {
+    min-height:0!important;
+    aspect-ratio:16/9!important;
+  }
+}
