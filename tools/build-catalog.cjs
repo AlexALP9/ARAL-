@@ -44,8 +44,9 @@ const outputs = routes.map(page => {
     body=body.replace(/<header\b[^>]*>[\s\S]*?<\/header>/,()=>nav)
       .replace('</head>','<link rel="stylesheet" href="/assets/aral-header-11b.css"></head>');
   }
-  // Only listing routes use the approved catalogue layout; P2.1 and comparison remain unchanged.
+  // Listing and product detail layouts are scoped to their own routes. Comparison remains unchanged.
   if (Array.isArray(page.ids)) body=body.replace('</head>','<link rel="stylesheet" href="/assets/aral-catalog-layout.css"></head>');
+  if (url.startsWith('/products/')) body=body.replace('</head>','<link rel="stylesheet" href="/assets/aral-pdp-layout.css"></head>');
   assert.equal((body.match(/<h1\b/g)||[]).length,1,url);
   assert.ok(!body.includes('data-legacy') && !body.includes('<!--legacy-->'));
   if (page.path.startsWith('/products/')) assert.equal((body.match(/class="document-view"/g)||[]).length,2,url);

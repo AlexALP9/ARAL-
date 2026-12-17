@@ -1,0 +1,56 @@
+/* P2.1 EXP-02 B: approved product-page layout only. No demo switches. */
+body[data-aral-brand-page="products"] #main:has(> .product-detail){--pd-navy:#0A3266;--pd-blue:#0055C3;--pd-line:#D6E3F1;--pd-text:#334E68;--pd-ice:#EEF4FB;background:#fff;color:var(--pd-text);font-family:Nunito,sans-serif}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .product-detail{padding-bottom:56px}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .subnav{font-size:14px;font-weight:400;line-height:1.5;margin:24px 0 32px;color:var(--pd-text)}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .subnav a{color:var(--pd-blue)}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-hero{display:grid;grid-template-columns:minmax(0,38.2fr) minmax(0,61.8fr);gap:32px;align-items:start;padding:0 0 32px;border:0;background:white}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-stage{border:1px solid var(--pd-line);background:var(--pd-ice)!important;min-height:440px;height:100%;max-height:640px;border-radius:0!important;box-shadow:none!important;overflow:hidden;display:flex;align-items:center;justify-content:center}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-stage::before,body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-stage::after{display:none!important}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-stage img{width:auto;height:auto;max-width:94%;max-height:420px;object-fit:contain;filter:none!important;mix-blend-mode:normal}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-copy{padding:0;min-width:0}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-copy h1{font:750 38px/1.2 Nunito,sans-serif;letter-spacing:-.012em;color:var(--pd-navy)!important;margin:16px 0 24px;overflow-wrap:anywhere}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .item-id{font:650 14px/1.5 Nunito,sans-serif;color:var(--pd-blue)!important;letter-spacing:normal;text-transform:none}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-facts b{font:400 14px/1.5 Nunito,sans-serif;padding:8px 12px;border:1px solid var(--pd-line);border-radius:0!important;background:var(--pd-ice)!important;color:var(--pd-text)!important}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .variant-label{font:700 14px/1.5 Nunito,sans-serif;color:var(--pd-text);letter-spacing:.03em;margin:0 0 8px}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .variant{font:700 16px/1.4 Nunito,sans-serif;min-height:44px;border:1px solid var(--pd-line);background:#fff!important;color:var(--pd-blue)!important;border-radius:2px!important;padding:8px 24px;box-shadow:none!important}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .variant.active,body[data-aral-brand-page="products"] #main:has(> .product-detail) .variant:hover{background:var(--pd-blue)!important;color:#fff!important;border-color:var(--pd-blue)}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .sku-text{font:400 16px/1.5 Nunito,sans-serif;color:var(--pd-text);margin:16px 0 24px}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-actions{display:flex;flex-wrap:wrap;gap:16px;margin:0;padding:0}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21{background:var(--pd-ice)!important;border:1px solid var(--pd-line);border-radius:0!important;padding:24px;margin:0;box-shadow:none!important}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21 h2{font:750 28px/1.2 Nunito,sans-serif;letter-spacing:-.012em;color:var(--pd-navy)!important;margin:0 0 24px}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21-option{padding:16px;border:1px solid var(--pd-line);border-radius:0!important;background:white!important;box-shadow:none!important;display:flex;flex-direction:column;align-items:stretch}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21 h3{font:650 21px/1.3 Nunito,sans-serif;color:var(--pd-navy)!important;letter-spacing:0;margin:0 0 12px}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21 p{font:400 16px/1.65 Nunito,sans-serif;color:var(--pd-text)!important;margin:0 0 24px;max-width:65ch}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21 .btn{font:700 16px/1.35 Nunito,sans-serif;min-height:48px;white-space:normal;max-width:100%;padding:12px 16px;background:var(--pd-blue)!important;color:#fff!important;border:1px solid var(--pd-blue)!important;border-radius:2px!important;box-shadow:none!important;text-align:center;justify-content:center;margin-top:auto}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21 .btn:hover{background:var(--pd-navy)!important;border-color:var(--pd-navy)!important}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .compare-add{font:700 16px/1.4 Nunito,sans-serif;min-height:44px;padding:12px 18px;border:1px solid var(--pd-blue);border-radius:2px!important;background:white!important;color:var(--pd-blue)!important;box-shadow:none!important}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .compare-add:hover,body[data-aral-brand-page="products"] #main:has(> .product-detail) .compare-add.selected{background:var(--pd-navy)!important;color:white!important;border-color:var(--pd-navy)}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .details-grid{padding-top:32px;margin-top:0;border-top:1px solid var(--pd-line);gap:16px}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-box,body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdf-info,body[data-aral-brand-page="products"] #main:has(> .product-detail) .document-slot{border:1px solid var(--pd-line)!important;border-radius:0!important;box-shadow:none!important;background:#fff!important;min-width:0}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-box summary{min-height:64px;padding:16px 52px 16px 24px;color:var(--pd-navy)!important}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-box .section-title{font:650 21px/1.3 Nunito,sans-serif;color:var(--pd-navy)!important;letter-spacing:0}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-box p{font:400 16px/1.65 Nunito,sans-serif;color:var(--pd-text)!important}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .technical-table{font:400 14px/1.55 Nunito,sans-serif;color:var(--pd-text);table-layout:fixed;width:100%}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .technical-table th,body[data-aral-brand-page="products"] #main:has(> .product-detail) .technical-table td{border-bottom:1px solid var(--pd-line);padding:12px 16px;white-space:normal;overflow-wrap:anywhere;background:transparent!important;color:var(--pd-text)!important;font-size:14px}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .technical-table th{width:38.2%;font-weight:650}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdf-info{margin-top:32px;padding:24px;background:var(--pd-ice)!important;gap:24px}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdf-info h3{font:750 28px/1.2 Nunito,sans-serif;color:var(--pd-navy)!important}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .document-slot{padding:16px}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .document-slot strong{font:650 21px/1.3 Nunito,sans-serif;color:var(--pd-navy)!important}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .document-filename{font:400 14px/1.5 Nunito,sans-serif;color:var(--pd-text)!important}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) .document-view{font:700 16px/1.4 Nunito,sans-serif;color:var(--pd-blue)!important;border-radius:2px!important;min-height:44px;padding:8px 12px}
+body[data-aral-brand-page="products"] #main:has(> .product-detail) :is(a,button,summary):focus-visible{outline:3px solid #0055C3!important;outline-offset:3px}
+/* Full-width purchase section. Preserve the approved cascade. */
+body #main:has(> .product-detail) .detail-hero{align-items:center;gap:32px;min-height:0}
+body #main:has(> .product-detail) .detail-stage{height:360px;min-height:360px;max-height:360px}
+body #main:has(> .product-detail) .detail-stage img{max-height:330px}
+body #main:has(> .product-detail) .pdp-actions{border-top:1px solid #D6E3F1;padding:24px 0 32px;margin-top:0}
+body #main:has(> .product-detail) .pdp-purchase-p21{padding:24px 32px}
+body #main:has(> .product-detail) .pdp-purchase-p21-option{padding:24px}
+body #main:has(> .product-detail) .pdp-purchase-p21 .btn{align-self:flex-start;min-width:230px}
+@media(max-width:900px){body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-hero{grid-template-columns:1fr;gap:24px}body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-stage{height:320px;min-height:320px;max-height:320px}body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-stage img{max-height:290px}}
+@media(max-width:600px){body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21-options,body[data-aral-brand-page="products"] #main:has(> .product-detail) .details-grid,body[data-aral-brand-page="products"] #main:has(> .product-detail) .document-slots{grid-template-columns:1fr}body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21{padding:16px}body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21-option{padding:16px}body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-copy h1{font-size:38px}body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdp-purchase-p21 .btn{min-width:0;width:100%}body[data-aral-brand-page="products"] #main:has(> .product-detail) .pdf-info{display:block;padding:16px}body[data-aral-brand-page="products"] #main:has(> .product-detail) .technical-table th,body[data-aral-brand-page="products"] #main:has(> .product-detail) .technical-table td{padding:8px}body[data-aral-brand-page="products"] #main:has(> .product-detail) .detail-box summary{padding-left:16px}}
+
+body #main:has(> .product-detail){min-height:0}
