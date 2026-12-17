@@ -47,6 +47,7 @@ const outputs = routes.map(page => {
   // Listing and product detail layouts are scoped to their own routes. Comparison remains unchanged.
   if (Array.isArray(page.ids)) body=body.replace('</head>','<link rel="stylesheet" href="/assets/aral-catalog-layout.css"></head>');
   if (url.startsWith('/products/')) body=body.replace('</head>','<link rel="stylesheet" href="/assets/aral-pdp-layout.css"></head>');
+  if (url==='/about/') body=body.replace('</head>','<link rel="stylesheet" href="/assets/aral-about-layout.css"></head>');
   assert.equal((body.match(/<h1\b/g)||[]).length,1,url);
   assert.ok(!body.includes('data-legacy') && !body.includes('<!--legacy-->'));
   if (page.path.startsWith('/products/')) assert.equal((body.match(/class="document-view"/g)||[]).length,2,url);
