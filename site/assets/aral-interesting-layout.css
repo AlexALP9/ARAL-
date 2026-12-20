@@ -1,0 +1,204 @@
+/* Layout local to /about/#interesting. */
+@import url("./aral-design-tokens.css");
+
+main.interesting, main.interesting *, main.interesting *::before, main.interesting *::after {box-sizing: border-box}
+.interesting {
+  --story-pad: 56px;
+  --story-gap: 24px;
+  --story-surface: #eef4fb;
+  --story-deep: #204f8d;
+  background: var(--aral-white);
+}
+.int-wrap {
+  width: min(var(--aral-content-max), calc(100% - 2 * var(--aral-gutter)));
+  margin-inline: auto;
+}
+.int-intro {padding-block: 28px 34px; border-bottom: var(--aral-rule)}
+.int-a .int-intro {background: var(--aral-ice)}
+.int-crumb {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 14px;
+}
+.int-crumb a {color: var(--aral-blue); text-underline-offset: 4px}
+.interesting .int-title {margin: 0 0 8px}
+.int-intro p {max-width: 68ch; margin: 0}
+.int-articles {padding-block: 32px var(--story-pad)}
+.int-grid {display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: stretch; gap: var(--story-gap)}
+.int-card {
+  min-width: 0;
+  background: var(--aral-white);
+  border: var(--aral-rule);
+  scroll-margin: 18px;
+}
+.int-card-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #f5f7fa;
+}
+.int-card:first-child .int-card-cover {object-fit: contain}
+.int-a .int-summary {display: flex; flex-direction: column; height: 100%}
+.int-summary-copy {
+  display: flex; flex-direction: column; align-items: start; min-width: 0;
+  padding: 20px 24px 24px;
+}
+.int-a .int-summary-copy {flex: 1}
+.interesting .int-card-title {
+  font-size: var(--aral-size-h3);
+  line-height: var(--aral-leading-h3);
+  font-weight: var(--aral-weight-emphasis);
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+.int-summary-copy p {margin: 0 0 20px}
+.int-summary-copy button {margin-top: auto}
+.interesting button.ds-button {min-height: 44px; padding: 9px 17px}
+.int-a .int-card.is-open {grid-column: 1 / -1}
+.int-card.is-open .int-summary {height: auto}
+.int-a .int-card.is-open .int-summary {
+  display: grid; grid-template-columns: minmax(0,38.2fr) minmax(0,61.8fr); align-items: center;
+}
+.int-read {
+  border-top: var(--aral-rule);
+  padding: clamp(20px,3.2vw,44px);
+  background: var(--story-surface);
+}
+.int-read[hidden] {display: none}
+.int-read-layout {
+  display: grid;
+  grid-template-columns: minmax(0,38.2fr) minmax(0,61.8fr);
+  gap: clamp(20px,4vw,56px);
+  align-items: start;
+}
+.int-read figure {margin: 0}
+.int-read figure img {
+  display: block; width: 100%; height: auto; background: var(--aral-white);
+}
+.int-read figcaption {margin-top: 8px}
+.int-read .story-copy h3 {font: 650 21px/1.3 var(--aral-font); color: var(--aral-navy); margin: 0 0 10px}
+.int-read .story-copy h3:not(:first-child) {margin-top: 22px}
+.int-read .story-copy p {margin: 0 0 14px}
+.int-read .story-copy ul {margin: 0 0 16px; padding-left: 22px}
+.int-read .story-copy li + li {margin-top: 5px}
+.int-read .article-end {
+  border-left: 2px solid var(--aral-blue);
+  background: var(--aral-white);
+  margin-top: 16px;
+  padding: 12px 14px;
+  color: var(--aral-navy);
+}
+.int-cta {background: var(--story-deep); padding-block: 32px; margin-bottom: 0}
+.int-cta .int-wrap {display: flex; align-items: center; justify-content: space-between; gap: var(--story-gap)}
+.int-cta h2 {margin: 0; color: var(--aral-white)}
+.int-cta-actions {display: flex; flex-wrap: wrap; gap: 12px}
+.interesting .int-cta .ds-button {min-height: 44px; padding: 9px 17px}
+
+@media (max-width: 1080px) {
+  .interesting {--story-pad: 48px; --story-gap: 20px}
+  .int-grid {grid-template-columns: repeat(2,minmax(0,1fr))}
+}
+@media (max-width: 700px) {
+  .interesting {--story-pad: 32px; --story-gap: 16px}
+  .int-intro {padding-block: 18px 23px}
+  .interesting .int-title {font-size: var(--aral-size-h2)}
+  .int-crumb {margin-bottom: 10px}
+  .int-grid {grid-template-columns: minmax(0,1fr)}
+  .int-articles {padding-top: 20px}
+  .int-card-cover {aspect-ratio: 1.55}
+  .int-summary-copy {padding: 16px 16px 18px}
+  .int-summary-copy p {margin-bottom: 16px}
+  .int-a .int-card.is-open .int-summary, .int-read-layout {grid-template-columns: minmax(0,1fr)}
+  .int-read {padding: 16px}
+  .int-read-layout {gap: 16px}
+  .int-cta {padding-block: 24px}
+  .int-cta .int-wrap {flex-direction: column; align-items: start}
+  .int-cta-actions {width: 100%}
+}
+
+/* EXP-02 A: opening text, article actions, references and closing links. */
+.interesting .int-intro {
+  padding-block: 28px 44px;
+}
+.interesting .int-crumb {
+  margin-bottom: 22px;
+}
+.interesting .int-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0,38.2fr) minmax(0,61.8fr);
+  align-items: center;
+}
+.interesting .int-intro-grid .int-title {
+  font-size: clamp(38px,4vw,48px);
+  font-weight: var(--aral-weight-title);
+  line-height: 1.12;
+  margin: 0;
+}
+.interesting .int-intro-grid .int-intro-lead {
+  max-width: 42ch;
+  border-inline-start: var(--aral-rule);
+  padding-inline-start: 32px;
+  font-size: var(--aral-size-h3);
+  line-height: 1.45;
+  font-weight: var(--aral-weight-regular);
+}
+main.interesting .int-card .int-toggle.ds-button,
+main.interesting .int-cta-actions .int-cta-button {
+  background: var(--aral-blue);
+  color: var(--aral-white);
+  border-color: var(--aral-blue);
+}
+@media (hover: hover) {
+  main.interesting .int-card .int-toggle.ds-button:hover,
+  main.interesting .int-cta-actions .int-cta-button:hover {
+    background: var(--aral-navy);
+    color: var(--aral-white);
+    border-color: var(--aral-navy);
+  }
+}
+main.interesting .int-card .int-toggle.ds-button:focus-visible,
+main.interesting .int-cta-actions .int-cta-button:focus-visible {
+  outline: 2px solid var(--aral-blue);
+  outline-offset: 3px;
+}
+main.interesting .int-cta {
+  background: var(--story-surface);
+  border-block: var(--aral-rule);
+}
+main.interesting .int-cta h2 {
+  color: var(--aral-navy);
+}
+.interesting .int-read .int-sources {
+  border-top: var(--aral-rule);
+  margin: 21px 0 17px;
+  padding-top: 12px;
+}
+.interesting .int-read .int-sources strong {
+  display: block;
+  color: var(--aral-navy);
+  font-weight: var(--aral-weight-emphasis);
+}
+.interesting .int-read .int-sources ul {
+  list-style: none;
+  padding: 0;
+  margin: 5px 0 0;
+}
+.interesting .int-read .int-sources a {
+  color: var(--aral-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.interesting .int-read .int-sources a:hover {color: var(--aral-navy)}
+.interesting .int-read .int-sources a:focus-visible {
+  outline: 2px solid var(--aral-blue);
+  outline-offset: 3px;
+}
+@media (max-width: 700px) {
+  .interesting .int-intro {padding-block: 18px 28px}
+  .interesting .int-crumb {margin-bottom: 14px}
+  .interesting .int-intro-grid {grid-template-columns: minmax(0,1fr); gap: 13px}
+  .interesting .int-intro-grid .int-intro-lead {
+    border-inline-start: 0;
+    padding-inline-start: 0;
+  }
+}

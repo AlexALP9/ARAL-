@@ -52,28 +52,28 @@ function about(html) {
   keys.push(key);
   if (key==='company') return block;
   if (key!=='interesting') return '';
-  return block.replace('<h1>Интересное</h1>','<h2 id="interesting">Интересное</h2>');
+  return block
+   .replace(/<header class="nav">[\s\S]*?<\/header>/,'')
+   .replace(/<h1([^>]* id="interesting-title"[^>]*)>(.*?)<\/h1>/,'<h2$1>$2</h2>');
  });
  assert.equal(keys.length,7);
  // Keep a single visible H1 and the same 11B header on either panel.
  return html
-  .replace(/<header class="nav">[\s\S]*?<\/header>(?=<div class="hero">)/g,(block,offset,src)=>
-   offset>src.indexOf('id="view-interesting"')?'':block)
   .replace(/document.title = titles.*?;/,`const active = document.querySelector('.aral-page.is-active');
     active.prepend(document.getElementById('aral-header-11b'));
     for (const panel of pages) {
-      const current=panel.querySelector('.hero-copy h1,.hero-copy h2');
+      const current=panel.querySelector(panel.dataset.route==='interesting'?'#interesting-title':'.hero-copy h1,.hero-copy h2');
       const tag=panel===active?'h1':'h2';
       if (current.localName!==tag) {
         const next=document.createElement(tag);
-        if (current.id) next.id=current.id;
+        for (const {name,value} of current.attributes) next.setAttribute(name,value);
         next.textContent=current.textContent;
         current.replaceWith(next);
       }
     }`)
   .replace('const requested = decodeURIComponent(location.hash.slice(1));','const requested = location.hash.slice(1);')
   .replace('window.scrollTo(0,0);', "if (!requested || routes.includes(requested)) window.scrollTo(0,0);")
-  .replace('</head>','<noscript><style>#view-interesting[hidden]{display:block!important}</style></noscript></head>')
+  .replace('</head>','<noscript><style>#interesting[hidden]{display:block!important}</style></noscript></head>')
   .replace(/((?:src|href)="|url\(["\x27]?)(?:\.\/)?(media|assets)\//g,'$1/$2/');
 }
 function home(html) {

@@ -159,7 +159,7 @@ if ($path !== '/about/') {
 #quality .quality-heading { margin-bottom: 22px; }
 #quality .quality-text { max-width: 88ch; }
 </style>
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><style>:is(section[aria-labelledby="history"], #timeline, .specialist-copy) .tag::after { content: none; }</style><link rel="stylesheet" href="/assets/aral-employer-feedback-r12.css" data-preview="employer-feedback-r1"><link rel="stylesheet" href="/assets/aral-brand-colors-r12.css"><link rel="stylesheet" href="/assets/aral-brand-r12.css"><noscript><style>#view-interesting[hidden]{display:block!important}</style></noscript><link rel="stylesheet" href="/assets/aral-header-11b.css"><link rel="stylesheet" href="/assets/aral-about-layout.css"></head>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><style>:is(section[aria-labelledby="history"], #timeline, .specialist-copy) .tag::after { content: none; }</style><link rel="stylesheet" href="/assets/aral-employer-feedback-r12.css" data-preview="employer-feedback-r1"><link rel="stylesheet" href="/assets/aral-brand-colors-r12.css"><link rel="stylesheet" href="/assets/aral-brand-r12.css"><link rel="stylesheet" href="/assets/aral-interesting-layout.css"><noscript><style>#interesting[hidden]{display:block!important}</style></noscript><link rel="stylesheet" href="/assets/aral-header-11b.css"><link rel="stylesheet" href="/assets/aral-about-layout.css"></head>
 <body data-aral-brand-page="company"><div aria-label="Страница О бренде" class="aral-page is-active" data-route="company" id="view-company"><header id="aral-header-11b" aria-label="Шапка сайта ARAL"><div class="h11-audience-bar"><nav class="h11-audience-inner" aria-label="Быстрые переходы"><a href="/where-to-buy/">Водителям</a><a href="/pages/ARAL-business-preview-B11.html">Бизнесу</a></nav></div><div class="h11-header-row"><a class="h11-brand" href="/" aria-label="ARAL — на главную с HERO-анимацией"><img src="/assets/aral-logo-header-r9.svg" alt="Логотип ARAL" width="64" height="64"></a><nav class="h11-main-nav" aria-label="Основные разделы ARAL"><a href="/catalog/">Продукция</a><a href="/about/">О бренде</a><a href="/where-to-buy/#contacts-stores">Где купить</a><a href="/partners/">Сотрудничество</a><a href="/advantages/">Преимущества ARAL</a></nav><div class="h11-header-tools"><a class="h11-header-control" id="compareShortcut" href="/catalog/compare/">Сравнение <span class="h11-count" id="h11CompareCount" hidden>0</span></a></div></div></header><div class="hero"><div class="container hero-wrap"><div class="hero-copy"><h1>О бренде</h1></div><div class="hero-visual"><img alt="Изображение масла ARAL при заливке в двигатель" src="/media/03_pages/about/hero/v8-00.jpg"/></div></div></div><main id="main-content-company"><section aria-labelledby="history" class="section"><div class="container two-col"><div><h2 id="history">История производства</h2><div class="copy" id="approved-production">
 <p>Бренд ARAL появился в 1924 году. Его название образовано от немецких слов Aromaten и Aliphaten. Корни компании уходят ещё глубже — к 28 ноября 1898 года, когда 13 горнодобывающих компаний в Бохуме основали Westdeutsche Benzol-Verkaufs-Vereinigung GmbH — общество по продаже бензола, получаемого при коксовании каменного угля. Бензол использовался, в частности, для производства красок и освещения.</p>
 <p>В 1990 году было представлено Aral SuperTronic — полностью синтетическое моторное масло для двигателей того времени. Это одна из важных страниц истории моторных масел бренда.</p>
@@ -182,73 +182,149 @@ if ($path !== '/about/') {
 <p>Такой подход показывает, почему для создания масла необходимы знания из нескольких областей. Для бренда ARAL тема качества присутствует и в его истории.</p>
 </div></div></div></div></section><section aria-labelledby="quality-title" class="section company-quality" id="quality"><div class="container">
 <div class="quality-body aral-r12-quality-layout"><div class="quality-heading"><h2 id="quality-title">Качество</h2><figure class="aral-r12-quality-photo"><img src="/media/03_pages/about/content/v8-11.webp" alt="Промышленная тара моторного масла ARAL HighTronic R на складе" width="720" height="720" loading="lazy"></figure></div><div class="copy quality-text"><p>Качество моторного масла определяется не только его характеристиками, но и тем, насколько оно соответствует требованиям конкретного двигателя и условиям эксплуатации автомобиля.</p><p>Для ARAL качество — один из основных принципов работы с продукцией. В материалах бренда особое внимание уделяется технологиям разработки смазочных материалов, контролю производственных процессов, соблюдению технических стандартов и безопасности.</p><p>Важную роль играет техническая документация. Паспорта безопасности (SDS) содержат сведения о составе продукции и мерах предосторожности. Технические характеристики, спецификации и допуски помогают определить, насколько конкретное масло соответствует требованиям автомобильной техники.</p><p>Даже масла с одинаковой вязкостью могут иметь разные спецификации и назначение. Поэтому при выборе важно учитывать не только обозначения на канистре, но и рекомендации производителя автомобиля.</p><p>Для водителя это возможность подобрать подходящее масло и избежать ошибок при обслуживании. Для магазинов, автосервисов и автопарков — основа грамотного подбора ассортимента, профессиональных консультаций и обоснованного выбора продукции.</p></div></div>
-</div></section></main><footer class="foot"><div class="container foot-inner"><div class="brand">ARAL</div><small>Компания · контентный прототип V6, не финальный дизайн</small></div></footer></div><div aria-label="Страница Интересное" class="aral-page" data-route="interesting" hidden="" id="view-interesting"><div class="hero"><div class="container hero-wrap"><div class="hero-copy"><div class="kicker">ARAL / Интересное</div><h2 id="interesting">Интересное</h2></div><div class="hero-visual"></div></div></div><main id="main-content-interesting">
-<section class="section"><div class="container">
-<h2>Интересное</h2>
-<div class="story-grid">
-<article class="story-card" id="статья-1">
-<div class="story-thumb"><img class="selected-photo" data-photo-id="INT-01-A" alt="Обложка статьи" loading="eager" decoding="async" src="/media/03_pages/interesting/content/v8-10.webp" /></div>
-<div class="story-body">
-
-<h3>5W-30 или 5W-40: в чём реальная разница?</h3>
-<p class="lead">Классы вязкости 5W-30 и 5W-40 на первый взгляд похожи. Но при рабочей температуре двигателя они ведут себя по-разному, и выбор зависит от требований конкретного двигателя и условий его работы.</p>
-<div class="story-actions"><button aria-expanded="false" class="story-toggle" data-magnetic="article-toggle" type="button">Читать статью</button></div>
-</div>
-<div class="story-details"><div class="story-layout"><figure class="story-side-image"><img class="selected-photo" data-photo-id="INT-01-B" alt="В раскрытой статье" loading="eager" decoding="async" src="/media/03_pages/about/content/v8-11.webp" /><figcaption>5W-30 или 5W-40: в чём реальная разница?</figcaption></figure><div class="story-copy"><h4>Главная идея</h4><p>У масел 5W-30 и 5W-40 одинаковый зимний класс вязкости, поэтому речь идёт не о том, какое масло «заводится лучше само по себе», а о различии их поведения при рабочей температуре двигателя. Вторая цифра показывает, насколько вязким остаётся масло после прогрева и как оно ведёт себя в нагруженном режиме.</p><p>Водителю, продавцу или мастеру легко принять похожие обозначения за взаимозаменяемые. Однако одинаковый зимний класс не означает одинаковую вязкость после прогрева. Замена без учёта требований автомобиля может оказаться неправильной.</p><h4>На что обратить внимание</h4><ul><li>не все масла одинаково подходят для одного и того же двигателя;</li><li>условия эксплуатации и рекомендации производителя важнее бытового мнения «так обычно льют»;</li><li>класс вязкости — это одна из ключевых характеристик, а не второстепенная цифра на этикетке.</li></ul><div class="article-end">Масло выбирают по требованиям автомобиля, а не только по привычке или популярности маркировки.</div></div></div></div>
+</div></section></main><footer class="foot"><div class="container foot-inner"><div class="brand">ARAL</div><small>Компания · контентный прототип V6, не финальный дизайн</small></div></footer></div><div aria-label="Страница Интересное" class="aral-page" data-route="interesting" hidden="" id="interesting">
+<main id="main-content-interesting" class="interesting aral-ds int-a">
+  <section class="int-intro">
+    <div class="int-wrap">
+      <nav class="int-crumb ds-small" aria-label="Хлебные крошки">
+        <a href="/about/">О бренде</a><span aria-hidden="true">/</span><span aria-current="page">Интересное</span>
+      </nav>
+      <div class="int-intro-grid">
+        <h2 class="int-title ds-h1" id="interesting-title">Интересное</h2>
+        <p class="int-intro-lead ds-body">Статьи о моторных маслах, эксплуатации автомобиля и технологиях ARAL.</p>
+      </div>
+    </div>
+  </section>
+  <section class="int-articles" aria-label="Статьи ARAL">
+    <div class="int-wrap int-grid">
+      <article class="int-card" id="статья-1" aria-labelledby="story-title-1">
+  <div class="int-summary">
+    <img class="int-card-cover" src="/media/03_pages/interesting/content/v8-10.webp" data-photo-id="INT-01-A" alt="" loading="eager" decoding="async">
+    <div class="int-summary-copy">
+      <h2 class="ds-h3 int-card-title" id="story-title-1">5W-30 или 5W-40: в чём реальная разница?</h2>
+      <p class="ds-body">Классы вязкости 5W-30 и 5W-40 на первый взгляд похожи. Но при рабочей температуре двигателя они ведут себя по-разному, и выбор зависит от требований конкретного двигателя и условий его работы.</p>
+      <button class="ds-button int-toggle" type="button" aria-controls="story-body-1" aria-expanded="false">Читать статью</button>
+    </div>
+  </div>
+  <div class="int-read" id="story-body-1" hidden>
+    <div class="int-read-layout">
+      <figure>
+        <img src="/media/03_pages/about/content/v8-11.webp" data-photo-id="INT-01-B" alt="" loading="lazy" decoding="async">
+        <figcaption class="ds-small">5W-30 или 5W-40: в чём реальная разница?</figcaption>
+      </figure>
+      <div class="story-copy"><h3 tabindex="-1">Главная идея</h3><p>У масел 5W-30 и 5W-40 одинаковый зимний класс вязкости, поэтому речь идёт не о том, какое масло «заводится лучше само по себе», а о различии их поведения при рабочей температуре двигателя. Вторая цифра показывает, насколько вязким остаётся масло после прогрева и как оно ведёт себя в нагруженном режиме.</p><p>Водителю, продавцу или мастеру легко принять похожие обозначения за взаимозаменяемые. Однако одинаковый зимний класс не означает одинаковую вязкость после прогрева. Замена без учёта требований автомобиля может оказаться неправильной.</p><h3>На что обратить внимание</h3><ul><li>не все масла одинаково подходят для одного и того же двигателя;</li><li>условия эксплуатации и рекомендации производителя важнее бытового мнения «так обычно льют»;</li><li>класс вязкости — это одна из ключевых характеристик, а не второстепенная цифра на этикетке.</li></ul><div class="article-end">Масло выбирают по требованиям автомобиля, а не только по привычке или популярности маркировки.</div><div class="int-sources ds-small"><strong>Источники</strong><ul><li><a href="https://saemobilus.sae.org/standards/j300_202405-engine-oil-viscosity-classification" target="_blank" rel="noopener noreferrer">SAE J300 — классификация вязкости моторных масел</a></li><li><a href="https://www.api.org/~/media/files/certification/engine-oil-diesel/publications/motor%20oil%20guide%202020.pdf#page=3" target="_blank" rel="noopener noreferrer">API Motor Oil Guide — выбор вязкости по требованиям автомобиля</a></li></ul></div></div>
+    </div>
+    <button class="ds-button ds-button--outline int-close" type="button">Свернуть статью</button>
+  </div>
+</article><article class="int-card" id="статья-2" aria-labelledby="story-title-2">
+  <div class="int-summary">
+    <img class="int-card-cover" src="/media/03_pages/interesting/content/v8-12.webp" data-photo-id="INT-02-A" alt="" loading="lazy" decoding="async">
+    <div class="int-summary-copy">
+      <h2 class="ds-h3 int-card-title" id="story-title-2">Масло и турбонаддув: что важно знать</h2>
+      <p class="ds-body">Турбированные двигатели работают в более требовательных условиях. Повышенные температуры и нагрузки усиливают значение вязкости, температурной стабильности и правильного подбора масла.</p>
+      <button class="ds-button int-toggle" type="button" aria-controls="story-body-2" aria-expanded="false">Читать статью</button>
+    </div>
+  </div>
+  <div class="int-read" id="story-body-2" hidden>
+    <div class="int-read-layout">
+      <figure>
+        <img src="/media/03_pages/interesting/content/v8-13.webp" data-photo-id="INT-02-B" alt="" loading="lazy" decoding="async">
+        <figcaption class="ds-small">Масло и турбонаддув: что важно знать</figcaption>
+      </figure>
+      <div class="story-copy"><h3 tabindex="-1">Почему тема важна</h3><p>Турбонаддув повышает требования к смазочному материалу, потому что узлы работают при более высоких температурах и серьёзных нагрузках. Для масла это означает не только задачу смазки, но и стабильную работу в условиях интенсивного нагрева и быстрого изменения режимов.</p><p>Для турбированного двигателя важны вязкость, соответствие требованиям автопроизводителя и корректный подбор продукта. Неподходящее масло может ухудшить смазку нагруженных узлов, поэтому ориентироваться нужно на техническую документацию автомобиля.</p><h3>Что можно вынести для себя</h3><ul><li>турбированный мотор особенно чувствителен к неправильному подбору масла;</li><li>высокая нагрузка делает рекомендации производителя ещё более важными;</li><li>подходящее масло подбирается не по общему впечатлению, а по техническим требованиям конкретного двигателя.</li></ul><div class="int-sources ds-small"><strong>Источники</strong><ul><li><a href="https://www.garrettmotion.com/knowledge-center-category/turbo-replacement/turbocharger-bearing-systems/" target="_blank" rel="noopener noreferrer">Garrett Motion — подшипники и смазка турбокомпрессора</a></li><li><a href="https://www.garrettmotion.com/racing-and-performance/choosing-a-turbocharger/water-cooling-for-your-turbo/" target="_blank" rel="noopener noreferrer">Garrett Motion — температура и охлаждение турбокомпрессора</a></li></ul></div></div>
+    </div>
+    <button class="ds-button ds-button--outline int-close" type="button">Свернуть статью</button>
+  </div>
+</article><article class="int-card" id="статья-3" aria-labelledby="story-title-3">
+  <div class="int-summary">
+    <img class="int-card-cover" src="/media/03_pages/interesting/content/v8-14.webp" data-photo-id="INT-03-A" alt="" loading="lazy" decoding="async">
+    <div class="int-summary-copy">
+      <h2 class="ds-h3 int-card-title" id="story-title-3">Почему гибридам нужен особый подход к маслу</h2>
+      <p class="ds-body">В гибридных автомобилях двигатель внутреннего сгорания может часто включаться и выключаться, работать короткими циклами и не всегда успевать полностью прогреваться. Это меняет требования к смазке.</p>
+      <button class="ds-button int-toggle" type="button" aria-controls="story-body-3" aria-expanded="false">Читать статью</button>
+    </div>
+  </div>
+  <div class="int-read" id="story-body-3" hidden>
+    <div class="int-read-layout">
+      <figure>
+        <img src="/media/03_pages/interesting/content/v8-15.webp" data-photo-id="INT-03-B" alt="" loading="lazy" decoding="async">
+        <figcaption class="ds-small">Почему гибридам нужен особый подход к маслу</figcaption>
+      </figure>
+      <div class="story-copy"><h3 tabindex="-1">Что меняется в работе двигателя</h3><p>У гибридных автомобилей двигатель внутреннего сгорания не всегда работает непрерывно. Он может часто запускаться и останавливаться, выходить на работу после коротких пауз и не проводить столько времени в стабильном длительном режиме, как это часто бывает у традиционного автомобиля.</p><p>Для масла это означает более тесную связь между характеристиками продукта и условиями эксплуатации. Важно не только то, как оно работает после полного прогрева, но и то, как ведёт себя при частых запусках и переходах между режимами.</p><h3>Кому статья будет полезна</h3><ul><li>водителям, которые выбирают масло для гибридного автомобиля;</li><li>магазинам и сервисам, которым важно корректно консультировать по новым типам техники;</li><li>покупателям, желающим понять, почему гибрид — это не просто «обычная машина с электромотором».</li></ul><div class="int-sources ds-small"><strong>Источник</strong><ul><li><a href="https://saemobilus.sae.org/papers/understanding-lubricant-requirements-hybrid-electric-vehicles-2014-01-1476" target="_blank" rel="noopener noreferrer">SAE 2014‑01‑1476 — смазка двигателей гибридных автомобилей</a></li></ul></div></div>
+    </div>
+    <button class="ds-button ds-button--outline int-close" type="button">Свернуть статью</button>
+  </div>
+</article><article class="int-card" id="статья-4" aria-labelledby="story-title-4">
+  <div class="int-summary">
+    <img class="int-card-cover" src="/media/03_pages/interesting/content/v8-16.webp" data-photo-id="INT-04-A" alt="" loading="lazy" decoding="async">
+    <div class="int-summary-copy">
+      <h2 class="ds-h3 int-card-title" id="story-title-4">Может ли моторное масло помогать экономить топливо?</h2>
+      <p class="ds-body">Моторное масло может влиять на потери энергии из-за трения, но возможный эффект зависит от характеристик масла и конструкции двигателя. Правильно выбранная вязкость — лишь часть общей картины.</p>
+      <button class="ds-button int-toggle" type="button" aria-controls="story-body-4" aria-expanded="false">Читать статью</button>
+    </div>
+  </div>
+  <div class="int-read" id="story-body-4" hidden>
+    <div class="int-read-layout">
+      <figure>
+        <img src="/media/03_pages/interesting/content/v8-17.webp" data-photo-id="INT-04-B" alt="" loading="lazy" decoding="async">
+        <figcaption class="ds-small">Может ли моторное масло помогать экономить топливо?</figcaption>
+      </figure>
+      <div class="story-copy"><h3 tabindex="-1">Как это работает в общих чертах</h3><p>Масло влияет на режим работы двигателя через сопротивление трению и поведение при рабочей температуре. В материалах ARAL тема экономичности связана с подбором подходящей вязкости и использованием продуктов, созданных под определённые технические требования.</p><p>Снижение расхода топлива не гарантируется для любого автомобиля и любого масла. Возможная польза связана с тем, рассчитан ли двигатель на определённые характеристики смазочного материала и соответствует ли выбранный продукт рекомендациям производителя.</p><h3>Что стоит помнить</h3><ul><li>экономичность связана с корректным подбором масла, а не только с названием продукта;</li><li>важно учитывать допуски и требования двигателя;</li><li>у разных автомобилей эффект и допустимые характеристики могут различаться.</li></ul><div class="int-sources ds-small"><strong>Источники</strong><ul><li><a href="https://saemobilus.sae.org/articles/engine-oil-fuel-economy-benefits-potential-debits-low-viscosity-engine-oil-2019-01-2241" target="_blank" rel="noopener noreferrer">SAE 2019‑01‑2241 — вязкость масла и расход топлива</a></li><li><a href="https://www.aral-lubricants.de/datenblaetter/automotiv?cHash=a2df89a4f993658074da274967d8c0d4&amp;tx_datasheet_datasheet%5Baction%5D=downloadPdf&amp;tx_datasheet_datasheet%5Bcontroller%5D=Datasheet&amp;tx_datasheet_datasheet%5Bkey%5D=aral_supertronic_ll_iv_fe_0w-20_germany_german_pdb_469571.pdf" target="_blank" rel="noopener noreferrer">Aral — технический паспорт SuperTronic LL IV FE 0W‑20</a></li></ul></div></div>
+    </div>
+    <button class="ds-button ds-button--outline int-close" type="button">Свернуть статью</button>
+  </div>
+</article><article class="int-card" id="статья-5" aria-labelledby="story-title-5">
+  <div class="int-summary">
+    <img class="int-card-cover" src="/media/03_pages/interesting/content/v8-18.webp" data-photo-id="INT-05-A" alt="" loading="lazy" decoding="async">
+    <div class="int-summary-copy">
+      <h2 class="ds-h3 int-card-title" id="story-title-5">Aral SuperTronic LL IV FE 0W-20: пример современного синтетического масла</h2>
+      <p class="ds-body">Aral SuperTronic LL IV FE 0W-20 — пример специализированного масла для современных двигателей. Его характеристики стоит рассматривать вместе с требованиями конкретного автомобиля, а не только по обозначению вязкости.</p>
+      <button class="ds-button int-toggle" type="button" aria-controls="story-body-5" aria-expanded="false">Читать статью</button>
+    </div>
+  </div>
+  <div class="int-read" id="story-body-5" hidden>
+    <div class="int-read-layout">
+      <figure>
+        <img src="/media/03_pages/interesting/content/v8-19.webp" data-photo-id="INT-05-B" alt="" loading="lazy" decoding="async">
+        <figcaption class="ds-small">Aral SuperTronic LL IV FE 0W-20: пример современного синтетического масла</figcaption>
+      </figure>
+      <div class="story-copy"><h3 tabindex="-1">Почему этот продукт показателен</h3><p>Aral SuperTronic LL IV FE 0W-20 предназначено для бензиновых и дизельных двигателей легковых автомобилей, для которых предусмотрено применение масла SAE 0W-20 с соответствующей спецификацией. Продукт соответствует классам ACEA C5 и C6 и имеет одобрения VW 508 00 / 509 00, Porsche C20 и Mercedes-Benz 229.71 / 229.72.</p><p>При подборе сверьте вязкость и допуск с руководством по эксплуатации автомобиля. Например, если для двигателя предписаны SAE 0W-20 и VW 508 00, проверьте, что оба обозначения указаны в техническом паспорте масла.</p><div class="int-sources ds-small"><strong>Источники</strong><ul><li><a href="https://www.aral-lubricants.de/datenblaetter/automotiv?cHash=a2df89a4f993658074da274967d8c0d4&amp;tx_datasheet_datasheet%5Baction%5D=downloadPdf&amp;tx_datasheet_datasheet%5Bcontroller%5D=Datasheet&amp;tx_datasheet_datasheet%5Bkey%5D=aral_supertronic_ll_iv_fe_0w-20_germany_german_pdb_469571.pdf" target="_blank" rel="noopener noreferrer">Aral — технический паспорт, редакция 2025 года</a></li><li><a href="https://aral.ua/tds/aral_supertronic_longlife_iv_0w-20.pdf" target="_blank" rel="noopener noreferrer">Aral — архивный паспорт 2018 года, описание синтетической основы</a></li></ul></div></div>
+    </div>
+    <button class="ds-button ds-button--outline int-close" type="button">Свернуть статью</button>
+  </div>
+</article><article class="int-card" id="статья-6" aria-labelledby="story-title-6">
+  <div class="int-summary">
+    <img class="int-card-cover" src="/media/03_pages/interesting/content/v8-20.webp" data-photo-id="INT-06-A" alt="" loading="lazy" decoding="async">
+    <div class="int-summary-copy">
+      <h2 class="ds-h3 int-card-title" id="story-title-6">ARAL, Формула-1 и Нико Хюлькенберг</h2>
+      <p class="ds-body">Нико Хюлькенберг — гонщик Формулы-1. Его выступления упоминаются в связи с технологическим партнёрством BP и ARAL в автоспорте.</p>
+      <button class="ds-button int-toggle" type="button" aria-controls="story-body-6" aria-expanded="false">Читать статью</button>
+    </div>
+  </div>
+  <div class="int-read" id="story-body-6" hidden>
+    <div class="int-read-layout">
+      <figure>
+        <img src="/media/03_pages/interesting/content/v8-21.webp" data-photo-id="INT-06-B" alt="" loading="lazy" decoding="async">
+        <figcaption class="ds-small">ARAL, Формула-1 и Нико Хюлькенберг</figcaption>
+      </figure>
+      <div class="story-copy"><h3 tabindex="-1">Автоспорт и технологии</h3><p>Формула-1 связана с высокими требованиями к технике и инженерным решениям. История Нико Хюлькенберга позволяет взглянуть на автомобильную тему шире, чем только через обслуживание обычных дорожных машин.</p><p>В автоспорте ценятся инженерные решения и точность работы техники. Само упоминание партнёрства BP и ARAL не означает, что в двигателе конкретного болида использовалось определённое масло ARAL.</p><div class="int-sources ds-small"><strong>Источник</strong><ul><li><a href="https://www.aral.de/de/global/retail/presse/pressemeldungen/pm2026-03-23-audi-revolut-f1-team-fahrer-nico-huelkenberg-wird-markenbotschafter.html" target="_blank" rel="noopener noreferrer">Aral — пресс-релиз о Нико Хюлькенберге и партнёрстве в Формуле‑1</a></li></ul></div></div>
+    </div>
+    <button class="ds-button ds-button--outline int-close" type="button">Свернуть статью</button>
+  </div>
 </article>
-<article class="story-card" id="статья-2">
-<div class="story-thumb"><img class="selected-photo" data-photo-id="INT-02-A" alt="Обложка статьи" loading="eager" decoding="async" src="/media/03_pages/interesting/content/v8-12.webp" /></div>
-<div class="story-body">
-
-<h3>Масло и турбонаддув: что важно знать</h3>
-<p class="lead">Турбированные двигатели работают в более требовательных условиях. Повышенные температуры и нагрузки усиливают значение вязкости, температурной стабильности и правильного подбора масла.</p>
-<div class="story-actions"><button aria-expanded="false" class="story-toggle" data-magnetic="article-toggle" type="button">Читать статью</button></div>
-</div>
-<div class="story-details"><div class="story-layout"><figure class="story-side-image"><img class="selected-photo" data-photo-id="INT-02-B" alt="В раскрытой статье" loading="eager" decoding="async" src="/media/03_pages/interesting/content/v8-13.webp" /><figcaption>Масло и турбонаддув: что важно знать</figcaption></figure><div class="story-copy"><h4>Почему тема важна</h4><p>Турбонаддув повышает требования к смазочному материалу, потому что узлы работают при более высоких температурах и серьёзных нагрузках. Для масла это означает не только задачу смазки, но и стабильную работу в условиях интенсивного нагрева и быстрого изменения режимов.</p><p>Для турбированного двигателя важны вязкость, соответствие требованиям автопроизводителя и корректный подбор продукта. Неподходящее масло может ухудшить смазку нагруженных узлов, поэтому ориентироваться нужно на техническую документацию автомобиля.</p><h4>Что можно вынести для себя</h4><ul><li>турбированный мотор особенно чувствителен к неправильному подбору масла;</li><li>высокая нагрузка делает рекомендации производителя ещё более важными;</li><li>подходящее масло подбирается не по общему впечатлению, а по техническим требованиям конкретного двигателя.</li></ul></div></div></div>
-</article>
-<article class="story-card" id="статья-3">
-<div class="story-thumb"><img class="selected-photo" data-photo-id="INT-03-A" alt="Обложка статьи" loading="eager" decoding="async" src="/media/03_pages/interesting/content/v8-14.webp" /></div>
-<div class="story-body">
-
-<h3>Почему гибридам нужен особый подход к маслу</h3>
-<p class="lead">В гибридных автомобилях двигатель внутреннего сгорания может часто включаться и выключаться, работать короткими циклами и не всегда успевать полностью прогреваться. Это меняет требования к смазке.</p>
-<div class="story-actions"><button aria-expanded="false" class="story-toggle" data-magnetic="article-toggle" type="button">Читать статью</button></div>
-</div>
-<div class="story-details"><div class="story-layout"><figure class="story-side-image"><img class="selected-photo" data-photo-id="INT-03-B" alt="В раскрытой статье" loading="eager" decoding="async" src="/media/03_pages/interesting/content/v8-15.webp" /><figcaption>Почему гибридам нужен особый подход к маслу</figcaption></figure><div class="story-copy"><h4>Что меняется в работе двигателя</h4><p>У гибридных автомобилей двигатель внутреннего сгорания не всегда работает непрерывно. Он может часто запускаться и останавливаться, выходить на работу после коротких пауз и не проводить столько времени в стабильном длительном режиме, как это часто бывает у традиционного автомобиля.</p><p>Для масла это означает более тесную связь между характеристиками продукта и условиями эксплуатации. Важно не только то, как оно работает после полного прогрева, но и то, как ведёт себя при частых запусках и переходах между режимами.</p><h4>Кому статья будет полезна</h4><ul><li>водителям, которые выбирают масло для гибридного автомобиля;</li><li>магазинам и сервисам, которым важно корректно консультировать по новым типам техники;</li><li>покупателям, желающим понять, почему гибрид — это не просто «обычная машина с электромотором».</li></ul></div></div></div>
-</article>
-<article class="story-card" id="статья-4">
-<div class="story-thumb"><img class="selected-photo" data-photo-id="INT-04-A" alt="Обложка статьи" loading="eager" decoding="async" src="/media/03_pages/interesting/content/v8-16.webp" /></div>
-<div class="story-body">
-
-<h3>Может ли моторное масло помогать экономить топливо?</h3>
-<p class="lead">Моторное масло может влиять на потери энергии из-за трения, но возможный эффект зависит от характеристик масла и конструкции двигателя. Правильно выбранная вязкость — лишь часть общей картины.</p>
-<div class="story-actions"><button aria-expanded="false" class="story-toggle" data-magnetic="article-toggle" type="button">Читать статью</button></div>
-</div>
-<div class="story-details"><div class="story-layout"><figure class="story-side-image"><img class="selected-photo" data-photo-id="INT-04-B" alt="В раскрытой статье" loading="eager" decoding="async" src="/media/03_pages/interesting/content/v8-17.webp" /><figcaption>Может ли моторное масло помогать экономить топливо?</figcaption></figure><div class="story-copy"><h4>Как это работает в общих чертах</h4><p>Масло влияет на режим работы двигателя через сопротивление трению и поведение при рабочей температуре. В материалах ARAL тема экономичности связана с подбором подходящей вязкости и использованием продуктов, созданных под определённые технические требования.</p><p>Снижение расхода топлива не гарантируется для любого автомобиля и любого масла. Возможная польза связана с тем, рассчитан ли двигатель на определённые характеристики смазочного материала и соответствует ли выбранный продукт рекомендациям производителя.</p><h4>Что стоит помнить</h4><ul><li>экономичность связана с корректным подбором масла, а не только с названием продукта;</li><li>важно учитывать допуски и требования двигателя;</li><li>у разных автомобилей эффект и допустимые характеристики могут различаться.</li></ul></div></div></div>
-</article>
-<article class="story-card" id="статья-5">
-<div class="story-thumb"><img class="selected-photo" data-photo-id="INT-05-A" alt="Обложка статьи" loading="eager" decoding="async" src="/media/03_pages/interesting/content/v8-18.webp" /></div>
-<div class="story-body">
-
-<h3>Aral SuperTronic LL IV FE 0W-20: пример современного синтетического масла</h3>
-<p class="lead">Aral SuperTronic LL IV FE 0W-20 — пример специализированного масла для современных двигателей. Его характеристики стоит рассматривать вместе с требованиями конкретного автомобиля, а не только по обозначению вязкости.</p>
-<div class="story-actions"><button aria-expanded="false" class="story-toggle" data-magnetic="article-toggle" type="button">Читать статью</button></div>
-</div>
-<div class="story-details"><div class="story-layout"><figure class="story-side-image"><img class="selected-photo" data-photo-id="INT-05-B" alt="В раскрытой статье" loading="eager" decoding="async" src="/media/03_pages/interesting/content/v8-19.webp" /><figcaption>Aral SuperTronic LL IV FE 0W-20: пример современного синтетического масла</figcaption></figure><div class="story-copy"><h4>Почему этот продукт показателен</h4><p>SuperTronic LL IV FE 0W-20 в материалах бренда описывается как полностью синтетическое масло с технологией Aral Synthetic Technology. Оно иллюстрирует направление специализированных продуктов для современных силовых агрегатов.</p><p>При выборе такого масла необходимо учитывать рекомендации автопроизводителя и соответствие техническим требованиям. Низкая вязкость сама по себе не означает, что продукт подходит для любого двигателя.</p></div></div></div>
-</article>
-<article class="story-card" id="статья-6">
-<div class="story-thumb"><img class="selected-photo" data-photo-id="INT-06-A" alt="Обложка статьи" loading="eager" decoding="async" src="/media/03_pages/interesting/content/v8-20.webp" /></div>
-<div class="story-body">
-
-<h3>ARAL, Формула-1 и Нико Хюлькенберг</h3>
-<p class="lead">Нико Хюлькенберг — гонщик Формулы-1. Его выступления упоминаются в связи с технологическим партнёрством BP и ARAL в автоспорте.</p>
-<div class="story-actions"><button aria-expanded="false" class="story-toggle" data-magnetic="article-toggle" type="button">Читать статью</button></div>
-</div>
-<div class="story-details"><div class="story-layout"><figure class="story-side-image"><img class="selected-photo" data-photo-id="INT-06-B" alt="В раскрытой статье" loading="eager" decoding="async" src="/media/03_pages/interesting/content/v8-21.webp" /><figcaption>ARAL, Формула-1 и Нико Хюлькенберг</figcaption></figure><div class="story-copy"><h4>Автоспорт и технологии</h4><p>Формула-1 связана с высокими требованиями к технике и инженерным решениям. История Нико Хюлькенберга позволяет взглянуть на автомобильную тему шире, чем только через обслуживание обычных дорожных машин.</p><p>В автоспорте ценятся инженерные решения и точность работы техники. Само упоминание партнёрства BP и ARAL не означает, что в двигателе конкретного болида использовалось определённое масло ARAL.</p></div></div></div>
-</article>
-</div>
-</div></section>
-</main><footer class="foot"><div class="container foot-inner"><div class="brand">ARAL</div><small>Интересное</small></div></footer></div>
+    </div>
+  </section>
+  <section class="int-cta" aria-labelledby="pick-oil">
+    <div class="int-wrap">
+      <h2 class="ds-h2" id="pick-oil">Выбор моторного масла</h2>
+      <div class="int-cta-actions">
+        <a class="ds-button int-cta-button" href="/drivers/">Как выбрать масло</a>
+        <a class="ds-button int-cta-button" href="/catalog/">Каталог ARAL</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot"><div class="container foot-inner"><div class="brand">ARAL</div><small>Интересное</small></div></footer></div>
 <script>
 (() => {
   const routes = ['company','interesting'];
@@ -261,11 +337,11 @@ if ($path !== '/about/') {
     const active = document.querySelector('.aral-page.is-active');
     active.prepend(document.getElementById('aral-header-11b'));
     for (const panel of pages) {
-      const current=panel.querySelector('.hero-copy h1,.hero-copy h2');
+      const current=panel.querySelector(panel.dataset.route==='interesting'?'#interesting-title':'.hero-copy h1,.hero-copy h2');
       const tag=panel===active?'h1':'h2';
       if (current.localName!==tag) {
         const next=document.createElement(tag);
-        if (current.id) next.id=current.id;
+        for (const {name,value} of current.attributes) next.setAttribute(name,value);
         next.textContent=current.textContent;
         current.replaceWith(next);
       }
@@ -335,31 +411,37 @@ setYear('1898');
 })();
 </script>
 <script>
-(()=>{
-  function closePeers(card){
-    const grid = card.closest('.story-grid');
-    if(!grid) return;
-    grid.querySelectorAll('.story-card.open').forEach(other=>{
-      if(other!==card){
-        other.classList.remove('open');
-        const btn = other.querySelector('.story-toggle');
-        if(btn){btn.setAttribute('aria-expanded','false');btn.textContent='Читать статью';}
+(() => {
+  const cards = [...document.querySelectorAll('.int-card')];
+  function setExpanded(card, expanded) {
+    const toggle = card.querySelector('.int-toggle');
+    const details = document.getElementById(toggle.getAttribute('aria-controls'));
+    toggle.setAttribute('aria-expanded', String(expanded));
+    toggle.textContent = expanded ? 'Свернуть статью' : 'Читать статью';
+    details.hidden = !expanded;
+    card.classList.toggle('is-open', expanded);
+  }
+
+  for (const card of cards) {
+    const toggle = card.querySelector('.int-toggle');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+      for (const other of cards) {
+        if (other !== card && other.classList.contains('is-open')) setExpanded(other, false);
       }
+      setExpanded(card, expanded);
+      if (expanded) {
+        const details = document.getElementById(toggle.getAttribute('aria-controls'));
+        details.querySelector('h3').focus({preventScroll: true});
+        const top = details.getBoundingClientRect().top;
+        if (top < 100 || top > window.innerHeight - 180) details.scrollIntoView({block:'start'});
+      }
+    });
+    card.querySelector('.int-close').addEventListener('click', () => {
+      setExpanded(card, false);
+      toggle.focus({preventScroll:true});
+      card.scrollIntoView({block:'nearest'});
     });
   }
-  document.querySelectorAll('.story-toggle').forEach(btn=>{
-    btn.addEventListener('click',()=>{
-      const card = btn.closest('.story-card');
-      if(!card) return;
-      const willOpen = !card.classList.contains('open');
-      closePeers(card);
-      card.classList.toggle('open', willOpen);
-      btn.setAttribute('aria-expanded', String(willOpen));
-      btn.textContent = willOpen ? 'Свернуть статью' : 'Читать статью';
-      if(willOpen){
-        setTimeout(()=>card.scrollIntoView({behavior:'smooth', block:'nearest'}), 80);
-      }
-    });
-  });
 })();
 </script><script src="/assets/aral-magnetic.js" defer></script><script src="/assets/aral-footer-preview-r12.js" data-site-root="/" defer></script><script src="/assets/aral-line-sidebar-preview.js" data-site-root="/" defer></script><script src="/assets/aral-markup-footer-links.js" defer></script><script src="/assets/aral-employer-feedback-r12.js" data-feedback-root="/" defer></script></body></html>
