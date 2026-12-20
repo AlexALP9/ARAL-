@@ -1,0 +1,116 @@
+/* Layout for the oil comparison route. */
+@import url("./aral-design-tokens.css");
+
+.comparison-page {background: #fff}
+.comparison-page #floatingCompare {display: none}
+.comparison-layout {
+  display: flow-root;
+  min-height: 65vh;
+  background: var(--aral-white);
+}
+.comparison-inner {
+  width: min(var(--aral-content-max), calc(100% - 2 * var(--aral-gutter)));
+  margin-inline: auto;
+}
+.comparison-intro {
+  padding-block: 24px 32px;
+  border-bottom: var(--aral-rule);
+  background: var(--aral-ice);
+}
+.comparison-path {display: flex; align-items: center; flex-wrap: wrap; gap: 8px}
+.comparison-path a {color: var(--aral-blue); text-underline-offset: 4px; text-decoration: underline}
+.comparison-intro .compare-title {margin: 20px 0 10px; color: var(--aral-navy)}
+.comparison-intro p {margin: 0; max-width: 58ch}
+.comparison-content {padding-block: 20px var(--aral-section-space); background: var(--aral-white)}
+.comparison-bar {display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px}
+.comparison-bar p {margin: 0; flex-shrink: 0}
+.comparison-bar strong {color: var(--aral-navy); font-weight: 750}
+.comparison-tools {display: flex; align-items: stretch; flex-wrap: wrap; gap: 8px}
+.comparison-tools .ds-button {
+  min-height: 44px;
+  padding: 9px 15px;
+  font-size: var(--aral-size-small);
+  border-color: var(--aral-line);
+}
+.comparison-tools #clearCompare {background: var(--aral-white); color: var(--aral-navy)}
+.comparison-tools #printCompare {background: var(--aral-navy); color: var(--aral-white); border-color: var(--aral-navy)}
+.comparison-tools :is(#clearCompare,#printCompare):hover {background: var(--aral-blue); color: var(--aral-white); border-color: var(--aral-blue)}
+.comparison-scroll-note {margin: -5px 0 10px}
+.comparison-scroll {overflow-x: auto; border: var(--aral-rule); background: var(--aral-white); scrollbar-color: var(--aral-blue) var(--aral-ice)}
+.comparison-scroll:focus-visible, .comparison-path a:focus-visible, .comparison-oil-actions button:focus-visible {
+  outline: 2px solid var(--aral-blue);
+  outline-offset: 3px;
+}
+.comparison-table {width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0}
+.comparison-table :is(th,td) {
+  padding: 13px 20px;
+  border-bottom: var(--aral-rule);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  font-size: var(--aral-size-small);
+  line-height: var(--aral-leading-small);
+}
+.comparison-table :is(th,td) + :is(th,td) {border-left: var(--aral-rule)}
+.comparison-table th {color: var(--aral-navy); font-weight: var(--aral-weight-action)}
+.comparison-table thead th {background: var(--aral-white); box-shadow: inset 0 3px 0 var(--aral-blue); padding: 16px 20px}
+.comparison-note {margin: 14px 0 0; max-width: 100ch}
+.comparison-oil-name {font-size: var(--aral-size-h3); line-height: var(--aral-leading-h3); font-weight: var(--aral-weight-emphasis)}
+.comparison-oil-photo {min-width: 0; height: 120px}
+.comparison-oil-photo img {display: block; width: 100%; height: 100%; object-fit: contain}
+.comparison-oil-photo > .photo-notice {display: none}
+.comparison-oil-photo.image-missing > .photo-notice {display: block}
+.comparison-oil-actions {display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 2px 10px}
+.comparison-oil-actions .ds-link {display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; font-size: var(--aral-size-small)}
+.comparison-oil-actions button {
+  background: transparent; color: var(--aral-text); font: 650 14px/1.35 var(--aral-font);
+  text-align: left; padding: 4px 3px; min-height: 44px; border: 0; cursor: pointer;
+}
+.comparison-oil-actions button:hover {color: var(--aral-blue); text-decoration: underline; text-underline-offset: 4px}
+.comparison-empty {margin-block: 24px var(--aral-section-space); min-height: 270px; padding: 32px; background: var(--aral-ice); border: var(--aral-rule)}
+.comparison-empty h2 {margin: 0}
+.comparison-empty p {margin: 12px 0 20px}
+.comparison-oil {display: grid; grid-template: 1fr auto / 105px minmax(0,1fr); align-items: end; column-gap: 12px}
+.comparison-oil-photo {grid-row: 1 / 3; grid-column: 1}
+.comparison-oil-name, .comparison-oil-actions {grid-column: 2}
+.comparison-band th {background: var(--aral-ice); padding-block: 7px}
+.comparison-band td {padding-block: 10px}
+.comparison-band:last-child td {border-bottom: 0}
+@media (min-width: 701px) and (max-width: 900px) {
+  .comparison-oil {
+    grid-template: minmax(3.9em, auto) 105px auto / minmax(0,1fr);
+    align-items: start;
+    gap: 4px;
+  }
+  .comparison-oil :is(.comparison-oil-name,.comparison-oil-actions,.comparison-oil-photo) {grid-column: 1; grid-row: auto}
+  .comparison-oil-name {font-size: 16px}
+  .comparison-oil-photo {height: 105px}
+}
+
+@media (max-width: 700px) {
+  .comparison-oil-name {font-size: 16px}
+  .comparison-intro {padding-block: 18px 20px}
+  .comparison-intro .compare-title {font-size: var(--aral-size-h2); margin: 13px 0 8px}
+  .comparison-content {padding-bottom: 32px}
+  .comparison-content {padding-top: 14px}
+  .comparison-bar {align-items: start; flex-direction: column; gap: 10px; margin-bottom: 13px}
+  .comparison-bar .comparison-tools {display: grid; grid-template-columns: 1fr 1fr; width: 100%}
+  .comparison-tools .ds-button {padding: 6px 8px}
+  .comparison-table :is(th,td), .comparison-table thead th {padding-inline: 9px}
+  .comparison-oil-actions {gap: 0; flex-direction: column; align-items: start}
+  .comparison-oil-actions :is(.ds-link,button) {min-height: 44px; padding: 4px 0}
+  [data-oils="3"] .comparison-table {min-width: 330px}
+  [data-oils="4"] .comparison-table {min-width: 440px}
+  .comparison-oil {display: grid; grid-template: minmax(3.9em, auto) 88px auto / minmax(0,1fr); align-items: start; gap: 1px}
+  .comparison-oil :is(.comparison-oil-name,.comparison-oil-actions,.comparison-oil-photo) {grid-column: 1; grid-row: auto}
+  .comparison-oil-photo {height: 88px}
+  .comparison-empty {padding: 20px}
+}
+@media print {
+  .comparison-page :is(.notice-top,#aral-header-11b,.aral-global-footer,.comparison-bar,.comparison-scroll-note,.comparison-oil-actions,.comparison-path) {display: none !important}
+  .comparison-page .comparison-inner {width: 100%}
+  .comparison-page .comparison-scroll {overflow: visible}
+  .comparison-page .comparison-table {min-width: 0 !important}
+  .comparison-page :is(.comparison-table tr,.comparison-band) {break-inside: avoid}
+  .comparison-page .comparison-intro, .comparison-page .comparison-content {padding-block: 8px}
+}

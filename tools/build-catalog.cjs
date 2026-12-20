@@ -44,7 +44,11 @@ const outputs = routes.map(page => {
     body=body.replace(/<header\b[^>]*>[\s\S]*?<\/header>/,()=>nav)
       .replace('</head>','<link rel="stylesheet" href="/assets/aral-header-11b.css"></head>');
   }
-  // Listing and product detail layouts are scoped to their own routes. Comparison remains unchanged.
+  // Listing, comparison and product detail layouts are scoped to their own routes.
+  if (url==='/catalog/compare/') {
+    body=body.replace('class="aral-contour-preview"','class="aral-contour-preview comparison-page"')
+      .replace('</head>','<link rel="stylesheet" href="/assets/aral-compare-layout.css"></head>');
+  }
   if (Array.isArray(page.ids)) body=body.replace('</head>','<link rel="stylesheet" href="/assets/aral-catalog-layout.css"></head>');
   if (url.startsWith('/products/')) body=body.replace('</head>','<link rel="stylesheet" href="/assets/aral-pdp-layout.css"></head>');
   if (url==='/about/') body=body.replace('</head>','<link rel="stylesheet" href="/assets/aral-about-layout.css"></head>');
