@@ -50,6 +50,7 @@ const outputs = routes.map(page => {
   if (url==='/about/') body=body.replace('</head>','<link rel="stylesheet" href="/assets/aral-about-layout.css"></head>');
   // Approved EXP-02 B page-local layout; keep the shared shell and other routes untouched.
   if (url==='/partners/') body=body.replace('</head>','<link rel="stylesheet" href="/assets/aral-partners-layout.css"></head>');
+  if (url==='/where-to-buy/') body=body.replace('</head>','<link rel="stylesheet" href="/assets/aral-where-to-buy-layout.css"></head>');
   assert.equal((body.match(/<h1\b/g)||[]).length,1,url);
   assert.ok(!body.includes('data-legacy') && !body.includes('<!--legacy-->'));
   if (page.path.startsWith('/products/')) assert.equal((body.match(/class="document-view"/g)||[]).length,2,url);
