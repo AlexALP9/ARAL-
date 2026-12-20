@@ -1,0 +1,673 @@
+/* ARAL Drivers. Approved EXP-08 page layout. */
+
+body[data-aral-brand-page="drivers"] #main-content {
+  --drv-pad:56px;
+  --drv-gap:24px;
+}
+#main-content .section[id^="drv-"]:not(#drv-intro){padding-block:var(--drv-pad)}
+#main-content #drv-intro{padding-bottom:var(--drv-pad)}
+#main-content .section[id^="drv-"] .container > h2 {
+  font-size:28px;line-height:1.25;font-weight:750;letter-spacing:-.012em;
+  margin:0 0 var(--drv-gap); text-wrap:balance;
+}
+#main-content .section[id^="drv-"] h2 + :is(.driver-steps,.driver-terms,.driver-maintenance-grid,.driver-doc-grid,.driver-action-grid){margin-top:0}
+#main-content #drv-intro .driver-nav{margin-top:24px;gap:0;border-block:1px solid #d6e3f1}
+#main-content #drv-intro .driver-nav .mini{border:0;border-radius:0;box-shadow:none;padding:16px 20px}
+#main-content #drv-intro .driver-nav .mini + .mini{border-left:1px solid #d6e3f1}
+#main-content #drv-intro .driver-nav .mini strong{margin-bottom:6px}
+#main-content #drv-intro .driver-nav .mini:is(:hover,:focus-visible){background:#eef4fb}
+@media(max-width:960px){
+ body[data-aral-brand-page="drivers"] #main-content{--drv-pad:40px;--drv-gap:20px}
+ #main-content #drv-intro .driver-nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #main-content #drv-intro .driver-nav .mini{padding:14px 12px}
+ #main-content #drv-intro .driver-nav .mini:nth-child(3){border-left:0}
+ #main-content #drv-intro .driver-nav .mini:nth-child(n+3){border-top:1px solid #d6e3f1}
+}
+@media(max-width:680px){
+ body[data-aral-brand-page="drivers"] #main-content{--drv-pad:32px;--drv-gap:16px}
+ #main-content #drv-intro .driver-nav .mini strong{letter-spacing:0;text-wrap:balance}
+}
+@media(max-width:359px){
+ #main-content #drv-intro .driver-nav{grid-template-columns:1fr}
+ #main-content #drv-intro .driver-nav .mini + .mini{border-left:0;border-top:1px solid #d6e3f1}
+}
+
+#main-content #drv-intro{padding-top:0!important}
+#drv-intro>.container{width:100%!important;max-width:none!important;padding:0}
+#drv-intro .driver-lead-layout{display:flex;flex-direction:column;gap:0;aspect-ratio:auto;min-height:0;background:#204f8d;align-items:center;overflow:visible}
+#drv-intro .driver-lead-layout:before,#drv-intro .driver-hero-card:before,#drv-intro .driver-hero-card:after{display:none!important}
+#drv-intro .driver-hero-card,#drv-intro .driver-hero-card img{position:static;order:-1;flex:none;display:block;width:100%;max-width:none;height:auto;max-height:none;min-height:0;aspect-ratio:auto;object-fit:contain;z-index:auto;padding:0;margin:0;border:0;border-radius:0;box-shadow:none;filter:none;transform:none}
+#drv-intro .driver-lead-copy,#main-content #drv-intro .driver-nav{width:min(1180px,calc(100% - 80px));max-width:none;margin-inline:auto}
+#drv-intro .driver-lead-copy{display:grid;grid-template-columns:1.2fr 1fr auto;gap:36px;align-items:center;flex:none;padding:36px 0;background:none}
+#drv-intro .driver-lead-copy h1{color:white;font:750 38px/1.18 Nunito,sans-serif;letter-spacing:-.012em;margin:0;text-wrap:balance}
+#drv-intro .driver-intro-text{color:white;font:400 16px/1.6 Nunito,sans-serif;max-width:none;margin:0}
+#drv-intro .button-row{margin:0}
+#drv-intro .button-row .ghost-btn{color:#0a3266!important;background:#fff!important;border:1px solid white!important;box-shadow:none}
+#drv-intro .button-row .ghost-btn:hover{background:#e6eef9!important}
+#drv-intro .button-row .ghost-btn:focus-visible{outline:2px solid white;outline-offset:4px}
+#main-content :is(.driver-step,.driver-term,.driver-doc,.driver-maintenance-list,.driver-photo-real,.driver-action){border-radius:0;box-shadow:none}
+#drv-steps .driver-step{border:0;border-top:3px solid #0055c3}
+#drv-steps .driver-step-num{color:#0055c3}
+#drv-labels .driver-term{border:1px solid #c4d7eb}
+#drv-labels .driver-term h3{color:#204f8d}
+#drv-documents .driver-doc{background:#eef4fb;border:0;border-left:3px solid #204f8d}
+#drv-catalog .driver-action{border:1px solid #c4d7eb}
+#drv-catalog .driver-action:is(:hover,:focus-visible){border-color:#0055c3}
+@media(max-width:1050px){
+ #drv-intro .driver-lead-copy{grid-template-columns:1fr auto;gap:14px 32px}
+ #drv-intro .driver-lead-copy h1{grid-column:1/-1;text-wrap:pretty}
+}
+@media(max-width:760px){
+ #drv-intro .driver-lead-copy,#main-content #drv-intro .driver-nav{width:calc(100% - 36px)}
+ #drv-intro .driver-lead-copy{grid-template-columns:1fr;gap:16px;padding:24px 0}
+ #drv-intro .driver-lead-copy h1{font-size:clamp(28px,8vw,38px)}
+}
+
+#main-content #drv-intro .driver-lead-layout{background:#e6eef9}
+#main-content #drv-intro h1,#main-content .section h2{color:#0a3266!important}
+#main-content #drv-intro .driver-intro-text{color:#334e68!important;line-height:1.65}
+#main-content #drv-intro .button-row a.ghost-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px!important;border:1px solid #0a3266!important;border-radius:2px!important;color:#fff!important;background:#0a3266!important;font:700 16px/1.5 Nunito,system-ui,sans-serif!important;letter-spacing:normal;box-shadow:none!important;white-space:nowrap}
+#main-content #drv-intro .button-row a.ghost-btn:hover{background:#123e78!important;border-color:#123e78!important}
+#main-content #drv-intro .button-row a.ghost-btn:focus-visible{outline:3px solid #0055c3;outline-offset:3px}
+#main-content #drv-steps .driver-step h3{color:#0055c3!important}
+#main-content #drv-labels .driver-term h3{color:#0a3266}
+#main-content #drv-labels .driver-term{border:1px solid #d6e3f1}
+#main-content #drv-catalog .driver-action,#main-content #drv-use .driver-maintenance-list,#main-content #drv-use .driver-photo-real{border:0}
+#main-content #drv-catalog .driver-action:is(:hover,:focus-visible){outline:2px solid #0055c3;outline-offset:2px}
+
+/* EXP‑05. Layout and color only, scoped to the Drivers draft. */
+body[data-aral-brand-page="drivers"] #main-content {
+  --drivers-blue: #0055c3;
+  --drivers-navy: #0a3266;
+  --drivers-light: #e6eef9;
+  --drivers-line: #c4d7eb;
+  --drivers-width: min(1180px, calc(100% - 80px));
+  --drv-pad: 56px;
+  background: #fff;
+}
+
+#main-content .section[id^="drv-"] > .container,
+#main-content #drv-intro .driver-lead-copy,
+#main-content #drv-intro .driver-nav {
+  width: var(--drivers-width);
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
+#main-content #drv-intro {
+  background: #fff;
+  padding-bottom: 0;
+}
+
+#main-content #drv-intro .driver-lead-layout {
+  box-shadow: inset 0 -1px var(--drivers-line);
+}
+
+#main-content #drv-intro .driver-lead-copy {
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  column-gap: clamp(28px, 5vw, 72px);
+  row-gap: 18px;
+  align-items: start;
+  padding-block: 42px;
+}
+
+#main-content #drv-intro .driver-lead-copy h1 {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  align-self: center;
+  font: 800 clamp(32px, 3.2vw, 46px)/1.2 Nunito, sans-serif;
+  text-wrap: balance;
+}
+
+#main-content #drv-intro .driver-intro-text {
+  font-size: 16px;
+}
+
+#main-content #drv-intro .driver-nav {
+  margin-top: 0;
+  border-top: 0;
+}
+
+#main-content #drv-intro .driver-nav .mini strong {
+  color: var(--drivers-blue);
+}
+
+#main-content .section:is(#drv-steps, #drv-use, #drv-buy) {
+  background: #fff;
+}
+
+#main-content .section:is(#drv-labels, #drv-documents) {
+  background: var(--drivers-light);
+  border-block: 1px solid var(--drivers-line);
+}
+
+#main-content #drv-steps .driver-steps {
+  display: block;
+  border-top: 2px solid var(--drivers-blue);
+}
+
+#main-content #drv-steps .driver-step {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, .75fr) minmax(0, 1.25fr);
+  gap: 22px;
+  align-items: start;
+  padding: 19px 0;
+  border: 0;
+  border-bottom: 1px solid var(--drivers-line);
+  background: transparent;
+}
+
+#main-content #drv-steps .driver-step-num {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+#main-content #drv-steps .driver-step h3 {
+  margin: 0;
+  min-height: 0;
+  font-size: 21px;
+}
+
+#main-content #drv-labels .driver-term {
+  background: #fff;
+  padding: 22px 24px;
+}
+
+#main-content #drv-labels .driver-term-key {
+  color: var(--drivers-blue);
+  margin-bottom: 6px;
+}
+
+#main-content #drv-use .driver-maintenance-grid {
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
+}
+
+#main-content #drv-use .driver-photo-real {
+  grid-column: 1;
+  grid-row: 1;
+  min-height: 0;
+  background: transparent;
+}
+
+#main-content #drv-use .driver-photo-real img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+#main-content #drv-use .driver-maintenance-list {
+  grid-column: 2;
+  grid-row: 1;
+  padding: 0;
+  background: transparent;
+}
+
+#main-content #drv-use .driver-maintenance-item {
+  display: block;
+  padding: 17px 0;
+  border-color: var(--drivers-line);
+}
+
+#main-content #drv-use .driver-maintenance-item:first-child {
+  padding-top: 0;
+}
+
+#main-content #drv-use .driver-maintenance-item:last-child {
+  padding-bottom: 0;
+}
+
+#main-content #drv-use .driver-maintenance-item h3 {
+  margin-bottom: 8px;
+}
+
+#main-content #drv-documents .driver-doc {
+  min-height: 0;
+  padding: 4px 20px;
+  background: transparent;
+  border-left: 2px solid var(--drivers-blue);
+}
+
+#main-content #drv-documents .driver-doc h3 {
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+#main-content #drv-buy > .container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) auto;
+  align-items: center;
+  gap: 24px;
+}
+
+#main-content #drv-buy :is(h2, p) {
+  margin: 0;
+}
+
+#main-content #drv-buy a {
+  justify-self: start;
+}
+
+#main-content .section#drv-catalog {
+  background: var(--drivers-blue);
+  color: #fff;
+}
+
+#main-content #drv-catalog .container > h2 {
+  color: #fff !important;
+}
+
+#main-content #drv-catalog .driver-action-grid {
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  gap: 30px;
+}
+
+#main-content #drv-catalog .driver-action {
+  min-height: 0;
+  padding: 22px 0 0;
+  background: transparent;
+  color: #fff;
+  border-top: 1px solid rgba(255, 255, 255, .46);
+  transform: none;
+}
+
+#main-content #drv-catalog .driver-action :is(h3, p) {
+  color: #fff;
+}
+
+#main-content #drv-catalog .driver-action h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+#main-content #drv-catalog .driver-action p {
+  margin-bottom: 20px;
+}
+
+#main-content #drv-catalog .driver-action::after {
+  content: none;
+}
+
+#main-content #drv-catalog .driver-action .ghost-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 18px;
+  min-height: 46px;
+  border: 1px solid #fff;
+  border-radius: 0;
+  background: transparent !important;
+  color: #fff !important;
+  box-shadow: none;
+  font: 750 16px/1.4 Nunito, sans-serif;
+}
+
+#main-content #drv-catalog .driver-action:first-child .ghost-btn {
+  background: #fff !important;
+  color: var(--drivers-navy) !important;
+}
+
+#main-content #drv-catalog .driver-action:hover .ghost-btn {
+  background: var(--drivers-light) !important;
+  color: var(--drivers-navy) !important;
+}
+
+#main-content #drv-catalog .driver-action:hover {
+  outline: none;
+}
+
+#main-content #drv-catalog .driver-action:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 5px;
+}
+
+@media (max-width: 1000px) {
+  body[data-aral-brand-page="drivers"] #main-content {
+    --drivers-width: calc(100% - 48px);
+    --drv-pad: 42px;
+  }
+
+  #main-content #drv-buy > .container {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 12px 24px;
+  }
+
+  #main-content #drv-buy p {
+    grid-column: 2;
+  }
+
+  #main-content #drv-buy a {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 760px) {
+  body[data-aral-brand-page="drivers"] #main-content {
+    --drivers-width: calc(100% - 36px);
+    --drv-pad: 34px;
+  }
+
+  #main-content #drv-intro .driver-lead-copy {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+    padding-block: 28px;
+  }
+
+  #main-content #drv-intro .driver-lead-copy h1 {
+    grid-row: auto;
+    font-size: clamp(28px, 8vw, 34px);
+    text-wrap: initial;
+  }
+
+  #main-content #drv-steps .driver-step {
+    grid-template-columns: 2.35rem minmax(0, 1fr);
+    gap: 8px 10px;
+    padding-block: 16px;
+  }
+
+  #main-content #drv-steps .driver-step-num {
+    font-size: 24px;
+  }
+
+  #main-content #drv-steps .driver-step p {
+    grid-column: 2;
+  }
+
+  #main-content #drv-labels .driver-terms {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  #main-content #drv-use .driver-maintenance-grid,
+  #main-content #drv-catalog .driver-action-grid,
+  #main-content #drv-documents .driver-doc-grid,
+  #main-content #drv-buy > .container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  #main-content #drv-use .driver-maintenance-list,
+  #main-content #drv-buy :is(p, a) {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  #main-content #drv-catalog .driver-action {
+    padding-top: 17px;
+  }
+}
+
+/* EXP‑06. The intro band, sources and catalog panel. */
+#main-content #drv-intro .driver-lead-copy {
+  width: min(1322px, calc(100% - 68px));
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  grid-template-areas: "title description" "action description";
+  gap: 16px 24px;
+  align-items: start;
+  padding-block: 32px;
+}
+
+#main-content #drv-intro .driver-lead-copy h1 {
+  grid-area: title;
+  align-self: start;
+  font: 750 38px/1.18 Nunito, system-ui, sans-serif;
+  letter-spacing: -.025em;
+  text-align: left;
+  text-wrap: wrap;
+}
+
+#main-content #drv-intro .driver-lead-copy .driver-intro-text {
+  grid-area: description;
+  align-self: center;
+  padding-left: 24px;
+  border-left: 1px solid #d6e3f1;
+  color: #0a3266 !important;
+  text-align: left;
+}
+
+#main-content #drv-intro .driver-lead-copy .button-row {
+  grid-area: action;
+}
+
+#main-content .drv-source {
+  margin: 14px 0 0;
+  color: #334e68;
+  font: 400 14px/1.6 Nunito, system-ui, sans-serif;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+#main-content .drv-source a {
+  color: #0055c3;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#main-content .section[id="drv-catalog"]#drv-catalog {
+  padding: 0 0 64px;
+  background: #fff;
+  color: #334e68;
+}
+
+#main-content #drv-catalog > .container {
+  width: min(1322px, calc(100% - 68px));
+}
+
+#main-content #drv-catalog .drv-catalog-panel {
+  padding: 32px;
+  background: #e6eef9;
+}
+
+#main-content #drv-catalog .drv-catalog-title {
+  margin: 0 0 32px;
+  color: #0a3266 !important;
+  font: 750 28px/1.25 Nunito, system-ui, sans-serif;
+  letter-spacing: -.02em;
+  text-align: center;
+}
+
+#main-content #drv-catalog .drv-catalog-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 32px;
+  text-align: left;
+}
+
+#main-content #drv-catalog .drv-catalog-columns h3 {
+  margin: 0 0 12px;
+  color: #0a3266;
+  font: 650 21px/1.3 Nunito, system-ui, sans-serif;
+  letter-spacing: -.015em;
+}
+
+#main-content #drv-catalog .drv-catalog-columns p {
+  margin: 0;
+  color: #334e68;
+  font: 400 16px/1.65 Nunito, system-ui, sans-serif;
+  text-align: left;
+}
+
+#main-content #drv-catalog .drv-catalog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+#main-content #drv-catalog .drv-catalog-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 12px 24px;
+  border: 1px solid #0a3266;
+  border-radius: 2px;
+  background: #0a3266;
+  color: #fff;
+  font: 700 16px/1.5 Nunito, system-ui, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color .16s ease, color .16s ease;
+}
+
+#main-content #drv-catalog .drv-catalog-button--secondary {
+  border-color: #0055c3;
+  background: #fff;
+  color: #0055c3;
+}
+
+#main-content #drv-catalog .drv-catalog-button:hover {
+  background: #123e78;
+  color: #fff;
+  border-color: #123e78;
+}
+
+#main-content :is(.drv-source a, .drv-catalog-button):focus-visible {
+  outline: 2px solid #0055c3;
+  outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+  #main-content #drv-intro .driver-lead-copy,
+  #main-content #drv-catalog > .container {
+    width: calc(100% - 36px);
+  }
+
+  #main-content #drv-intro .driver-lead-copy {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "description" "action";
+    gap: 16px;
+    padding-block: 24px 32px;
+  }
+
+  #main-content #drv-intro .driver-lead-copy h1 {
+    font-size: 32px;
+  }
+
+  #main-content #drv-intro .driver-lead-copy .driver-intro-text {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  #main-content .section[id="drv-catalog"]#drv-catalog {
+    padding-bottom: 48px;
+  }
+
+  #main-content #drv-catalog .drv-catalog-panel {
+    padding: 24px;
+  }
+
+  #main-content #drv-catalog .drv-catalog-title {
+    margin-bottom: 24px;
+  }
+
+  #main-content #drv-catalog .drv-catalog-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  #main-content #drv-catalog .drv-catalog-actions {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #main-content #drv-catalog .drv-catalog-button {
+    transition: none;
+  }
+}
+
+/* EXP‑07. Full-width navigation and catalog band. */
+#main-content #drv-intro .driver-nav {
+  width: 100%;
+  box-sizing: border-box;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  padding: 16px 20px;
+}
+
+#main-content #drv-intro .driver-nav > .mini[href] {
+  padding: 16px 20px;
+  border: 1px solid #d6e3f1;
+  background: #fff;
+}
+
+#main-content #drv-intro .driver-nav > .mini[href]:is(:hover, :focus-visible) {
+  border-color: #8dbce0;
+  background: #eef4fb;
+}
+
+#main-content #drv-intro .driver-nav .mini strong {
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+#main-content #drv-steps .driver-step-num,
+#main-content #drv-steps .driver-step h3 {
+  color: #0a3266 !important;
+}
+
+#main-content .section[id="drv-catalog"]#drv-catalog {
+  padding-block: 48px;
+  border-top: 1px solid #d6e3f1;
+  background: #e6eef9;
+}
+
+#main-content #drv-catalog .drv-catalog-panel {
+  padding: 0;
+  background: transparent;
+}
+
+@media (max-width: 760px) {
+  #main-content #drv-intro .driver-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 14px 18px;
+  }
+
+  #main-content #drv-intro .driver-nav > .mini[href] {
+    padding: 12px;
+  }
+
+  #main-content .section[id="drv-catalog"]#drv-catalog {
+    padding-block: 32px;
+  }
+}
+
+@media (max-width: 359px) {
+  #main-content #drv-intro .driver-nav {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* EXP‑08. Match the purchase action and soften the documentation rules. */
+#main-content #drv-buy a.ghost-btn {
+  background: #0a3266;
+  color: #fff;
+}
+
+#main-content #drv-buy a.ghost-btn:hover {
+  background: #123e78;
+}
+
+#main-content #drv-documents .driver-doc {
+  border-left-color: #204f8d;
+}
+
+#main-content .section[id="drv-catalog"]#drv-catalog {
+  padding-bottom: 62.4px;
+}
+
+@media (max-width: 760px) {
+  #main-content .section[id="drv-catalog"]#drv-catalog {
+    padding-bottom: 41.6px;
+  }
+}
