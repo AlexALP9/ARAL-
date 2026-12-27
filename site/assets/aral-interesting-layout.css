@@ -202,3 +202,10 @@ main.interesting .int-cta h2 {
     padding-inline-start: 0;
   }
 }
+
+/* EXP-02 A: limit overrides to expanded article copy. */
+.interesting .int-read .story-copy p,
+.interesting .int-read .story-copy li {
+  font-size: 16px;
+  line-height: 1.65;
+}

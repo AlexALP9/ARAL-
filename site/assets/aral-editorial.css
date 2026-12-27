@@ -1,0 +1,69 @@
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial{
+ --preview-bleed:clamp(0px,calc((100vw - 1322px - 17px)/2 - 34px),140px);
+ padding-block:44px!important;
+}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial>.container{
+ width:min(1322px,calc(100% - 68px))!important;max-width:none!important;
+}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial :is(.two-col,.aral-r12-quality-layout){
+ display:grid;grid-template-columns:minmax(0,61.8fr) minmax(0,38.2fr)!important;align-items:center!important;gap:48px!important;
+}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-media-right .two-col{
+ grid-template-columns:minmax(0,38.2fr) minmax(0,61.8fr)!important;
+}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-media-left .production-visual{grid-column:1;grid-row:1}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-media-left .two-col>div{grid-column:2;grid-row:1}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-media-right .specialist-image{grid-column:2;grid-row:1}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-media-right .specialist-copy{grid-column:1;grid-row:1}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial :is(.visual-card,.aral-r12-quality-photo){width:calc(100% + var(--preview-bleed))!important;max-width:none!important}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-media-left :is(.visual-card,.aral-r12-quality-photo){margin-inline-start:calc(-1 * var(--preview-bleed))!important}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-media-right .visual-card{margin-inline-end:calc(-1 * var(--preview-bleed))!important}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial :is(.visual-card,.aral-r12-quality-photo) img{aspect-ratio:auto!important;height:auto!important;object-fit:contain!important}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial .quality-text{padding-top:0!important}
+@media(max-width:1080px){
+ body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial{--preview-bleed:0px;padding-block:36px!important}
+ body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial>.container{width:calc(100% - 48px)!important}
+ body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial :is(.two-col,.aral-r12-quality-layout){gap:24px!important}
+}
+@media(max-width:700px){
+ body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial{padding-block:32px!important}
+ body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial>.container{width:calc(100% - 32px)!important}
+ body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial :is(.two-col,.aral-r12-quality-layout){grid-template-columns:1fr!important;gap:20px!important}
+ body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial :is(.two-col>*,.aral-r12-quality-layout>*){grid-column:auto!important;grid-row:auto!important}
+
+
+}
+
+/* Specialists only: keep the photograph inside its column. */
+#view-company main .preview-editorial .specialists-grid{--preview-bleed:0px}
+@media(min-width:1081px){
+ body[data-aral-brand-page="company"] #view-company main .preview-editorial .two-col.specialists-grid{
+  grid-template-columns:minmax(0,572fr) minmax(0,702fr)!important;
+ }
+}
+body[data-aral-brand-page][data-aral-brand-page="company"] #view-company main .preview-editorial .specialist-image img{
+ aspect-ratio:4/3!important;
+ object-fit:cover!important;
+ object-position:center!important;
+ height:auto!important;
+}
+@media(min-width:1081px){
+ :root{--exp-bleed:clamp(0px,calc(50vw - 704px),140px)}
+ body[data-aral-home-layout][data-aral-home-polish][data-feedback-preview] #home-page :is(#about,#technology){
+ padding:44px max(34px,calc((100% - 1322px)/2))!important;overflow:visible!important}
+ body[data-aral-home-layout][data-aral-home-polish] #home-page #about .brand-grid{overflow:visible!important;
+ grid-template-columns:minmax(0,61.8fr) minmax(0,38.2fr)!important;gap:48px!important}
+ #home-page #about .brand-copy{grid-area:1/2}
+ body[data-aral-home-layout][data-aral-home-polish] #home-page #about .brand-grid img,
+ #main-content #drv-use .driver-maintenance-grid .driver-photo-real{
+ grid-area:1/1;width:calc(100% + var(--exp-bleed))!important;max-width:none!important;margin-left:calc(-1 * var(--exp-bleed))!important}
+ body[data-aral-home-layout][data-aral-home-polish] #home-page #about .brand-grid img{height:420px!important;object-fit:cover}
+ #home-page #technology .tech-story__photo,#view-partners #part-top .part-hero-layout .part-hero-image{
+ width:calc(100% + var(--exp-bleed))!important;max-width:none!important;margin-right:calc(-1 * var(--exp-bleed))!important}
+ #main-content #drv-use>.container,body[data-aral-brand-page] #view-partners #main-content :is(#part-top,#part-benefits,#part-audience,#part-request)>.container{
+ width:min(1322px,calc(100% - 68px))!important;max-width:none!important}
+ #main-content #drv-use .driver-maintenance-grid{
+ grid-template-columns:minmax(0,61.8fr) minmax(0,38.2fr);align-items:center;gap:48px}
+ #view-partners #main-content #part-top .part-hero-layout.aral-r12-intro{
+ grid-template-columns:minmax(0,38.2fr) minmax(0,61.8fr)!important;gap:48px!important;align-items:center}
+}

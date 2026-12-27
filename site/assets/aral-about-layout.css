@@ -1,6 +1,6 @@
 /* ARAL About EXP-02 C — approved company content only; original HERO, 11B, footer and Interesting are protected. */
 body[data-aral-brand-page="company"][data-aral-brand-page] #view-company main{--blue:#0055c3;--navy:#0a3266;--line:#d6e3f1;--ink:#334e68;--muted:#334e68;--ice:#eef4fb}
-body[data-aral-brand-page="company"][data-aral-brand-page] #view-company main .container{width:min(calc(100% - 80px),1180px)}
+body[data-aral-brand-page="company"][data-aral-brand-page] #view-company main .container{width:min(calc(100% - 80px),var(--aral-frame,1180px))}
 body[data-aral-brand-page="company"][data-aral-brand-page] #view-company main h1{font-size:38px!important;line-height:1.2!important;font-weight:750!important;letter-spacing:-.012em!important}
 body[data-aral-brand-page="company"][data-aral-brand-page] #view-company main h2{font-size:28px!important;font-weight:750!important;line-height:1.25!important;letter-spacing:-.012em!important;margin-bottom:20px;color:#0a3266}
 body[data-aral-brand-page="company"][data-aral-brand-page] #view-company main :is(h3,h4){font-size:21px!important;font-weight:650!important;line-height:1.35!important;letter-spacing:0!important;color:#0a3266}

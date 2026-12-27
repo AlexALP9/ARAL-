@@ -37,7 +37,7 @@ body[data-aral-brand-page="drivers"] #main-content {
 #drv-intro .driver-lead-layout{display:flex;flex-direction:column;gap:0;aspect-ratio:auto;min-height:0;background:#204f8d;align-items:center;overflow:visible}
 #drv-intro .driver-lead-layout:before,#drv-intro .driver-hero-card:before,#drv-intro .driver-hero-card:after{display:none!important}
 #drv-intro .driver-hero-card,#drv-intro .driver-hero-card img{position:static;order:-1;flex:none;display:block;width:100%;max-width:none;height:auto;max-height:none;min-height:0;aspect-ratio:auto;object-fit:contain;z-index:auto;padding:0;margin:0;border:0;border-radius:0;box-shadow:none;filter:none;transform:none}
-#drv-intro .driver-lead-copy,#main-content #drv-intro .driver-nav{width:min(1180px,calc(100% - 80px));max-width:none;margin-inline:auto}
+#drv-intro .driver-lead-copy,#main-content #drv-intro .driver-nav{width:min(var(--aral-frame,1180px),calc(100% - 80px));max-width:none;margin-inline:auto}
 #drv-intro .driver-lead-copy{display:grid;grid-template-columns:1.2fr 1fr auto;gap:36px;align-items:center;flex:none;padding:36px 0;background:none}
 #drv-intro .driver-lead-copy h1{color:white;font:750 38px/1.18 Nunito,sans-serif;letter-spacing:-.012em;margin:0;text-wrap:balance}
 #drv-intro .driver-intro-text{color:white;font:400 16px/1.6 Nunito,sans-serif;max-width:none;margin:0}
@@ -81,7 +81,7 @@ body[data-aral-brand-page="drivers"] #main-content {
   --drivers-navy: #0a3266;
   --drivers-light: #e6eef9;
   --drivers-line: #c4d7eb;
-  --drivers-width: min(1180px, calc(100% - 80px));
+  --drivers-width: min(var(--aral-frame,1180px), calc(100% - 80px));
   --drv-pad: 56px;
   background: #fff;
 }
@@ -403,7 +403,7 @@ body[data-aral-brand-page="drivers"] #main-content {
 
 /* EXP‑06. The intro band, sources and catalog panel. */
 #main-content #drv-intro .driver-lead-copy {
-  width: min(1322px, calc(100% - 68px));
+  width: min(var(--aral-frame,1322px), calc(100% - 68px));
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   grid-template-areas: "title description" "action description";
   gap: 16px 24px;
@@ -454,7 +454,7 @@ body[data-aral-brand-page="drivers"] #main-content {
 }
 
 #main-content #drv-catalog > .container {
-  width: min(1322px, calc(100% - 68px));
+  width: min(var(--aral-frame,1322px), calc(100% - 68px));
 }
 
 #main-content #drv-catalog .drv-catalog-panel {

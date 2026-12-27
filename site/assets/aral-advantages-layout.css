@@ -8,7 +8,7 @@
   --adv-wash: #eef4fb;
 }
 #view-advantages main, #view-advantages .adv-race-hero { font-family: Nunito, system-ui, sans-serif; }
-#view-advantages main .container { width: min(1322px, calc(100% - 68px)); }
+#view-advantages main .container { width: min(var(--aral-frame,1322px), calc(100% - 68px)); }
 #view-advantages[data-route="advantages"] .adv-race-hero { background: var(--adv-wash); }
 #view-advantages[data-route="advantages"] .adv-race-media::after { content: none; }
 #view-advantages[data-route="advantages"] .adv-race-inner { padding-block: clamp(30px, 4vw, 52px); }
@@ -76,7 +76,7 @@
 }
 /* Match the header/content grid without altering the shared 11B header. */
 #view-advantages[data-route="advantages"] :is(main,.adv-race-hero) .container {
-  width:min(1322px,calc(100% - 68px));
+  width:min(var(--aral-frame,1322px),calc(100% - 68px));
 }
 #view-advantages[data-route="advantages"] :is(main,.adv-race-hero) {font-family:Nunito,system-ui,sans-serif;}
 #view-advantages[data-route="advantages"] .adv-race-hero {background:var(--exp-sky); border-bottom:1px solid var(--exp-line);}
@@ -216,7 +216,7 @@ body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"
 body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .section.gray > .container {width:100%;max-width:none;}
 body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic,
 body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic:first-child,
-body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic:last-child {padding:56px max(34px,calc((100% - 1322px)/2));border:0;border-block-start:1px solid #d6e3f1;box-sizing:border-box;}
+body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic:last-child {padding:56px max(34px,calc((100% - var(--aral-frame,1322px))/2));border:0;border-block-start:1px solid #d6e3f1;box-sizing:border-box;}
 body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic:nth-child(odd) {background:#eef4fb;}
 body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-topic:nth-child(even) {background:#fff;}
 body[data-aral-brand-page="advantages"] #view-advantages[data-route="advantages"] main .adv-choice {padding-top:48px;}

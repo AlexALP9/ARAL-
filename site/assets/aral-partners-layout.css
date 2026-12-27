@@ -33,7 +33,7 @@
   --aral-space-6: 48px;
   --aral-space-7: 56px;
   --aral-space-8: 64px;
-  --aral-content-max: 1320px;
+  --aral-content-max: var(--aral-frame,1320px);
   --aral-gutter: 34px;
   --aral-section-space: 64px;
   --aral-column-gap: 48px;
@@ -51,7 +51,7 @@
 }
 
 body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top){padding:56px 0!important;border-top:1px solid #d6e3f1!important;border-bottom:0!important;background:#fff!important;background-image:none!important}
-body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) .container{width:min(calc(100% - 80px),1180px)!important}
+body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) .container{width:min(calc(100% - 80px),var(--aral-frame,1180px))!important}
 body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) h2{font-size:28px!important;line-height:1.25!important;font-weight:750!important;letter-spacing:-.012em!important;color:#0a3266!important}
 body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) h3{font-size:21px!important;line-height:1.35!important;font-weight:650!important;letter-spacing:0!important;color:#0a3266!important;margin:0 0 12px!important}
 body[data-aral-brand-page="partners"]:where([data-partners-variant]:not([data-partners-variant="0"])) #view-partners main .section:not(#part-top) p{font-size:16px!important;line-height:1.65!important;font-weight:400!important;color:#334e68!important;letter-spacing:0!important}
@@ -104,7 +104,7 @@ body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners 
   background:var(--aral-white)!important;
   border-top:0!important;
 }
-#view-partners #part-top .container {width:min(calc(100% - 80px),1180px)!important;}
+#view-partners #part-top .container {width:min(calc(100% - 80px),var(--aral-frame,1180px))!important;}
 #view-partners #part-top .part-hero-copy {max-width:900px;}
 #view-partners #part-top .part-hero-copy h1 {
   max-width:820px;margin:0 0 18px!important;
@@ -171,7 +171,7 @@ body[data-aral-brand-page="partners"][data-partners-variant="b"] #view-partners 
 #view-partners #part-contacts {
   padding:64px 0!important;background:#204F8D!important;border-top:0!important;
 }
-#view-partners #part-contacts .container {width:min(calc(100% - 80px),1180px)!important;}
+#view-partners #part-contacts .container {width:min(calc(100% - 80px),var(--aral-frame,1180px))!important;}
 #view-partners #part-contacts .aral-r12-coop-panel {
   display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,1fr)!important;
   align-items:stretch!important;gap:28px!important;padding:0!important;

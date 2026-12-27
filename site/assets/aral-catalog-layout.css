@@ -38,7 +38,7 @@ body[data-aral-brand-page="products"] .direction .direction-card a:is([data-magn
 body[data-aral-brand-page="products"] #main:has(> #assortment) {
   --aral-white:#FFFFFF; --aral-ice:#E6EEF9; --aral-navy:#0A3266; --aral-blue:#0055C3;
   --aral-text:#334E68; --aral-line:#D6E3F1; --aral-font:Nunito,system-ui,sans-serif;
-  --aral-gutter:34px; --aral-content-max:1320px; --aral-section-space:64px; --aral-column-gap:48px;
+  --aral-gutter:34px; --aral-content-max:var(--aral-frame,1320px); --aral-section-space:64px; --aral-column-gap:48px;
   --aral-radius-block:0px; --aral-radius-button:2px;
   --aral-rule:1px solid var(--aral-line); --aral-action-height:48px;
   --aral-motion-duration:160ms;
@@ -238,4 +238,7 @@ body[data-aral-brand-page="products"] #main:has(> #assortment) .direction-card {
 #main > #assortment .pc-title .product-link:focus-visible {outline:2px solid #0055C3;outline-offset:3px;}
 #main > #assortment .sae-heading {gap:8px;}
 #main > #assortment .sae-heading label {flex-basis:100%;}
-#main > #assortment .sae-heading a {font:650 14px/1.5 var(--aral-font);color:var(--aral-blue);text-underline-offset:2px;}
+
+
+#howto .sae-categories {display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px}
+#howto .sae-categories a {font:650 16px/1.8 var(--aral-font);color:var(--aral-blue);text-decoration:underline;text-underline-offset:4px}

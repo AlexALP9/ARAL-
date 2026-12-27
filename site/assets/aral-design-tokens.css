@@ -34,7 +34,7 @@
   --aral-space-6: 48px;
   --aral-space-7: 56px;
   --aral-space-8: 64px;
-  --aral-content-max: 1320px;
+  --aral-content-max: var(--aral-frame,1320px);
   --aral-gutter: 34px;
   --aral-section-space: 64px;
   --aral-column-gap: 48px;

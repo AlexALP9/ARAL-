@@ -211,4 +211,4 @@
 /* Native links keep the original card typography and separate compare action. */
 .pc-body h3 .product-link { color:inherit; font:inherit; letter-spacing:inherit }
 .sae-heading { display:flex; flex-wrap:wrap; align-items:baseline; gap:0 8px }
-.sae-heading a { font-size:12px; font-weight:750; color:var(--blue); text-decoration:underline }
+
