@@ -7,7 +7,8 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const {pages, escape, canonical} = require('../site/assets/aral-catalog.js');
 const root = path.resolve(__dirname, '../site');
-const shell = fs.readFileSync(path.join(root,'pages/products-employer-feedback-r12-preview.html'),'utf8').replace(/\r\n/g,'\n')
+const templates = path.resolve(__dirname, '../templates/r12');
+const shell = fs.readFileSync(path.join(templates,'pages/products-employer-feedback-r12-preview.html'),'utf8').replace(/\r\n/g,'\n')
  .replace('<meta name="robots" content="noindex" data-legacy>','')
  .replace(/<noscript data-legacy>.*?<\/noscript>/,'');
 const {contentPages,directLinks} = require('./site-pages.cjs');
@@ -18,7 +19,7 @@ const head = /<title>[^<]*<\/title><meta name="description" content="[^"]*">/g;
 const main = '<main id="main"></main>';
 assert.equal(shell.match(head)?.length, 1);
 assert.equal(shell.split(main).length, 2);
-const content = contentPages(root);
+const content = contentPages(templates);
 const header = content[0].template.match(/<header id="aral-header-11b"[^>]*>[\s\S]*?<\/header>/)[0];
 const routes = [...pages(), ...content];
 assert.equal(new Set(routes.map(r=>r.path)).size,32);

@@ -2,7 +2,7 @@
 """ARAL read-only preview preflight. Requires Python 3.12+, beautifulsoup4, lxml and Playwright/Chromium.
 No network, Git writes, mail, or source changes. The standalone adapter is scoped to
 'advantages' only. Other pages are tested as resource-connected snapshots, not
-standalone exports. Supply a freshly verified GitHub HEAD and site tree. The draft is a separate input.
+standalone exports. Supply a verified HEAD and site tree. Integration uses templates/r12 with original virtual URLs. The draft is a separate input.
 Only the six currently approved Advantages photo slots are supported.
 """
 import argparse, base64, hashlib, io, json, mimetypes, os, re, shutil, subprocess, sys, zipfile
@@ -50,11 +50,12 @@ def safe_key(k):
         raise ValueError('Unsafe source path: '+k)
     return k
 
-def read_zip(src):
+def read_zip(src, folder='site'):
+    marker=folder+'/'
     with zipfile.ZipFile(src) as z:
-        roots={n.split('site/',1)[0] for n in z.namelist() if not n.endswith('/') and (n.startswith('site/') or '/site/' in n)}
-        if len(roots)!=1: raise ValueError('Ambiguous/missing site root')
-        prefix=roots.pop()+'site/'; data={}; total=0; folded=set()
+        roots={n.split(marker,1)[0] for n in z.namelist() if not n.endswith('/') and (n.startswith(marker) or '/'+marker in n)}
+        if len(roots)!=1: raise ValueError('Ambiguous/missing archive root')
+        prefix=roots.pop()+marker; data={}; total=0; folded=set()
         for info in z.infolist():
             n=info.filename
             if n.startswith(prefix) and not info.is_dir():
@@ -67,15 +68,15 @@ def read_zip(src):
 def git_read(repo,*args):
     return subprocess.run(['git','-C',str(repo),*args],check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=60,env={**os.environ,'GIT_OPTIONAL_LOCKS':'0'}).stdout
 
-def load_site(src,git_repo=False,head=None,expected_tree=None):
+def load_site(src,git_repo=False,head=None,expected_tree=None,folder='site'):
     src=Path(src)
     if git_repo:
         actual=git_read(src,'rev-parse','HEAD').decode().strip()
         branch=git_read(src,'branch','--show-current').decode().strip()
         if actual!=head or branch!='aral-approved': raise ValueError('Local Git HEAD/branch differs from verified remote')
-        if git_read(src,'rev-parse',head+':site').decode().strip()!=expected_tree: raise ValueError('Local site tree differs from verified remote')
+        if git_read(src,'rev-parse',head+':'+folder).decode().strip()!=expected_tree: raise ValueError('Local source tree differs from verified remote')
         # Read committed bytes (not Windows CRLF working-tree bytes); no temporary archive upload.
-        return read_zip(io.BytesIO(git_read(src,'archive','--format=zip',head,'site')))
+        return read_zip(io.BytesIO(git_read(src,'archive','--format=zip',head,folder)), folder)
     if src.is_dir():
         if src.is_symlink() or getattr(src,'is_junction',lambda:False)(): raise ValueError('Symlink/junction source unsupported')
         data={};folded=set();total=0
@@ -86,7 +87,23 @@ def load_site(src,git_repo=False,head=None,expected_tree=None):
                 if k.casefold() in folded or size>MAX_FILE or total>MAX_SITE: raise ValueError('Duplicate or oversized source')
                 folded.add(k.casefold());data[k]=x.read_bytes()
         return data
-    return read_zip(src)
+    return read_zip(src,folder)
+
+def load_templates(source, git_repo, head, expected):
+    # Keep the physical path separate from the virtual URL used by relative links.
+    src=Path(source)
+    if git_repo:
+        expected=expected or git_read(src,'rev-parse',head+':templates/r12').decode().strip()
+    elif src.is_dir():
+        if src.name!='site': raise ValueError('Pass site/ alongside templates/r12/')
+        src=src.parent/'templates'/'r12'
+        if src.parent.is_symlink() or not src.is_dir(): raise ValueError('Missing or linked templates/r12')
+    if not expected: raise ValueError('--templates-tree required for ZIP/directory integration')
+    check_hex(expected)
+    templates=load_site(src,git_repo,head,expected,'templates/r12')
+    verify(templates,expected)
+    if set(templates)!=set(PAGES[:-1]): raise ValueError('Expected seven R12 templates')
+    return templates
 
 def verify(files, expected, original_blob=None, cache_blob=None):
     check_hex(expected)
@@ -211,6 +228,8 @@ def browser_checks(browser, files, html, path, standalone=False, file_url=None):
             if file_url and r.request.url==file_url and r.request.is_navigation_request(): return r.continue_()
             if standalone or u.netloc!='aral-preview.invalid' or r.request.method!='GET' or k.endswith('.php'):
                 log['blocked'].append(u.netloc+u.path);return r.abort()
+            if not standalone and path==HOME and k==HOME and r.request.is_navigation_request():
+                return r.fulfill(status=200,body=text,content_type='text/html; charset=utf-8')
             if k not in files:log['missing'].append(k);return r.fulfill(status=404,body='missing')
             log['loaded'].append(k);return r.fulfill(status=200,body=files[k],content_type=mime(k),headers={'Access-Control-Allow-Origin':'*'})
         ctx.route('**/*',route)
@@ -222,10 +241,15 @@ def browser_checks(browser, files, html, path, standalone=False, file_url=None):
         try:
             text=html if isinstance(html,str) else html.decode('utf-8-sig')
             if not standalone:
+                # Like site-pages.cjs, omit redirect-only blocks in memory, never in source.
+                if path in PAGES[:-1]:
+                    text=re.sub(r"<!--legacy-->.*?<!--/legacy-->", "", text)
                 # set_content is used because network navigation is unavailable in this environment.
                 text=text.replace('<head>','<head><base href="'+ORIGIN+path+'">',1)
                 if '<base ' not in text: raise ValueError('Cannot insert base')
             if file_url: page.goto(file_url,wait_until='load',timeout=20000)
+            # HERO resolves media against location.href, not the document base.
+            elif not standalone and path==HOME: page.goto(ORIGIN+HOME,wait_until='load',timeout=20000)
             else: page.set_content(text,wait_until='load',timeout=20000)
             page.wait_for_timeout(400)
             page.evaluate('''async () => { for(const i of document.images){i.loading="eager"} const cap=Math.min(document.documentElement.scrollHeight,30000); for(let y=0;y<cap;y+=Math.max(innerHeight-100,200)){window.scrollTo(0,y)}window.scrollTo(0,0);await Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,1500))]);await Promise.race([Promise.allSettled([...document.images].map(i=>i.decode())),new Promise(r=>setTimeout(r,2000))]);}''')
@@ -314,7 +338,7 @@ def integration_reasons(rows,path):
 def integration_status(rows,path):return aggregate([r['status'] for r in integration_reasons(rows,path)])
 
 def main(argv=None):
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('source');p.add_argument('--git-repo',action='store_true',help='Read committed site from existing local aral-approved Git repo');p.add_argument('--head',required=True,help='Full HEAD freshly verified through GitHub');p.add_argument('--tree',required=True,help='Full site tree SHA from same HEAD');p.add_argument('--equivalent-ref',action='append',default=[],help='Other full commit SHA independently verified to have identical site tree');p.add_argument('--adv-original-blob');p.add_argument('--cached-adv-blob',help='Exact known excluded archive page blob; both hashes required');p.add_argument('--draft',required=True);p.add_argument('--draft-sha256',required=True);p.add_argument('--report',required=True);p.add_argument('--output');p.add_argument('--chromium',default=shutil.which('chromium'));scope=p.add_mutually_exclusive_group();scope.add_argument('--all-pages',action='store_true');scope.add_argument('--integration-page',action='append',choices=PAGES,default=[],help='Check selected approved page(s); repeat for smaller batches');p.add_argument('--file-test',action='store_true',help='Attempt direct file:// browser test, in addition to in-memory test');a=p.parse_args(argv)
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('source');p.add_argument('--templates-tree',help='Git tree SHA of templates/r12 for ZIP or directory integration');p.add_argument('--git-repo',action='store_true',help='Read committed site from existing local aral-approved Git repo');p.add_argument('--head',required=True,help='Full HEAD freshly verified through GitHub');p.add_argument('--tree',required=True,help='Full site tree SHA from same HEAD');p.add_argument('--equivalent-ref',action='append',default=[],help='Other full commit SHA independently verified to have identical site tree');p.add_argument('--adv-original-blob');p.add_argument('--cached-adv-blob',help='Exact known excluded archive page blob; both hashes required');p.add_argument('--draft',required=True);p.add_argument('--draft-sha256',required=True);p.add_argument('--report',required=True);p.add_argument('--output');p.add_argument('--chromium',default=shutil.which('chromium'));scope=p.add_mutually_exclusive_group();scope.add_argument('--all-pages',action='store_true');scope.add_argument('--integration-page',action='append',choices=PAGES,default=[],help='Check selected approved page(s); repeat for smaller batches');p.add_argument('--file-test',action='store_true',help='Attempt direct file:// browser test, in addition to in-memory test');a=p.parse_args(argv)
     check_hex(a.head);check_hex(a.tree);check_hex(a.draft_sha256,HEX64);refs={a.head,*a.equivalent_ref}
     for ref in refs:check_hex(ref)
     if bool(a.adv_original_blob)!=bool(a.cached_adv_blob):raise ValueError('Both cache exclusion hashes required')
@@ -326,6 +350,10 @@ def main(argv=None):
     try:
         files=load_site(a.source,a.git_repo,a.head,a.tree);verified=verify(files,a.tree,a.adv_original_blob,a.cached_adv_blob);report['verified']=verified;report['site_files']=len(files)
         if verified['excluded']:del files[ADV] # never use excluded experimental file as baseline
+        templates={}
+        if any(path != PAGES[-1] for path in integration_scope):
+            templates=load_templates(a.source,a.git_repo,a.head,a.templates_tree)
+            report['templates_tree']=tree_hash(templates)
         draft=Path(a.draft).read_bytes()
         if sha256(draft)!=a.draft_sha256:raise ValueError('Draft differs from explicitly selected SHA256')
         report['draft_sha256']=a.draft_sha256
@@ -342,8 +370,9 @@ def main(argv=None):
                         fp=Path(tmp)/'preview.html';fp.write_bytes(built.encode());rows=browser_checks(b,files,built,ADV,True,fp.as_uri());report['checks']['standalone_file']=rows;report['file_open']=standalone_status(rows)
                 if integration_scope:
                     for path in integration_scope:
-                        if path not in files: report['integration'][path]={'status':'NOT TESTED','reason':'approved page absent from verified resources-only snapshot'};continue
-                        rows=browser_checks(b,files,files[path],path);report['integration'][path]={'status':integration_status(rows,path),'evaluation':integration_reasons(rows,path),'rows':rows}
+                        source=files if path==PAGES[-1] else templates
+                        if path not in source: report['integration'][path]={'status':'NOT TESTED','reason':'approved page absent from verified resources-only snapshot'};continue
+                        rows=browser_checks(b,files,source[path],path);report['integration'][path]={'status':integration_status(rows,path),'evaluation':integration_reasons(rows,path),'rows':rows}
                     report['integration_status']=aggregate([v['status'] for v in report['integration'].values()])
             finally:b.close()
         if report['standalone']=='PASS' and report['file_open']!='FAIL' and output_path:

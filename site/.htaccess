@@ -1,0 +1,14 @@
+DirectoryIndex index.php
+RewriteEngine On
+RewriteCond %{REQUEST_METHOD} !^(GET|HEAD)$
+RewriteRule ^ - [F,L]
+RewriteRule (^|/)b11-(test|email-template)\.php(/|$) - [F,L,NC]
+RewriteRule ^design/hero/prototypes/hero-4s-k-views/ARAL_home_links_preview\.html$ / [R=301,L]
+RewriteRule ^index-employer-feedback-r12-preview\.html$ /about/ [R=301,L]
+RewriteRule ^pages/drivers-employer-feedback-r12-preview\.html$ /drivers/ [R=301,L]
+RewriteRule ^pages/partners-employer-feedback-r12-preview\.html$ /partners/ [R=301,L]
+RewriteRule ^pages/contacts-employer-feedback-r12-preview\.html$ /where-to-buy/ [R=301,L]
+RewriteRule ^pages/advantages-employer-feedback-r12-preview\.html$ /advantages/ [R=301,L]
+<FilesMatch "(?i)^b11-(test|email-template)\.php$">
+    Require all denied
+</FilesMatch>

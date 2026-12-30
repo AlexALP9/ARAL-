@@ -89,9 +89,9 @@ function home(html) {
   .replace("function open(id){location.href=dest+'#/product/'+encodeURIComponent(id)}",
            "function open(id){document.querySelector('[data-product-open=\"'+id+'\"] .pc-title a').click()}");
 }
-function contentPages(root) {
+function contentPages(templates) {
  return pages.map(([url,file,title,description])=>{
-  let html=fs.readFileSync(path.join(root,file),'utf8').replace(/\r\n/g,'\n');
+  let html=fs.readFileSync(path.join(templates,file),'utf8').replace(/\r\n/g,'\n');
   assert.ok(html.includes('location.replace("'+url+'"'));
   html=html.replace(/<!--legacy-->.*?<!--\/legacy-->/,'')
    .replace(/<meta [^>]*name="description"[^>]*>/,'')
